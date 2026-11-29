@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T23:14:27.494Z",
+ "updatedAt": "2026-11-29T23:16:46.045Z",
  "movies": [
   {
    "id": 1420851,
@@ -1842,16 +1842,6 @@
    "after": false
   },
   {
-   "id": 1509968,
-   "section": "now",
-   "titlePt": "We, Brothers",
-   "titleEn": "We, Brothers",
-   "poster": "/h8hsQT3ROv3woYPtov6nbxD7RIH.jpg",
-   "releaseDate": "2026-08-18",
-   "during": false,
-   "after": false
-  },
-  {
    "id": 1284186,
    "section": "now",
    "titlePt": "Sacrifício",
@@ -1872,16 +1862,6 @@
    "after": false
   },
   {
-   "id": 969681,
-   "section": "soon",
-   "titlePt": "Homem-Aranha: Um Novo Dia",
-   "titleEn": "Spider-Man: Brand New Day",
-   "poster": "/x0nvYzQpyJc5pdT9lMnkMuYAg0O.jpg",
-   "releaseDate": "2026-07-29",
-   "during": false,
-   "after": true
-  },
-  {
    "id": 1232569,
    "section": "now",
    "titlePt": "Pinóquio: Maldição de Madeira",
@@ -1890,16 +1870,6 @@
    "releaseDate": "2026-07-22",
    "during": false,
    "after": true
-  },
-  {
-   "id": 1737278,
-   "section": "now",
-   "titlePt": "Subúrbio sem Salas",
-   "titleEn": "Subúrbio sem Salas",
-   "poster": "/ss0hn3bRu7nnDAamrgFQAqGPexl.jpg",
-   "releaseDate": "2026-07-20",
-   "during": false,
-   "after": false
   },
   {
    "id": 1500890,
@@ -2022,42 +1992,12 @@
    "after": false
   },
   {
-   "id": 1148331,
-   "section": "now",
-   "titlePt": "Amálgama",
-   "titleEn": "Amalgam",
-   "poster": "/yGeTzV2ZWPSfHKfx6fsXOvVsaSd.jpg",
-   "releaseDate": "2026-05-01",
-   "during": false,
-   "after": false
-  },
-  {
-   "id": 1513734,
-   "section": "now",
-   "titlePt": "The Dreaminess",
-   "titleEn": "The Dreaminess",
-   "poster": "/nRH0WAkLAzIocTeOeiFvlFVYDHq.jpg",
-   "releaseDate": "2026-04-23",
-   "during": false,
-   "after": false
-  },
-  {
    "id": 1404684,
    "section": "now",
    "titlePt": "Apenas uma Ilusão",
    "titleEn": "Just an Illusion",
    "poster": "/t900fOIoXaIfztfBQqLunAysfTH.jpg",
    "releaseDate": "2026-04-15",
-   "during": false,
-   "after": false
-  },
-  {
-   "id": 1653630,
-   "section": "now",
-   "titlePt": "Favela Amarela",
-   "titleEn": "Yellow Slum",
-   "poster": "/g3b2bFYk01JOpExpSptdkKmtfp5.jpg",
-   "releaseDate": "2026-04-13",
    "during": false,
    "after": false
   },
@@ -2122,16 +2062,6 @@
    "after": false
   },
   {
-   "id": 1212912,
-   "section": "now",
-   "titlePt": "Cartório das Almas",
-   "titleEn": "Notary of Souls",
-   "poster": "/1qhWe4XqgtA21dTFTrZJLCWqrpA.jpg",
-   "releaseDate": "2025-10-09",
-   "during": false,
-   "after": false
-  },
-  {
    "id": 1330421,
    "section": "now",
    "titlePt": "Lago dos Ossos",
@@ -2148,16 +2078,6 @@
    "titleEn": "Magellan",
    "poster": "/iS6da0E4m3RyXRxNmQPzEGvofte.jpg",
    "releaseDate": "2025-09-10",
-   "during": false,
-   "after": false
-  },
-  {
-   "id": 1802850,
-   "section": "now",
-   "titlePt": "Wild Horizon",
-   "titleEn": "Wild Horizon",
-   "poster": "/bLzRfiFinqX4mAEmx1pKx9kiICJ.jpg",
-   "releaseDate": "2025-03-31",
    "during": false,
    "after": false
   },
@@ -2182,31 +2102,11 @@
    "after": false
   },
   {
-   "id": 1398369,
-   "section": "soon",
-   "titlePt": "Filhas da Noite",
-   "titleEn": "Queens of the Night",
-   "poster": "/ig1MXAKSAOt45aqkXllH3CGIVwg.jpg",
-   "releaseDate": "2024-12-04",
-   "during": false,
-   "after": false
-  },
-  {
    "id": 1134680,
    "section": "now",
    "titlePt": "A Princesa e o Plebeu",
    "titleEn": "The Proud Princess",
    "poster": "/3BM075kBUXSAsr9DfJAXMEll2FE.jpg",
-   "releaseDate": "2024-11-07",
-   "during": false,
-   "after": false
-  },
-  {
-   "id": 1306846,
-   "section": "now",
-   "titlePt": "O Louco",
-   "titleEn": "The Madman",
-   "poster": "/YJy617qm7MzLSCiCxScPP59pZ3.jpg",
    "releaseDate": "2024-11-07",
    "during": false,
    "after": false
@@ -2232,102 +2132,12 @@
    "after": false
   },
   {
-   "id": 693134,
-   "section": "soon",
-   "titlePt": "Duna: Parte Dois",
-   "titleEn": "Dune: Part Two",
-   "poster": "/VMy4UGsI2u3f4fALGeCqCdsQBb.jpg",
-   "releaseDate": "2024-02-27",
-   "during": false,
-   "after": false
-  },
-  {
-   "id": 940721,
-   "section": "now",
-   "titlePt": "Godzilla Minus One",
-   "titleEn": "Godzilla Minus One",
-   "poster": "/9XSOyim1pivuSHQqlrDj5gj2J5w.jpg",
-   "releaseDate": "2023-11-03",
-   "during": true,
-   "after": false
-  },
-  {
-   "id": 438631,
-   "section": "soon",
-   "titlePt": "Duna",
-   "titleEn": "Dune",
-   "poster": "/uzERcfV2rSHNhW5eViQiO9hNiA7.jpg",
-   "releaseDate": "2021-09-15",
-   "during": false,
-   "after": false
-  },
-  {
-   "id": 787619,
-   "section": "now",
-   "titlePt": "Purgatório",
-   "titleEn": "Purgatory",
-   "poster": "/rk0s4dv4MGNkkgiXNnLKHut8cJY.jpg",
-   "releaseDate": "2020-10-25",
-   "during": false,
-   "after": false
-  },
-  {
-   "id": 743704,
-   "section": "now",
-   "titlePt": "Bochincho – O Filme",
-   "titleEn": "Bochincho - The Movie",
-   "poster": "/v1unml5CNfx3IKkxTGyl45qxb4l.jpg",
-   "releaseDate": "2020-09-19",
-   "during": false,
-   "after": false
-  },
-  {
-   "id": 310534,
-   "section": "soon",
-   "titlePt": "Cássia Eller",
-   "titleEn": "Cássia",
-   "poster": "/fTdz32TNQB6CazvvsTEdOg05WDc.jpg",
-   "releaseDate": "2015-01-29",
-   "during": false,
-   "after": false
-  },
-  {
-   "id": 1581,
-   "section": "soon",
-   "titlePt": "O Amor Não Tira Férias",
-   "titleEn": "The Holiday",
-   "poster": "/4TvrnjDdIACRp9Jy4KWO3VxrUrg.jpg",
-   "releaseDate": "2006-12-05",
-   "during": false,
-   "after": false
-  },
-  {
-   "id": 11036,
-   "section": "soon",
-   "titlePt": "Diário de uma Paixão",
-   "titleEn": "The Notebook",
-   "poster": "/hO6k34ZNDwWzgcnzFbqYf2Rjg5W.jpg",
-   "releaseDate": "2004-06-25",
-   "during": false,
-   "after": false
-  },
-  {
    "id": 464305,
    "section": "soon",
    "titlePt": "Mire! O Rei do Beisebol Pirata",
    "titleEn": "One Piece: Take Aim! The Pirate Baseball King",
    "poster": "/7NJz6sLxEgk5a6u6WCBWs9qVo6i.jpg",
    "releaseDate": "2004-03-06",
-   "during": false,
-   "after": false
-  },
-  {
-   "id": 615,
-   "section": "soon",
-   "titlePt": "A Paixão de Cristo",
-   "titleEn": "The Passion of the Christ",
-   "poster": "/ptGYQgdYCR8GVMVjpJ8QNJSxlkf.jpg",
-   "releaseDate": "2004-02-25",
    "during": false,
    "after": false
   },
@@ -2352,42 +2162,12 @@
    "after": false
   },
   {
-   "id": 9799,
-   "section": "now",
-   "titlePt": "Velozes e Furiosos",
-   "titleEn": "The Fast and the Furious",
-   "poster": "/rKaaYM4CtuJZFdOA0SZWbaMNHbn.jpg",
-   "releaseDate": "2001-06-22",
-   "during": true,
-   "after": true
-  },
-  {
-   "id": 808,
-   "section": "soon",
-   "titlePt": "Shrek",
-   "titleEn": "Shrek",
-   "poster": "/wxeqfC221YMptRRdzxlijAh7q8l.jpg",
-   "releaseDate": "2001-05-18",
-   "during": false,
-   "after": false
-  },
-  {
    "id": 23446,
    "section": "soon",
    "titlePt": "One Piece: Aventura na Ilha Espiral",
    "titleEn": "One Piece: Clockwork Island Adventure",
    "poster": "/fDbaWhJd1H3WTlScidizriOm2hk.jpg",
    "releaseDate": "2001-03-03",
-   "during": false,
-   "after": false
-  },
-  {
-   "id": 509,
-   "section": "soon",
-   "titlePt": "Um Lugar Chamado Notting Hill",
-   "titleEn": "Notting Hill",
-   "poster": "/9yFgNvFK870icK6SvTdeVyEjXN4.jpg",
-   "releaseDate": "1999-05-21",
    "during": false,
    "after": false
   },
