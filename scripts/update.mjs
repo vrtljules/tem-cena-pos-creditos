@@ -17,6 +17,7 @@ const DURING = { id: 179431, name: "duringcreditsstinger" };
 const MAX_NOW_PAGES = 10;   // em cartaz
 const MAX_SOON_PAGES = 3;   // em breve
 const DELAY_MS = 250;       // ~4 requisições por segundo, bem abaixo do limite
+const RECENT_DAYS = 90;     // "em cartaz" = estreou nos últimos 90 dias
 
 if (!TOKEN) {
   console.error("Falta o TMDB_TOKEN (configure o secret no GitHub).");
@@ -72,9 +73,19 @@ async function main() {
   const now = await listPages("/movie/now_playing", MAX_NOW_PAGES);
   const soon = await listPages("/movie/upcoming", MAX_SOON_PAGES);
 
+  // O "em cartaz" do TMDB inclui relançamentos e filmes antigos; ficamos só com
+  // estreias recentes para a lista não encher de títulos velhos.
+  const day = 24 * 60 * 60 * 1000;
+  const today = new Date().toISOString().slice(0, 10);
+  const cutoff = new Date(Date.now() - RECENT_DAYS * day).toISOString().slice(0, 10);
+
   const seen = new Map();
-  for (const m of now) if (!seen.has(m.id)) seen.set(m.id, "now");
-  for (const m of soon) if (!seen.has(m.id)) seen.set(m.id, "soon");
+  for (const m of now) {
+    if (!seen.has(m.id) && m.release_date && m.release_date >= cutoff) seen.set(m.id, "now");
+  }
+  for (const m of soon) {
+    if (!seen.has(m.id) && m.release_date && m.release_date >= today) seen.set(m.id, "soon");
+  }
 
   const movies = [];
   for (const [id, section] of seen) {
