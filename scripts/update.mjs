@@ -4,11 +4,12 @@
 // Uso: TMDB_TOKEN=... node scripts/update.mjs
 // O token NUNCA deve ser escrito em arquivo. No GitHub ele vem do secret TMDB_TOKEN.
 
-import { writeFile, mkdir } from "node:fs/promises";
+import { writeFile, mkdir, readFile } from "node:fs/promises";
 
 const API = process.env.TMDB_API_BASE || "https://api.themoviedb.org/3";
 const TOKEN = process.env.TMDB_TOKEN;
 const OUT = process.env.OUT_FILE || "data/filmes.json";
+const CONFIRM = process.env.CONFIRM_FILE || "data/confirmacoes.json";
 
 // Palavras-chave do TMDB. Conferimos pelo id e pelo nome, por segurança.
 const AFTER = { id: 179430, name: "aftercreditsstinger" };
@@ -71,7 +72,34 @@ function englishTitle(details) {
   return en?.data?.title || (details.original_language === "en" ? details.original_title : "") || details.title;
 }
 
+// Confirmações feitas à mão pela Júlia: { "<id do TMDB>": { "filme": "...", "durante": bool, "depois": bool } }
+// Elas valem mais que as palavras-chave do TMDB. durante=false e depois=false = "Não tem" (confirmado).
+async function loadConfirmations() {
+  let raw;
+  try {
+    raw = await readFile(CONFIRM, "utf8");
+  } catch {
+    return new Map(); // sem arquivo = sem confirmações
+  }
+  let json;
+  try {
+    json = JSON.parse(raw);
+  } catch (err) {
+    throw new Error(`O arquivo ${CONFIRM} tem um erro de formatação (vírgula, aspas ou chave faltando): ${err.message}`);
+  }
+  const map = new Map();
+  for (const [id, c] of Object.entries(json)) {
+    if (!/^\d+$/.test(id)) throw new Error(`Em ${CONFIRM}: "${id}" não é um id do TMDB (só números).`);
+    if (typeof c?.durante !== "boolean" || typeof c?.depois !== "boolean") {
+      throw new Error(`Em ${CONFIRM}, filme ${id}: "durante" e "depois" precisam ser true ou false.`);
+    }
+    map.set(Number(id), { during: c.durante, after: c.depois });
+  }
+  return map;
+}
+
 async function main() {
+  const confirmations = await loadConfirmations();
   const now = await listPages("/movie/now_playing", MAX_NOW_PAGES);
   const soon = await listPages("/movie/upcoming", MAX_SOON_PAGES);
 
@@ -97,6 +125,7 @@ async function main() {
         append_to_response: "keywords,translations",
       });
       const kws = d.keywords?.keywords || [];
+      const c = confirmations.get(id);
       movies.push({
         id,
         section,
@@ -105,8 +134,9 @@ async function main() {
         poster: d.poster_path || null,
         releaseDate: d.release_date || null,
         popularity: Math.round(d.popularity || 0),
-        during: hasKeyword(kws, DURING),
-        after: hasKeyword(kws, AFTER),
+        during: c ? c.during : hasKeyword(kws, DURING),
+        after: c ? c.after : hasKeyword(kws, AFTER),
+        confirmed: Boolean(c),
       });
     } catch (err) {
       console.warn(`Pulando filme ${id}: ${err.message}`);
@@ -117,16 +147,20 @@ async function main() {
 
   // Mais populares primeiro: o carrossel começa pelos filmes que mais gente vai ver.
   movies.sort((a, b) => b.popularity - a.popularity);
-  const kept = [
-    ...movies.filter((m) => m.section === "now").slice(0, MAX_NOW_MOVIES),
-    ...movies.filter((m) => m.section === "soon").slice(0, MAX_SOON_MOVIES),
-  ];
+  // Filmes confirmados à mão sempre ficam na lista, mesmo fora do top.
+  const pick = (section, max) => {
+    const list = movies.filter((m) => m.section === section);
+    const top = list.slice(0, max);
+    return [...top, ...list.slice(max).filter((m) => m.confirmed)];
+  };
+  const kept = [...pick("now", MAX_NOW_MOVIES), ...pick("soon", MAX_SOON_MOVIES)];
   movies.length = 0;
   movies.push(...kept);
 
   await mkdir(OUT.split("/").slice(0, -1).join("/") || ".", { recursive: true });
   await writeFile(OUT, JSON.stringify({ updatedAt: new Date().toISOString(), movies }, null, 1) + "\n");
-  console.log(`OK: ${movies.length} filmes salvos em ${OUT}`);
+  const used = movies.filter((m) => m.confirmed).length;
+  console.log(`OK: ${movies.length} filmes salvos em ${OUT} (${used} de ${confirmations.size} confirmações estão em cartaz/em breve)`);
 }
 
 main().catch((err) => {

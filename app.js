@@ -15,11 +15,13 @@ const TEXT = {
     after: "Tem cena pós-créditos",
     during: "Tem cena durante os créditos",
     unknown: "Ainda não sabemos",
+    none: "Não tem cena extra",
+    confirmed: "✓ Confirmado por nós.",
     unknownHint: "Ninguém marcou cena extra no TMDB ainda. Isso não quer dizer que não tem.",
     fix: "Ver ou corrigir no TMDB",
     release: "Estreia",
     updated: "Atualizado em",
-    note: "Os dados são atualizados 3 vezes por dia e vêm da comunidade do TMDB. Filmes que acabaram de estrear podem levar alguns dias para ter a informação.",
+    note: "Os dados são atualizados 3 vezes por dia e vêm da comunidade do TMDB. Os filmes com ✓ foram confirmados por nós. Filmes que acabaram de estrear podem levar alguns dias para ter a informação.",
     attributionPt: "Este site usa o TMDB e as APIs do TMDB, mas não é endossado, certificado ou aprovado pelo TMDB.",
     locale: "pt-BR",
   },
@@ -39,11 +41,13 @@ const TEXT = {
     after: "Post-credits scene",
     during: "Scene during the credits",
     unknown: "We don't know yet",
+    none: "No extra scene",
+    confirmed: "✓ Confirmed by us.",
     unknownHint: "No one has tagged an extra scene on TMDB yet. That doesn't mean there isn't one.",
     fix: "View or fix on TMDB",
     release: "Release",
     updated: "Updated",
-    note: "Data is refreshed 3 times a day and comes from the TMDB community. Brand-new releases can take a few days to get tagged.",
+    note: "Data is refreshed 3 times a day and comes from the TMDB community. Movies marked ✓ were confirmed by us. Brand-new releases can take a few days to get tagged.",
     attributionPt: "",
     locale: "en-US",
   },
@@ -51,7 +55,7 @@ const TEXT = {
 
 const IMG_BIG = "https://image.tmdb.org/t/p/w342";
 const IMG_SMALL = "https://image.tmdb.org/t/p/w154";
-const COLORS = { yes: "var(--yes)", during: "var(--during)", unknown: "var(--unknown)" };
+const COLORS = { yes: "var(--yes)", during: "var(--during)", none: "var(--none)", unknown: "var(--unknown)" };
 const $ = (sel) => document.querySelector(sel);
 
 let lang = pickLang();
@@ -84,7 +88,7 @@ function formatDate(iso, withTime) {
 function kindOf(m) {
   if (m.after) return "yes";
   if (m.during) return "during";
-  return "unknown";
+  return m.confirmed ? "none" : "unknown";
 }
 
 function labelOf(m) {
@@ -92,7 +96,7 @@ function labelOf(m) {
   if (m.during && m.after) return t.both;
   if (m.after) return t.after;
   if (m.during) return t.during;
-  return t.unknown;
+  return m.confirmed ? t.none : t.unknown;
 }
 
 const titleOf = (m) => (lang === "en" ? m.titleEn || m.titlePt : m.titlePt || m.titleEn);
@@ -121,7 +125,7 @@ function computeVisible() {
       if (!normalize(m.titlePt).includes(q) && !normalize(m.titleEn).includes(q)) return false;
     } else if (m.section !== section) return false;
     if (filter === "yes") return m.after || m.during;
-    if (filter === "unknown") return !m.after && !m.during;
+    if (filter === "unknown") return !m.after && !m.during && !m.confirmed;
     return true;
   });
 }
@@ -181,14 +185,15 @@ function renderList() {
     const li = el("li", { class: "card", "data-id": m.id });
     li.append(el("img", {
       class: "thumb", alt: "", loading: "lazy",
-      src: m.poster ? IMG_SMALL + m.poster : "data:image/gif;base64,R0lGODlhAQABAAAAACw=",
+      src: m.poster ? IMG_SMALL + m.poster : "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
     }));
     const body = el("div");
     body.append(el("h3", {}, titleOf(m)));
     body.append(el("p", { class: "meta" }, metaOf(m)));
     body.append(el("span", { class: `chip ${kind}` }, labelOf(m)));
     const hint = el("p", { class: "hint" });
-    if (kind === "unknown") hint.append(document.createTextNode(t.unknownHint + " "));
+    if (m.confirmed) hint.append(document.createTextNode(t.confirmed + " "));
+    else if (kind === "unknown") hint.append(document.createTextNode(t.unknownHint + " "));
     const link = el("a", { href: `https://www.themoviedb.org/movie/${encodeURIComponent(m.id)}`, target: "_blank", rel: "noopener" }, t.fix);
     link.addEventListener("click", (e) => e.stopPropagation());
     hint.append(link);

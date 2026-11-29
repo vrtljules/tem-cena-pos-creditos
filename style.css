@@ -8,6 +8,7 @@
   --yes: #3ccb6c;
   --during: #f0b83a;
   --unknown: #8a8a8f;
+  --none: #e5484d;
   --poster-w: 150px;
   font-family: "SF Pro Display", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
@@ -84,6 +85,7 @@ h1 { font-size: 1.05rem; font-weight: 600; margin: 0; letter-spacing: -0.01em; }
 .chip::before { content: ""; align-self: stretch; width: 6px; margin: -7px 0; background: var(--unknown); }
 .chip.yes::before { background: var(--yes); }
 .chip.during::before { background: var(--during); }
+.chip.none::before { background: var(--none); }
 .chip.unknown { background: #f1f1f3; color: #55555b; }
 .stage .chip.unknown { background: #2a2a2e; color: #d0d0d5; }
 
