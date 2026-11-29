@@ -5,7 +5,7 @@ Free public website (PT-BR + EN) that shows whether movies in Brazilian theaters
 Live URL: https://vrtljules.github.io/tem-cena-pos-creditos/
 
 ## How it works
-- `scripts/update.mjs` (Node 22, no dependencies) calls the TMDB API: `now_playing` and `upcoming` with `region=BR`, then `/movie/{id}?append_to_response=keywords,translations` for each movie. It writes `data/filmes.json`. "Em cartaz" keeps only movies released in the last 90 days (TMDB's now_playing includes old re-releases); "Em breve" keeps only future dates.
+- `scripts/update.mjs` (Node 22, no dependencies) calls the TMDB API: `now_playing` and `upcoming` with `region=BR`, then `/movie/{id}?append_to_response=keywords,translations` for each movie. It writes `data/filmes.json`. "Em cartaz" keeps only movies released in the last 90 days (TMDB's now_playing includes old re-releases); "Em breve" keeps only future dates. Sorted by TMDB popularity; keeps the top 60 now / top 30 soon.
 - Post-credit data comes ONLY from TMDB keywords: `aftercreditsstinger` (179430) and `duringcreditsstinger` (179431). Matched by id or name.
 - `.github/workflows/update.yml` runs 3x a day (~8h, ~14h, ~20h Brasília time), on every push to main and on manual run. It updates the data, commits it, and deploys the site with GitHub Pages (source: GitHub Actions).
 - The site is static: `index.html`, `style.css`, `app.js`. It only reads `data/filmes.json`. No backend, no database, no build step.

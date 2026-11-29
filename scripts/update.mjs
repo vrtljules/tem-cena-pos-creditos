@@ -17,7 +17,9 @@ const DURING = { id: 179431, name: "duringcreditsstinger" };
 const MAX_NOW_PAGES = 10;   // em cartaz
 const MAX_SOON_PAGES = 3;   // em breve
 const DELAY_MS = 250;       // ~4 requisições por segundo, bem abaixo do limite
-const RECENT_DAYS = 90;     // "em cartaz" = estreou nos últimos 90 dias
+const RECENT_DAYS = 90;
+const MAX_NOW_MOVIES = 60;  // os 60 mais populares em cartaz
+const MAX_SOON_MOVIES = 30;     // "em cartaz" = estreou nos últimos 90 dias
 
 if (!TOKEN) {
   console.error("Falta o TMDB_TOKEN (configure o secret no GitHub).");
@@ -102,6 +104,7 @@ async function main() {
         titleEn: englishTitle(d),
         poster: d.poster_path || null,
         releaseDate: d.release_date || null,
+        popularity: Math.round(d.popularity || 0),
         during: hasKeyword(kws, DURING),
         after: hasKeyword(kws, AFTER),
       });
@@ -112,7 +115,14 @@ async function main() {
 
   if (movies.length === 0) throw new Error("Nenhum filme encontrado; mantendo o arquivo anterior.");
 
-  movies.sort((a, b) => (b.releaseDate || "").localeCompare(a.releaseDate || ""));
+  // Mais populares primeiro: o carrossel começa pelos filmes que mais gente vai ver.
+  movies.sort((a, b) => b.popularity - a.popularity);
+  const kept = [
+    ...movies.filter((m) => m.section === "now").slice(0, MAX_NOW_MOVIES),
+    ...movies.filter((m) => m.section === "soon").slice(0, MAX_SOON_MOVIES),
+  ];
+  movies.length = 0;
+  movies.push(...kept);
 
   await mkdir(OUT.split("/").slice(0, -1).join("/") || ".", { recursive: true });
   await writeFile(OUT, JSON.stringify({ updatedAt: new Date().toISOString(), movies }, null, 1) + "\n");
