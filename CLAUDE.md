@@ -13,6 +13,7 @@ Live URL: https://vrtljules.github.io/tem-cena-pos-creditos/
 
 ## Key decisions (do not change without asking Júlia)
 - Badge states: during+after, after only, during only, **"Ainda não sabemos / We don't know yet"**, and **"Não tem cena extra"** ONLY for movies Júlia confirmed by hand. TMDB has no keyword for "no scene", so a missing TMDB tag means unknown, never "no".
+- Layout: the first screen is a grid of ALL movies in the selected tab (like MediaStinger), each poster already showing its label. Search bar stays at the top. A design refresh may come from Claude Design.
 - Each card links to the movie's TMDB page ("Ver ou corrigir no TMDB") so people can add missing tags there. This replaces a custom error-report form.
 - Languages: PT (default for pt browsers) and EN toggle. Same Brazilian movie list in both; EN only changes texts and titles.
 

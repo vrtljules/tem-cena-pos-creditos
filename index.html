@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <section class="stage">
+  <header class="stage">
     <div class="wrap">
       <div class="top">
         <h1 id="title">Tem cena pós-créditos?</h1>
@@ -19,32 +19,25 @@
           <button type="button" data-lang="en" aria-pressed="false">EN</button>
         </div>
       </div>
+      <input id="search" type="search" autocomplete="off" spellcheck="false">
       <div class="pills" role="tablist">
         <button type="button" role="tab" data-section="now" aria-selected="true" id="tab-now"></button>
         <button type="button" role="tab" data-section="soon" aria-selected="false" id="tab-soon"></button>
       </div>
     </div>
-
-    <div id="carousel" class="carousel" aria-label="Filmes"></div>
-
-    <div class="wrap spotlight" aria-live="polite">
-      <h2 id="spot-title"></h2>
-      <p id="spot-meta" class="spot-meta"></p>
-      <span id="spot-badge" class="chip"></span>
-    </div>
-  </section>
+  </header>
 
   <main class="sheet">
     <div class="wrap">
-      <input id="search" type="search" autocomplete="off" spellcheck="false">
       <div class="filters" role="group">
         <button type="button" data-filter="all" aria-pressed="true" id="f-all"></button>
         <button type="button" data-filter="yes" aria-pressed="false" id="f-yes"></button>
         <button type="button" data-filter="unknown" aria-pressed="false" id="f-unknown"></button>
       </div>
+      <p id="legend" class="legend"></p>
 
       <p id="status" class="status" aria-live="polite"></p>
-      <ul id="list" class="list"></ul>
+      <ul id="grid" class="grid"></ul>
 
       <footer>
         <p id="updated" class="updated"></p>
