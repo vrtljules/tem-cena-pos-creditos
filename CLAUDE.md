@@ -1,0 +1,31 @@
+# Tem cena pós-créditos?
+
+Free public website (PT-BR + EN) that shows whether movies in Brazilian theaters have a scene during or after the credits. Owner: Júlia (GitHub: vrtljules). Keep it simple: the site does only this.
+
+Live URL: https://vrtljules.github.io/tem-cena-pos-creditos/
+
+## How it works
+- `scripts/update.mjs` (Node 22, no dependencies) calls the TMDB API: `now_playing` and `upcoming` with `region=BR`, then `/movie/{id}?append_to_response=keywords,translations` for each movie. It writes `data/filmes.json`.
+- Post-credit data comes ONLY from TMDB keywords: `aftercreditsstinger` (179430) and `duringcreditsstinger` (179431). Matched by id or name.
+- `.github/workflows/update.yml` runs 3x a day (~8h, ~14h, ~20h Brasília time), on every push to main and on manual run. It updates the data, commits it, and deploys the site with GitHub Pages (source: GitHub Actions).
+- The site is static: `index.html`, `style.css`, `app.js`. It only reads `data/filmes.json`. No backend, no database, no build step.
+
+## Key decisions (do not change without asking Júlia)
+- Badge states: during+after, after only, during only, **"Ainda não sabemos / We don't know yet"**. There is NO "Não tem" state: TMDB has no keyword for "no scene", so a missing tag means unknown, never "no".
+- Each card links to the movie's TMDB page ("Ver ou corrigir no TMDB") so people can add missing tags there. This replaces a custom error-report form.
+- Languages: PT (default for pt browsers) and EN toggle. Same Brazilian movie list in both; EN only changes texts and titles.
+
+## TMDB API terms (rules, read before adding features)
+- Free license = non-commercial only. No ads, donations, affiliate links or paid features without a written TMDB agreement.
+- **Never use TMDB data with any AI/ML/LLM feature** (terms 1.C and 2 forbid it). Writing code with AI is fine; the app itself must not use AI.
+- Don't make derivatives of TMDB content: show their data as is, don't build our own dataset on top.
+- Cache max 6 months (we refresh daily). Keep request volume low (script waits 250 ms between calls).
+- Required attribution on every page: TMDB logo (official file, less prominent than our name) at `assets/tmdb-logo.svg` + the exact notice: "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB."
+- Terms last checked: version dated October 20, 2023.
+
+## Security
+- The token lives ONLY in the GitHub secret `TMDB_TOKEN` (TMDB "API Read Access Token"). Never write it in any file, log or commit. The browser never sees it.
+
+## Ideas for later (not in v1)
+- Show when the scene appears (mid-credits vs. very end) — only if TMDB has it.
+- Custom domain.
