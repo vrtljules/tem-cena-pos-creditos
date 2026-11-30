@@ -71,7 +71,7 @@ Status ink (on cream stub, all ≥ 4.5:1):
 - Poster: 2:3, `object-fit: cover`, `loading="lazy"`, `alt=""` (the link label carries the meaning).
 - **No poster:** diagonal-stripe placeholder (`#1A1918`/`#141312`), mono "SEM PÔSTER" + title in display italic.
 - **Confirmed:** orange stamp top-right of poster, rotated −7°, mono "✓ CONFIRMADO".
-- Stub: title (no truncation on cards — long titles wrap to 3+ lines; that's fine), divider, status row = timeline icon + mono code.
+- Stub: title, divider, status row = timeline icon + mono code. **Every stub has the same height**: the title area is always 4 lines tall; a title that needs more than 4 lines gets a smaller font for that card only (`fitTitles()` in app.js, min 8 px). Never cut the title. The status code stays on one line; phones ≤ 370 px use 2 columns so it fits.
 - **Unknown:** stub background transparent, 1.5 px dashed `#6E6A62` border, light text. Must never look like "Sem cena".
 - Desktop hover: `translateY(-4px) rotate(-0.6deg)`; focus-visible: 3 px accent outline. Respect `prefers-reduced-motion`.
 
@@ -110,7 +110,7 @@ Filter "Com cena extra" = post + during + both.
 - All targets ≥ 44 px (chips 38 px tall are inside a ≥44 px row hit area via padding — keep ≥ 40 px).
 - Real `<button>`s with `aria-pressed` for tabs, filters and language; `<label>` for search (visually hidden).
 - Result count announced in an `aria-live="polite"` region.
-- Works at 200 % text: no fixed heights on stubs, grid falls to fewer columns.
+- Works at 200 % zoom: the stub's title area is sized from the title font, and `fitTitles()` re-runs on resize.
 - `html[lang]` switches between `pt-BR` and `en`.
 
 ## 10. Data contract

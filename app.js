@@ -266,6 +266,21 @@
   }
 
   /* ---------- Render ---------- */
+  // Mantém o título dentro das 4 linhas do canhoto: se não couber, diminui a fonte só daquele filme.
+  function fitTitles() {
+    $$('.stub-title').forEach((el) => {
+      el.style.fontSize = '';
+      let size = parseFloat(getComputedStyle(el).fontSize);
+      while (el.scrollHeight > el.clientHeight + 1 && size > 8) {
+        size -= 0.5;
+        el.style.fontSize = size + 'px';
+      }
+    });
+  }
+  let fitTimer;
+  window.addEventListener('resize', () => { clearTimeout(fitTimer); fitTimer = setTimeout(fitTitles, 120); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitTitles);
+
   function render() {
     const t = T[state.lang];
     if (state.phase === 'loading') {
@@ -320,6 +335,7 @@
     }
 
     view.innerHTML = `<ul class="grid">${shown.map(card).join('')}</ul>`;
+    fitTitles();
     live.textContent = t.results(shown.length);
   }
 
