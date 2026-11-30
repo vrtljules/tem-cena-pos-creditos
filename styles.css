@@ -94,21 +94,29 @@ h1 {
 }
 .search input::placeholder { color: var(--mute-2); }
 
-.tabs { display: flex; gap: 8px; }
+/* Hierarquia: o filtro de cena (Todos / Com cena / Não sabemos) é o controle principal.
+   Em cartaz / Em breve é secundário: abas de texto pequenas. */
+.tabs { display: flex; gap: 20px; margin-bottom: -4px; }
 .tab {
-  height: 44px; padding: 0 20px; border-radius: 999px;
-  border: 1.5px solid var(--line); background: transparent;
-  font-weight: 700; font-size: 15px;
+  min-height: 40px; padding: 0 2px; border: 0; border-radius: 0; background: none;
+  border-bottom: 2px solid transparent; color: var(--mute-2);
+  font: 700 12px var(--mono); letter-spacing: .12em; text-transform: uppercase;
 }
-.tab[aria-pressed="true"] { background: var(--stub); color: var(--bg); border-color: var(--stub); font-weight: 800; }
+.tab[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--accent); }
 
-.chips { display: flex; flex-wrap: wrap; gap: 6px; }
-.chip {
-  min-height: 40px; padding: 0 12px; border-radius: 8px;
-  border: 1.5px solid var(--line); background: transparent;
-  font: 600 12px var(--mono); letter-spacing: .04em; text-transform: uppercase;
+.chips {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  border: 1.5px solid var(--line); border-radius: 14px; overflow: hidden;
 }
-.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 700; }
+.chip {
+  min-height: 60px; padding: 6px 4px; border: 0; border-radius: 0; background: transparent;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
+  color: var(--mute); font: 700 10.5px/1.15 var(--mono); letter-spacing: .04em; text-transform: uppercase; text-align: center;
+}
+.chip + .chip { border-left: 1.5px solid var(--line); }
+.chip .count { order: -1; color: var(--ink); font: italic 900 24px/1 var(--display); letter-spacing: -0.02em; }
+.chip[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
+.chip[aria-pressed="true"] .count { color: var(--on-accent); }
 
 .note { margin: 0; font: 400 12px/1.5 var(--mono); color: var(--mute); }
 .note a { font-weight: 700; }
@@ -275,10 +283,10 @@ h1 {
     flex-direction: row; flex-wrap: wrap; align-items: center; gap: 12px 16px;
     padding: 14px 0; border-top: 1px dashed var(--line); border-bottom: 1px dashed var(--line);
   }
-  .search { order: 3; flex: 1 1 280px; height: 50px; }
-  .tabs { order: 1; }
-  .chips { order: 2; }
-  .tab { height: 46px; padding: 0 22px; }
+  .search { order: 3; flex: 1 1 260px; height: 56px; }
+  .tabs { order: 1; margin: 0 8px 0 0; }
+  .chips { order: 2; flex: 0 1 460px; }
+  .chip { min-height: 56px; font-size: 11.5px; }
   .note { font-size: 13px; }
   .grid { gap: 30px 22px; }
   :root { --r: 14px; }

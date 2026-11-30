@@ -53,15 +53,15 @@ Status ink (on cream stub, all ≥ 4.5:1):
 1. Row: mono kicker "SESSÃO EXTRA?" · PT|EN segmented toggle (right).
 2. H1 "Tem cena / pós‑créditos?" (2 lines).
 3. Search (pill, 52 px tall).
-4. Tabs: Em cartaz / Em breve (44 px pills; active = cream fill).
-5. Filter chips with counts: TODOS · COM CENA · NÃO SABEMOS (38 px; active = accent).
+4. List tabs (secondary): EM CARTAZ / EM BREVE as small mono text tabs (12 px, 40 px hit area); active = ink text + 2 px accent underline.
+5. Scene filter (primary): one full-width segmented control, 3 equal segments (60 px tall): big count in display italic + short mono label — TODOS · COM CENA · NÃO SABEMOS. Active segment = accent fill.
 6. One-line note: "Canhoto tracejado = ninguém marcou ainda (não quer dizer "sem cena"). Legenda ↓"
 7. Grid: **3 columns**, gap 18 × 9 px.
 8. Footer: legend card (cream) → updated + data note (mono) → TMDB logo + notice.
 
 **Desktop** — container `max-width: 1240px`, centered, side padding `clamp(14px, 4vw, 40px)`.
 - Title row: kicker + H1 left, PT|EN right.
-- Controls row between two dashed rules: tabs · chips · search (search grows, wraps under on narrow).
+- Controls row between two dashed rules: small list tabs · scene segmented control (max 460 px) · search (search grows, wraps under on narrow).
 - Grid: `repeat(auto-fill, minmax(min(160px, calc((100% - 18px)/3)), 1fr))` → 6 per row at full width, 3 on phones. Gap 30 × 22 px.
 - Legend becomes a wide ticket with label columns (`auto-fit, minmax(190px,1fr)`).
 
