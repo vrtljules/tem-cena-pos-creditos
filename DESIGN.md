@@ -41,8 +41,8 @@ Status ink (on cream stub, all ≥ 4.5:1):
 
 **Type**
 - Display: **Archivo** 900 italic, tracking −0.035em, line-height 0.9–0.92. H1 50 px mobile → `clamp(44px, 6vw, 80px)` desktop.
-- UI/body: Archivo 700–800 (titles on stubs 12.5 px mobile / 15 px desktop, line-height 1.16).
-- Labels/meta: **IBM Plex Mono** 600–700, uppercase, tracking 0.02–0.14em. Status code 10 px mobile / 11.5 px desktop.
+- UI/body: Archivo 700–800 (titles on stubs 14 px mobile / 16.5 px desktop, line-height 1.16/1.14).
+- Labels/meta: **IBM Plex Mono** 600–700, uppercase, tracking 0.02–0.14em. Status code 10.5 px mobile / 12.5 px desktop (auto-shrinks to stay on one line).
 - Inputs: 16 px minimum (prevents iOS zoom).
 
 **Shape:** stub/poster radius 12 px (mobile) / 14 px (desktop); pills 999 px; chips 8 px. Notches 13–15 px circles in `--bg`, centered on the perforation line.
@@ -71,7 +71,7 @@ Status ink (on cream stub, all ≥ 4.5:1):
 - Poster: 2:3, `object-fit: cover`, `loading="lazy"`, `alt=""` (the link label carries the meaning).
 - **No poster:** diagonal-stripe placeholder (`#1A1918`/`#141312`), mono "SEM PÔSTER" + title in display italic.
 - **Confirmed:** orange stamp top-right of poster, rotated −7°, mono "✓ CONFIRMADO".
-- Stub: title, divider, status row = timeline icon + mono code. **Every stub has the same height**: the title area is always 4 lines tall; a title that needs more than 4 lines gets a smaller font for that card only (`fitTitles()` in app.js, min 8 px). Never cut the title. The status code stays on one line; phones ≤ 370 px use 2 columns so it fits.
+- Stub: title, divider, status row = timeline icon + mono code. **Every stub has the same height**: the title area is always 4 lines tall; a title that needs more than 4 lines gets a smaller font for that card only (`fitTitles()` in app.js, min 8 px). Words are never split mid-word: a word too wide for the card also shrinks the title. Never cut the title. The status code stays on one line; phones ≤ 370 px use 2 columns so it fits.
 - **Unknown:** stub background transparent, 1.5 px dashed `#6E6A62` border, light text. Must never look like "Sem cena".
 - Desktop hover: `translateY(-4px) rotate(-0.6deg)`; focus-visible: 3 px accent outline. Respect `prefers-reduced-motion`.
 

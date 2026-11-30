@@ -270,10 +270,25 @@
   function fitTitles() {
     $$('.stub-title').forEach((el) => {
       el.style.fontSize = '';
+      el.classList.remove('tight');
       let size = parseFloat(getComputedStyle(el).fontSize);
-      while (el.scrollHeight > el.clientHeight + 1 && size > 8) {
+      // Não quebra palavras no meio: se uma palavra não cabe na largura, a fonte diminui.
+      const tooBig = () => el.scrollHeight > el.clientHeight + 1 || el.scrollWidth > el.clientWidth + 1;
+      while (tooBig() && size > 8) {
         size -= 0.5;
         el.style.fontSize = size + 'px';
+      }
+      if (tooBig()) el.classList.add('tight'); // último recurso: quebra a palavra
+    });
+    // O selo também fica em uma linha: se não couber no canhoto, diminui um pouco.
+    $$('.status').forEach((row) => {
+      const code = row.querySelector('.status-code');
+      if (!code) return;
+      code.style.fontSize = '';
+      let size = parseFloat(getComputedStyle(code).fontSize);
+      while (row.scrollWidth > row.clientWidth + 1 && size > 8) {
+        size -= 0.5;
+        code.style.fontSize = size + 'px';
       }
     });
   }
