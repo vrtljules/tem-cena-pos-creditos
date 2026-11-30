@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T00:47:43.634Z",
+ "updatedAt": "2026-11-30T00:51:16.467Z",
  "movies": [
   {
    "id": 1300968,
@@ -23,7 +23,7 @@
    "popularity": 124,
    "during": false,
    "after": false,
-   "confirmed": false
+   "confirmed": true
   },
   {
    "id": 1244523,
@@ -58,8 +58,8 @@
    "releaseDate": "2026-11-05",
    "popularity": 79,
    "during": false,
-   "after": false,
-   "confirmed": false
+   "after": true,
+   "confirmed": true
   },
   {
    "id": 1281331,
@@ -71,7 +71,7 @@
    "popularity": 71,
    "during": false,
    "after": false,
-   "confirmed": false
+   "confirmed": true
   },
   {
    "id": 1400336,
@@ -107,7 +107,7 @@
    "popularity": 58,
    "during": false,
    "after": false,
-   "confirmed": false
+   "confirmed": true
   },
   {
    "id": 1375646,
@@ -119,7 +119,7 @@
    "popularity": 52,
    "during": false,
    "after": false,
-   "confirmed": false
+   "confirmed": true
   },
   {
    "id": 1400940,
