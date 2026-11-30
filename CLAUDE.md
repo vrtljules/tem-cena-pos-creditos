@@ -9,11 +9,11 @@ Live URL: https://vrtljules.github.io/tem-cena-pos-creditos/
 - Post-credit data comes from TMDB keywords: `aftercreditsstinger` (179430) and `duringcreditsstinger` (179431), matched by id or name.
 - Júlia confirms the biggest releases by hand in `data/confirmacoes.json` (`{"<tmdb id>": {"filme": "...", "durante": bool, "depois": bool}}`). Her confirmations override TMDB keywords, are marked `confirmed: true`, and confirmed movies are always kept in the list. Invalid file = the run fails with a Portuguese error message. How-to is in README.
 - `.github/workflows/update.yml` runs 3x a day (~8h, ~14h, ~20h Brasília time), on every push to main and on manual run. It updates the data, commits it, and deploys the site with GitHub Pages (source: GitHub Actions).
-- The site is static: `index.html`, `style.css`, `app.js`. It only reads `data/filmes.json`. No backend, no database, no build step.
+- The site is static: `index.html`, `styles.css`, `app.js`. It only reads `data/filmes.json`. No backend, no database, no build step.
 
 ## Key decisions (do not change without asking Júlia)
 - Badge states: during+after, after only, during only, **"Ainda não sabemos / We don't know yet"**, and **"Não tem cena extra"** ONLY for movies Júlia confirmed by hand. TMDB has no keyword for "no scene", so a missing TMDB tag means unknown, never "no".
-- Layout: the first screen is a grid of ALL movies in the selected tab (like MediaStinger), each poster already showing its label. Search bar stays at the top. A design refresh may come from Claude Design.
+- Layout: the first screen is a grid of ALL movies in the selected tab (like MediaStinger), each poster already showing its label. Search bar stays at the top. Visual design: Direction B "Canhoto" (each movie is a cinema ticket; unknown = dashed empty stub). Spec in `DESIGN.md` — follow it for any visual change.
 - Each card links to the movie's TMDB page ("Ver ou corrigir no TMDB") so people can add missing tags there. This replaces a custom error-report form.
 - Languages: PT (default for pt browsers) and EN toggle. Same Brazilian movie list in both; EN only changes texts and titles.
 
