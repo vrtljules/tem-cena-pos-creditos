@@ -26,6 +26,8 @@ Live URL: https://vrtljules.github.io/tem-cena-pos-creditos/
 - Terms last checked: version dated October 20, 2023.
 
 ## Security
+- Fonts (Archivo, IBM Plex Mono, SIL OFL) are self-hosted in `assets/fonts`: no Google Fonts, so visitor IPs only go to GitHub Pages and TMDB's image CDN.
+- Workflow actions are pinned to exact commit SHAs (version in a comment). To update one, replace the SHA with the new tag's commit.
 - The token lives ONLY in the GitHub secret `TMDB_TOKEN` (TMDB "API Read Access Token"). Never write it in any file, log or commit. The browser never sees it.
 
 ## Ideas for later (not in v1)
