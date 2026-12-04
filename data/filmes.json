@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T09:09:31.513Z",
+ "updatedAt": "2026-12-04T19:41:58.898Z",
  "movies": [
   {
    "id": 1300968,
@@ -146,24 +146,24 @@
    "confirmed": false
   },
   {
-   "id": 1377237,
-   "section": "now",
-   "titlePt": "Três Horas Para Viver",
-   "titleEn": "Runner",
-   "poster": "/vzb3bKOFtciIVSEIsLOZH4uJfxN.jpg",
-   "releaseDate": "2026-09-07",
-   "popularity": 22,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 891621,
    "section": "now",
    "titlePt": "Cavalo Selvagem Nove",
    "titleEn": "Wild Horse Nine",
    "poster": "/xqxE6qkEKuBeXInpfLtp6WYZlZA.jpg",
    "releaseDate": "2026-10-30",
+   "popularity": 22,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1377237,
+   "section": "now",
+   "titlePt": "Três Horas Para Viver",
+   "titleEn": "Runner",
+   "poster": "/vzb3bKOFtciIVSEIsLOZH4uJfxN.jpg",
+   "releaseDate": "2026-09-07",
    "popularity": 22,
    "during": false,
    "after": false,
@@ -254,24 +254,24 @@
    "confirmed": false
   },
   {
-   "id": 1564614,
-   "section": "now",
-   "titlePt": "Leviticus: Ritual de Sangue",
-   "titleEn": "Leviticus",
-   "poster": "/tA2pUPCx4TyWn6rkH4XtAsvMaYS.jpg",
-   "releaseDate": "2026-06-17",
-   "popularity": 10,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1408207,
    "section": "now",
    "titlePt": "O Nascimento de Cristo: ZERO D.C.",
    "titleEn": "Zero A.D.: The Birth of Christ",
    "poster": "/t7HF9jEVTOIG3DdCtPwWcQp7Vyd.jpg",
    "releaseDate": "2026-12-03",
+   "popularity": 10,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1564614,
+   "section": "now",
+   "titlePt": "Leviticus: Ritual de Sangue",
+   "titleEn": "Leviticus",
+   "poster": "/tA2pUPCx4TyWn6rkH4XtAsvMaYS.jpg",
+   "releaseDate": "2026-06-17",
    "popularity": 10,
    "during": false,
    "after": false,
@@ -314,24 +314,24 @@
    "confirmed": false
   },
   {
-   "id": 1554956,
-   "section": "now",
-   "titlePt": "O Intruso",
-   "titleEn": "The Incomer",
-   "poster": "/ymRR1YD9qJ8E6iwAJZlM6o1QP9I.jpg",
-   "releaseDate": "2026-09-04",
-   "popularity": 8,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 848700,
    "section": "now",
    "titlePt": "Minotauro",
    "titleEn": "Minotaur",
    "poster": "/3MMxmWhcGJTboXgw6HMAgwbvWuA.jpg",
    "releaseDate": "2026-10-14",
+   "popularity": 8,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1554956,
+   "section": "now",
+   "titlePt": "O Intruso",
+   "titleEn": "The Incomer",
+   "poster": "/ymRR1YD9qJ8E6iwAJZlM6o1QP9I.jpg",
+   "releaseDate": "2026-09-04",
    "popularity": 8,
    "during": false,
    "after": false,
@@ -362,18 +362,6 @@
    "confirmed": false
   },
   {
-   "id": 1476746,
-   "section": "now",
-   "titlePt": "A Última Entrega",
-   "titleEn": "The Florist",
-   "poster": "/iVYJbqGrAgwPAcihayklVRd7ZMF.jpg",
-   "releaseDate": "2026-09-24",
-   "popularity": 6,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1379486,
    "section": "now",
    "titlePt": "Psicopata Vitoriana",
@@ -398,12 +386,36 @@
    "confirmed": false
   },
   {
+   "id": 1476746,
+   "section": "now",
+   "titlePt": "A Última Entrega",
+   "titleEn": "The Florist",
+   "poster": "/iVYJbqGrAgwPAcihayklVRd7ZMF.jpg",
+   "releaseDate": "2026-09-24",
+   "popularity": 6,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1720486,
    "section": "now",
    "titlePt": "Lilo & Scratch",
    "titleEn": "Lilo & Scratch",
    "poster": "/4dtJOWyqKofHa6cAyv96lk5MkFs.jpg",
    "releaseDate": "2026-11-25",
+   "popularity": 5,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 975335,
+   "section": "now",
+   "titlePt": "Fernão de Magalhães",
+   "titleEn": "Magellan",
+   "poster": "/iS6da0E4m3RyXRxNmQPzEGvofte.jpg",
+   "releaseDate": "2025-09-10",
    "popularity": 5,
    "during": false,
    "after": false,
@@ -446,18 +458,6 @@
    "confirmed": false
   },
   {
-   "id": 975335,
-   "section": "now",
-   "titlePt": "Fernão de Magalhães",
-   "titleEn": "Magellan",
-   "poster": "/iS6da0E4m3RyXRxNmQPzEGvofte.jpg",
-   "releaseDate": "2025-09-10",
-   "popularity": 5,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1227877,
    "section": "now",
    "titlePt": "I Love Boosters",
@@ -477,18 +477,6 @@
    "poster": "/bILLk1YLaCWmJrhBXXWfYqZpMr8.jpg",
    "releaseDate": "2026-06-17",
    "popularity": 5,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1074074,
-   "section": "now",
-   "titlePt": "O Ser Querido",
-   "titleEn": "The Beloved",
-   "poster": "/np85eyqM67U80U4mIlnB6X4dSnL.jpg",
-   "releaseDate": "2026-05-16",
-   "popularity": 4,
    "during": false,
    "after": false,
    "confirmed": false
@@ -530,6 +518,30 @@
    "confirmed": false
   },
   {
+   "id": 1074074,
+   "section": "now",
+   "titlePt": "O Ser Querido",
+   "titleEn": "The Beloved",
+   "poster": "/np85eyqM67U80U4mIlnB6X4dSnL.jpg",
+   "releaseDate": "2026-05-16",
+   "popularity": 4,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1330421,
+   "section": "now",
+   "titlePt": "Lago dos Ossos",
+   "titleEn": "Bone Lake",
+   "poster": "/c8yxBsUmlotN4VHLXrCzz5kpwZo.jpg",
+   "releaseDate": "2025-10-02",
+   "popularity": 3,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1649403,
    "section": "now",
    "titlePt": "George Michael: The Faith Tour",
@@ -554,36 +566,12 @@
    "confirmed": false
   },
   {
-   "id": 1330421,
-   "section": "now",
-   "titlePt": "Lago dos Ossos",
-   "titleEn": "Bone Lake",
-   "poster": "/c8yxBsUmlotN4VHLXrCzz5kpwZo.jpg",
-   "releaseDate": "2025-10-02",
-   "popularity": 3,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1260263,
    "section": "now",
    "titlePt": "Os Farofeiros 3",
    "titleEn": "The Beachnickers 3",
    "poster": "/8VINm6QWFqh2GgNQxIb9scxxe9w.jpg",
    "releaseDate": "2026-11-05",
-   "popularity": 2,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1664682,
-   "section": "now",
-   "titlePt": "Suzane von Richthofen: O Que o Tempo Não Apaga",
-   "titleEn": "The Unthinkable Daughter",
-   "poster": "/pO3BpFyC9B2fnfByJulxjs3hM4P.jpg",
-   "releaseDate": "2026-11-11",
    "popularity": 2,
    "during": false,
    "after": false,
@@ -602,6 +590,18 @@
    "confirmed": false
   },
   {
+   "id": 1664682,
+   "section": "now",
+   "titlePt": "Suzane von Richthofen: O Que o Tempo Não Apaga",
+   "titleEn": "The Unthinkable Daughter",
+   "poster": "/pO3BpFyC9B2fnfByJulxjs3hM4P.jpg",
+   "releaseDate": "2026-11-11",
+   "popularity": 2,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1511171,
    "section": "now",
    "titlePt": "A Virada: Ignição da Alma",
@@ -614,12 +614,12 @@
    "confirmed": false
   },
   {
-   "id": 1748001,
+   "id": 1393615,
    "section": "now",
-   "titlePt": "Andrew Lloyd Webber’s Starlight Express - Live on Stage",
-   "titleEn": "Andrew Lloyd Webber's Starlight Express: Live On-Stage",
-   "poster": "/cQY8B61JZn0Gz8QeFa8c6D4OmCl.jpg",
-   "releaseDate": "2026-11-26",
+   "titlePt": "Feito Pipa",
+   "titleEn": "Gugu's World",
+   "poster": "/r57aBaVsIzaMqUYlX6UwvX5duh2.jpg",
+   "releaseDate": "2026-06-05",
    "popularity": 2,
    "during": false,
    "after": false,
@@ -638,12 +638,12 @@
    "confirmed": false
   },
   {
-   "id": 1393615,
+   "id": 1748001,
    "section": "now",
-   "titlePt": "Feito Pipa",
-   "titleEn": "Gugu's World",
-   "poster": "/r57aBaVsIzaMqUYlX6UwvX5duh2.jpg",
-   "releaseDate": "2026-06-05",
+   "titlePt": "Andrew Lloyd Webber’s Starlight Express - Live on Stage",
+   "titleEn": "Andrew Lloyd Webber's Starlight Express: Live On-Stage",
+   "poster": "/cQY8B61JZn0Gz8QeFa8c6D4OmCl.jpg",
+   "releaseDate": "2026-11-26",
    "popularity": 2,
    "during": false,
    "after": false,
@@ -710,12 +710,12 @@
    "confirmed": false
   },
   {
-   "id": 1652192,
+   "id": 1277882,
    "section": "now",
-   "titlePt": "Finding Faith",
-   "titleEn": "Finding Faith",
-   "poster": "/rXJcc4NtXjDwskudYWo3jCsN6Va.jpg",
-   "releaseDate": "2026-11-04",
+   "titlePt": "As Crianças Estão Bem",
+   "titleEn": "Out of Love",
+   "poster": "/dcrYTOab05vGKfEePZg6peX75K5.jpg",
+   "releaseDate": "2025-12-03",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -842,24 +842,24 @@
    "confirmed": false
   },
   {
-   "id": 1770999,
+   "id": 1420851,
    "section": "soon",
-   "titlePt": "Suspect: The Road Rage Killer",
-   "titleEn": "Suspect: The Road Rage Killer",
-   "poster": "/h9wGwLLFQztknv7QaXwF6Evyw0c.jpg",
-   "releaseDate": "2026-10-01",
+   "titlePt": "8 Segundos: O Desafio",
+   "titleEn": "8 Segundos: O Desafio",
+   "poster": "/ryE72jpPwARrdYDkFu00MtAnTdv.jpg",
+   "releaseDate": "2026-12-17",
    "popularity": 0,
    "during": false,
    "after": false,
    "confirmed": false
   },
   {
-   "id": 1216052,
+   "id": 1770999,
    "section": "soon",
-   "titlePt": "Oceânico",
-   "titleEn": "Oceanic",
-   "poster": "/ApJjwvubKHDxWNh2PcCv2EO5yxQ.jpg",
-   "releaseDate": "2026-12-24",
+   "titlePt": "Suspect: The Road Rage Killer",
+   "titleEn": "Suspect: The Road Rage Killer",
+   "poster": "/h9wGwLLFQztknv7QaXwF6Evyw0c.jpg",
+   "releaseDate": "2026-10-01",
    "popularity": 0,
    "during": false,
    "after": false,
@@ -884,18 +884,6 @@
    "titleEn": "Ary",
    "poster": "/mPN35ZXTU1l64zJj9ZKmXUtbptR.jpg",
    "releaseDate": "2026-12-10",
-   "popularity": 0,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1420851,
-   "section": "soon",
-   "titlePt": "8 Segundos: O Desafio",
-   "titleEn": "8 Segundos: O Desafio",
-   "poster": "/ryE72jpPwARrdYDkFu00MtAnTdv.jpg",
-   "releaseDate": "2026-12-17",
    "popularity": 0,
    "during": false,
    "after": false,
