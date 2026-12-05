@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T19:41:58.898Z",
+ "updatedAt": "2026-12-05T04:13:03.075Z",
  "movies": [
   {
    "id": 1300968,
@@ -8,7 +8,7 @@
    "titleEn": "The Hunger Games: Sunrise on the Reaping",
    "poster": "/ibZ6GSHtCeC7fLDJ2uyXNemgYwr.jpg",
    "releaseDate": "2026-11-18",
-   "popularity": 260,
+   "popularity": 249,
    "during": false,
    "after": false,
    "confirmed": true
@@ -20,7 +20,7 @@
    "titleEn": "You Can See Everything",
    "poster": "/l2AEzJ4AQn1p67RKNfYlskvFSAJ.jpg",
    "releaseDate": "2026-10-16",
-   "popularity": 108,
+   "popularity": 100,
    "during": false,
    "after": false,
    "confirmed": true
@@ -32,7 +32,7 @@
    "titleEn": "Hexed",
    "poster": "/lhDdE2Uvis4Khtr1o366cAbnb57.jpg",
    "releaseDate": "2026-11-25",
-   "popularity": 86,
+   "popularity": 80,
    "during": false,
    "after": false,
    "confirmed": false
@@ -62,18 +62,6 @@
    "confirmed": false
   },
   {
-   "id": 1381071,
-   "section": "now",
-   "titlePt": "Godzilla Minus Zero",
-   "titleEn": "Godzilla Minus Zero",
-   "poster": "/ebVZ8n64rtHsSItTei4EgTKzPVu.jpg",
-   "releaseDate": "2026-11-03",
-   "popularity": 48,
-   "during": false,
-   "after": false,
-   "confirmed": true
-  },
-  {
    "id": 1078446,
    "section": "now",
    "titlePt": "Noite Ainda Mais Infeliz",
@@ -84,6 +72,18 @@
    "during": false,
    "after": false,
    "confirmed": false
+  },
+  {
+   "id": 1381071,
+   "section": "now",
+   "titlePt": "Godzilla Minus Zero",
+   "titleEn": "Godzilla Minus Zero",
+   "poster": "/ebVZ8n64rtHsSItTei4EgTKzPVu.jpg",
+   "releaseDate": "2026-11-03",
+   "popularity": 45,
+   "during": false,
+   "after": false,
+   "confirmed": true
   },
   {
    "id": 1567605,
@@ -104,7 +104,7 @@
    "titleEn": "Wildwood",
    "poster": "/mcuUYNWGJHPEaRumOlgSZCzMRPc.jpg",
    "releaseDate": "2026-10-22",
-   "popularity": 36,
+   "popularity": 42,
    "during": false,
    "after": false,
    "confirmed": false
@@ -176,7 +176,7 @@
    "titleEn": "The Furious",
    "poster": "/s7hNelWMQCqPTYhZHCtUaSd4hvC.jpg",
    "releaseDate": "2026-06-10",
-   "popularity": 20,
+   "popularity": 21,
    "during": false,
    "after": false,
    "confirmed": false
@@ -242,18 +242,6 @@
    "confirmed": false
   },
   {
-   "id": 1284186,
-   "section": "now",
-   "titlePt": "Sacrifício",
-   "titleEn": "Sacrifice",
-   "poster": "/zPAJgcCJOnQrHsxGCjvtmr3nrNC.jpg",
-   "releaseDate": "2026-08-12",
-   "popularity": 10,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1408207,
    "section": "now",
    "titlePt": "O Nascimento de Cristo: ZERO D.C.",
@@ -273,6 +261,18 @@
    "poster": "/tA2pUPCx4TyWn6rkH4XtAsvMaYS.jpg",
    "releaseDate": "2026-06-17",
    "popularity": 10,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1284186,
+   "section": "now",
+   "titlePt": "Sacrifício",
+   "titleEn": "Sacrifice",
+   "poster": "/zPAJgcCJOnQrHsxGCjvtmr3nrNC.jpg",
+   "releaseDate": "2026-08-12",
+   "popularity": 9,
    "during": false,
    "after": false,
    "confirmed": false
@@ -392,7 +392,7 @@
    "titleEn": "The Florist",
    "poster": "/iVYJbqGrAgwPAcihayklVRd7ZMF.jpg",
    "releaseDate": "2026-09-24",
-   "popularity": 6,
+   "popularity": 5,
    "during": false,
    "after": false,
    "confirmed": false
@@ -476,7 +476,7 @@
    "titleEn": "Jim Queen",
    "poster": "/bILLk1YLaCWmJrhBXXWfYqZpMr8.jpg",
    "releaseDate": "2026-06-17",
-   "popularity": 5,
+   "popularity": 4,
    "during": false,
    "after": false,
    "confirmed": false
@@ -728,7 +728,7 @@
    "titleEn": "Avengers: Doomsday",
    "poster": "/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
    "releaseDate": "2026-12-16",
-   "popularity": 271,
+   "popularity": 293,
    "during": false,
    "after": false,
    "confirmed": false
@@ -740,7 +740,7 @@
    "titleEn": "Dune: Part Three",
    "poster": "/1vqK5KEGbD8ItrxHZnvuvvdBhKe.jpg",
    "releaseDate": "2026-12-15",
-   "popularity": 88,
+   "popularity": 97,
    "during": false,
    "after": false,
    "confirmed": false
@@ -784,7 +784,7 @@
   {
    "id": 1397375,
    "section": "soon",
-   "titlePt": "A Última Praia aka O Último Teimoso",
+   "titlePt": "A Última Praia",
    "titleEn": "Life Is Life",
    "poster": "/qvaD0vZ78w3hFuEBGyhpEkmHUOS.jpg",
    "releaseDate": "2025-10-23",
@@ -836,19 +836,7 @@
    "titleEn": "Where the River Takes You",
    "poster": "/gD3zQulPasnJzVVxZbVbphE5PJr.jpg",
    "releaseDate": "2026-12-11",
-   "popularity": 0,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1420851,
-   "section": "soon",
-   "titlePt": "8 Segundos: O Desafio",
-   "titleEn": "8 Segundos: O Desafio",
-   "poster": "/ryE72jpPwARrdYDkFu00MtAnTdv.jpg",
-   "releaseDate": "2026-12-17",
-   "popularity": 0,
+   "popularity": 1,
    "during": false,
    "after": false,
    "confirmed": false
@@ -860,6 +848,18 @@
    "titleEn": "Suspect: The Road Rage Killer",
    "poster": "/h9wGwLLFQztknv7QaXwF6Evyw0c.jpg",
    "releaseDate": "2026-10-01",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1420851,
+   "section": "soon",
+   "titlePt": "8 Segundos: O Desafio",
+   "titleEn": "8 Segundos: O Desafio",
+   "poster": "/ryE72jpPwARrdYDkFu00MtAnTdv.jpg",
+   "releaseDate": "2026-12-17",
    "popularity": 0,
    "during": false,
    "after": false,
@@ -890,12 +890,12 @@
    "confirmed": false
   },
   {
-   "id": 1256908,
+   "id": 1216052,
    "section": "soon",
-   "titlePt": "O Delator",
-   "titleEn": "O Delator",
-   "poster": null,
-   "releaseDate": "2026-12-10",
+   "titlePt": "Oceânico",
+   "titleEn": "Oceanic",
+   "poster": "/ApJjwvubKHDxWNh2PcCv2EO5yxQ.jpg",
+   "releaseDate": "2026-12-24",
    "popularity": 0,
    "during": false,
    "after": false,
@@ -914,12 +914,24 @@
    "confirmed": false
   },
   {
-   "id": 1324893,
+   "id": 1256908,
    "section": "soon",
-   "titlePt": "Cinco Júlias",
-   "titleEn": "Cinco Júlias",
-   "poster": "/x6d3EFmH8p7yx2W1sbZ5GDAEi9K.jpg",
-   "releaseDate": "2026-12-24",
+   "titlePt": "O Delator",
+   "titleEn": "O Delator",
+   "poster": null,
+   "releaseDate": "2026-12-10",
+   "popularity": 0,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1847658,
+   "section": "soon",
+   "titlePt": "Numa Tarde como Essa",
+   "titleEn": "Late Afternoon",
+   "poster": "/ib0ij1ZQwoVEfnQQAgHNW8RdPaG.jpg",
+   "releaseDate": "2026-12-16",
    "popularity": 0,
    "during": false,
    "after": false,
@@ -938,24 +950,24 @@
    "confirmed": false
   },
   {
-   "id": 1817963,
+   "id": 1324893,
    "section": "soon",
-   "titlePt": "Malu Tatu",
-   "titleEn": "Malu Tatu",
-   "poster": "/QhO07Xgu5YwCcwHkbFNpwr5qWU.jpg",
-   "releaseDate": "2026-12-17",
+   "titlePt": "Cinco Júlias",
+   "titleEn": "Cinco Júlias",
+   "poster": "/x6d3EFmH8p7yx2W1sbZ5GDAEi9K.jpg",
+   "releaseDate": "2026-12-24",
    "popularity": 0,
    "during": false,
    "after": false,
    "confirmed": false
   },
   {
-   "id": 1847658,
+   "id": 1817963,
    "section": "soon",
-   "titlePt": "Numa Tarde como Essa",
-   "titleEn": "Late Afternoon",
-   "poster": "/ib0ij1ZQwoVEfnQQAgHNW8RdPaG.jpg",
-   "releaseDate": "2026-12-16",
+   "titlePt": "Malu Tatu",
+   "titleEn": "Malu Tatu",
+   "poster": "/QhO07Xgu5YwCcwHkbFNpwr5qWU.jpg",
+   "releaseDate": "2026-12-17",
    "popularity": 0,
    "during": false,
    "after": false,
