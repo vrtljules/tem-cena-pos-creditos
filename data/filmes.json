@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T19:12:30.747Z",
+ "updatedAt": "2026-12-06T03:49:36.275Z",
  "movies": [
   {
    "id": 1300968,
@@ -110,18 +110,6 @@
    "confirmed": false
   },
   {
-   "id": 1244523,
-   "section": "now",
-   "titlePt": "Boiúna - Terror no Amazonas",
-   "titleEn": "Beware Boiúna",
-   "poster": "/r2HKWQ4kCQsEEsCAQGn5qsl4H29.jpg",
-   "releaseDate": "2026-10-01",
-   "popularity": 29,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1117898,
    "section": "now",
    "titlePt": "O Gatola da Cartola",
@@ -140,7 +128,19 @@
    "titleEn": "I Play Rocky",
    "poster": "/798ggYI8xHBiya9evE9HimE79ib.jpg",
    "releaseDate": "2026-11-06",
-   "popularity": 28,
+   "popularity": 27,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1244523,
+   "section": "now",
+   "titlePt": "Boiúna - Terror no Amazonas",
+   "titleEn": "Beware Boiúna",
+   "poster": "/r2HKWQ4kCQsEEsCAQGn5qsl4H29.jpg",
+   "releaseDate": "2026-10-01",
+   "popularity": 24,
    "during": false,
    "after": false,
    "confirmed": false
@@ -152,19 +152,7 @@
    "titleEn": "Behemoth!",
    "poster": "/uJga2NnCFaRldcFluPlVu5SsgxK.jpg",
    "releaseDate": "2026-12-02",
-   "popularity": 23,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1437511,
-   "section": "now",
-   "titlePt": "Como Roubar um Banco",
-   "titleEn": "How to Rob a Bank",
-   "poster": "/6QOVs2PMyxHtE4tHiMZS1eIboxl.jpg",
-   "releaseDate": "2026-11-10",
-   "popularity": 23,
+   "popularity": 24,
    "during": false,
    "after": false,
    "confirmed": false
@@ -176,6 +164,18 @@
    "titleEn": "Wild Horse Nine",
    "poster": "/xqxE6qkEKuBeXInpfLtp6WYZlZA.jpg",
    "releaseDate": "2026-10-30",
+   "popularity": 24,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1437511,
+   "section": "now",
+   "titlePt": "Como Roubar um Banco",
+   "titleEn": "How to Rob a Bank",
+   "poster": "/6QOVs2PMyxHtE4tHiMZS1eIboxl.jpg",
+   "releaseDate": "2026-11-10",
    "popularity": 22,
    "during": false,
    "after": false,
@@ -230,18 +230,6 @@
    "confirmed": false
   },
   {
-   "id": 1232569,
-   "section": "now",
-   "titlePt": "Pinóquio: Maldição de Madeira",
-   "titleEn": "Pinocchio: Unstrung",
-   "poster": "/wgO649swkzsI58q3ikpxYNvkwv7.jpg",
-   "releaseDate": "2026-07-22",
-   "popularity": 10,
-   "during": false,
-   "after": true,
-   "confirmed": false
-  },
-  {
    "id": 1408207,
    "section": "now",
    "titlePt": "O Nascimento de Cristo: ZERO D.C.",
@@ -266,36 +254,24 @@
    "confirmed": false
   },
   {
+   "id": 1232569,
+   "section": "now",
+   "titlePt": "Pinóquio: Maldição de Madeira",
+   "titleEn": "Pinocchio: Unstrung",
+   "poster": "/wgO649swkzsI58q3ikpxYNvkwv7.jpg",
+   "releaseDate": "2026-07-22",
+   "popularity": 9,
+   "during": false,
+   "after": true,
+   "confirmed": false
+  },
+  {
    "id": 1284186,
    "section": "now",
    "titlePt": "Sacrifício",
    "titleEn": "Sacrifice",
    "poster": "/zPAJgcCJOnQrHsxGCjvtmr3nrNC.jpg",
    "releaseDate": "2026-08-12",
-   "popularity": 9,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1564614,
-   "section": "now",
-   "titlePt": "Leviticus: Ritual de Sangue",
-   "titleEn": "Leviticus",
-   "poster": "/tA2pUPCx4TyWn6rkH4XtAsvMaYS.jpg",
-   "releaseDate": "2026-06-17",
-   "popularity": 9,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1476614,
-   "section": "now",
-   "titlePt": "O Sentido da Vida",
-   "titleEn": "All of a Sudden",
-   "poster": "/fQ9Ihr6RYRYHpMq4ybA83URwAtN.jpg",
-   "releaseDate": "2026-06-19",
    "popularity": 9,
    "during": false,
    "after": false,
@@ -314,13 +290,37 @@
    "confirmed": false
   },
   {
+   "id": 1476614,
+   "section": "now",
+   "titlePt": "O Sentido da Vida",
+   "titleEn": "All of a Sudden",
+   "poster": "/fQ9Ihr6RYRYHpMq4ybA83URwAtN.jpg",
+   "releaseDate": "2026-06-19",
+   "popularity": 9,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1564614,
+   "section": "now",
+   "titlePt": "Leviticus: Ritual de Sangue",
+   "titleEn": "Leviticus",
+   "poster": "/tA2pUPCx4TyWn6rkH4XtAsvMaYS.jpg",
+   "releaseDate": "2026-06-17",
+   "popularity": 9,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1379486,
    "section": "now",
    "titlePt": "Psicopata Vitoriana",
    "titleEn": "Victorian Psycho",
    "poster": "/PknxspZqEf739GAC4L50jF9aNv.jpg",
    "releaseDate": "2026-11-11",
-   "popularity": 9,
+   "popularity": 8,
    "during": false,
    "after": false,
    "confirmed": false
@@ -332,18 +332,6 @@
    "titleEn": "Girls Like Girls",
    "poster": "/dBaJFZVqroSUHNErRz4ftkThvks.jpg",
    "releaseDate": "2026-06-18",
-   "popularity": 8,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 848700,
-   "section": "now",
-   "titlePt": "Minotauro",
-   "titleEn": "Minotaur",
-   "poster": "/3MMxmWhcGJTboXgw6HMAgwbvWuA.jpg",
-   "releaseDate": "2026-10-14",
    "popularity": 8,
    "during": false,
    "after": false,
@@ -362,12 +350,36 @@
    "confirmed": false
   },
   {
+   "id": 848700,
+   "section": "now",
+   "titlePt": "Minotauro",
+   "titleEn": "Minotaur",
+   "poster": "/3MMxmWhcGJTboXgw6HMAgwbvWuA.jpg",
+   "releaseDate": "2026-10-14",
+   "popularity": 8,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 31767,
    "section": "now",
    "titlePt": "Os Demônios",
    "titleEn": "The Devils",
    "poster": "/8pL9MIyfqhQSwAATOz7U7tBF1Z1.jpg",
    "releaseDate": "1971-07-16",
+   "popularity": 8,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1649403,
+   "section": "now",
+   "titlePt": "George Michael: The Faith Tour",
+   "titleEn": "George Michael: The Faith Tour",
+   "poster": "/iYhKD5SxhCiRgcFzmjMSW3snRX0.jpg",
+   "releaseDate": "2026-11-04",
    "popularity": 7,
    "during": false,
    "after": false,
@@ -386,12 +398,12 @@
    "confirmed": false
   },
   {
-   "id": 1404684,
+   "id": 975335,
    "section": "now",
-   "titlePt": "Apenas uma Ilusão",
-   "titleEn": "Just an Illusion",
-   "poster": "/t900fOIoXaIfztfBQqLunAysfTH.jpg",
-   "releaseDate": "2026-04-15",
+   "titlePt": "Fernão de Magalhães",
+   "titleEn": "Magellan",
+   "poster": "/iS6da0E4m3RyXRxNmQPzEGvofte.jpg",
+   "releaseDate": "2025-09-10",
    "popularity": 5,
    "during": false,
    "after": false,
@@ -410,24 +422,12 @@
    "confirmed": false
   },
   {
-   "id": 975335,
+   "id": 1404684,
    "section": "now",
-   "titlePt": "Fernão de Magalhães",
-   "titleEn": "Magellan",
-   "poster": "/iS6da0E4m3RyXRxNmQPzEGvofte.jpg",
-   "releaseDate": "2025-09-10",
-   "popularity": 5,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1307474,
-   "section": "now",
-   "titlePt": "Vicentina Pede Desculpas",
-   "titleEn": "On Behalf of My Son",
-   "poster": "/v6JBUlm6nIYx3ixF38I5ZVpQZgq.jpg",
-   "releaseDate": "2026-11-05",
+   "titlePt": "Apenas uma Ilusão",
+   "titleEn": "Just an Illusion",
+   "poster": "/t900fOIoXaIfztfBQqLunAysfTH.jpg",
+   "releaseDate": "2026-04-15",
    "popularity": 5,
    "during": false,
    "after": false,
@@ -455,6 +455,18 @@
    "popularity": 5,
    "during": false,
    "after": true,
+   "confirmed": false
+  },
+  {
+   "id": 1307474,
+   "section": "now",
+   "titlePt": "Vicentina Pede Desculpas",
+   "titleEn": "On Behalf of My Son",
+   "poster": "/v6JBUlm6nIYx3ixF38I5ZVpQZgq.jpg",
+   "releaseDate": "2026-11-05",
+   "popularity": 5,
+   "during": false,
+   "after": false,
    "confirmed": false
   },
   {
@@ -554,24 +566,24 @@
    "confirmed": false
   },
   {
-   "id": 1515139,
-   "section": "now",
-   "titlePt": "Ozzy & Black Sabbath: Back to the Beginning",
-   "titleEn": "Back to the Beginning: Ozzy's Final Bow",
-   "poster": "/tXzWYLsOfVGjkEO7o3rPbV9fv0k.jpg",
-   "releaseDate": "2026-10-28",
-   "popularity": 2,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1260263,
    "section": "now",
    "titlePt": "Os Farofeiros 3",
    "titleEn": "The Beachnickers 3",
    "poster": "/8VINm6QWFqh2GgNQxIb9scxxe9w.jpg",
    "releaseDate": "2026-11-05",
+   "popularity": 3,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1515139,
+   "section": "now",
+   "titlePt": "Ozzy & Black Sabbath: Back to the Beginning",
+   "titleEn": "Back to the Beginning: Ozzy's Final Bow",
+   "poster": "/tXzWYLsOfVGjkEO7o3rPbV9fv0k.jpg",
+   "releaseDate": "2026-10-28",
    "popularity": 2,
    "during": false,
    "after": false,
@@ -644,7 +656,7 @@
    "titleEn": "Andrew Lloyd Webber's Starlight Express: Live On-Stage",
    "poster": "/cQY8B61JZn0Gz8QeFa8c6D4OmCl.jpg",
    "releaseDate": "2026-11-26",
-   "popularity": 2,
+   "popularity": 1,
    "during": false,
    "after": false,
    "confirmed": false
@@ -710,18 +722,6 @@
    "confirmed": false
   },
   {
-   "id": 1462584,
-   "section": "now",
-   "titlePt": "As Dez Vantagens de Morrer Depois de Você",
-   "titleEn": "Ten Reasons to Die After You",
-   "poster": "/65q7J1JyulMD7L1UaBhYVJrXCeb.jpg",
-   "releaseDate": "2026-10-29",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1003596,
    "section": "soon",
    "titlePt": "Vingadores: Doutor Destino",
@@ -752,7 +752,7 @@
    "titleEn": "Coward",
    "poster": "/pePsTAhnEc7w7jUU3lI7l1SNnN9.jpg",
    "releaseDate": "2026-10-21",
-   "popularity": 8,
+   "popularity": 9,
    "during": false,
    "after": false,
    "confirmed": false
@@ -860,7 +860,7 @@
    "titleEn": "Oceanic",
    "poster": "/ApJjwvubKHDxWNh2PcCv2EO5yxQ.jpg",
    "releaseDate": "2026-12-24",
-   "popularity": 0,
+   "popularity": 1,
    "during": false,
    "after": false,
    "confirmed": false
