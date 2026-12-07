@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T19:10:42.474Z",
+ "updatedAt": "2026-12-07T04:10:14.342Z",
  "movies": [
   {
    "id": 1300968,
@@ -8,7 +8,7 @@
    "titleEn": "The Hunger Games: Sunrise on the Reaping",
    "poster": "/ibZ6GSHtCeC7fLDJ2uyXNemgYwr.jpg",
    "releaseDate": "2026-11-18",
-   "popularity": 239,
+   "popularity": 238,
    "during": false,
    "after": false,
    "confirmed": true
@@ -20,7 +20,7 @@
    "titleEn": "You Can See Everything",
    "poster": "/l2AEzJ4AQn1p67RKNfYlskvFSAJ.jpg",
    "releaseDate": "2026-10-16",
-   "popularity": 100,
+   "popularity": 102,
    "during": false,
    "after": false,
    "confirmed": true
@@ -62,6 +62,18 @@
    "confirmed": true
   },
   {
+   "id": 1567605,
+   "section": "now",
+   "titlePt": "Ebenezer e os Fantasmas do Natal",
+   "titleEn": "Ebenezer",
+   "poster": "/7MBeM27NNcCYUszjTNYJUycPDhV.jpg",
+   "releaseDate": "2026-11-11",
+   "popularity": 52,
+   "during": false,
+   "after": false,
+   "confirmed": true
+  },
+  {
    "id": 1400336,
    "section": "now",
    "titlePt": "Entrando Numa Grande Fria",
@@ -80,22 +92,10 @@
    "titleEn": "Ray Gunn",
    "poster": "/ejpJF43BAWk1js1E2S4A2acs3oV.jpg",
    "releaseDate": "2026-12-02",
-   "popularity": 50,
+   "popularity": 46,
    "during": false,
    "after": false,
    "confirmed": false
-  },
-  {
-   "id": 1567605,
-   "section": "now",
-   "titlePt": "Ebenezer e os Fantasmas do Natal",
-   "titleEn": "Ebenezer",
-   "poster": "/7MBeM27NNcCYUszjTNYJUycPDhV.jpg",
-   "releaseDate": "2026-11-11",
-   "popularity": 49,
-   "during": false,
-   "after": false,
-   "confirmed": true
   },
   {
    "id": 1381071,
@@ -104,7 +104,7 @@
    "titleEn": "Godzilla Minus Zero",
    "poster": "/ebVZ8n64rtHsSItTei4EgTKzPVu.jpg",
    "releaseDate": "2026-11-03",
-   "popularity": 46,
+   "popularity": 45,
    "during": false,
    "after": false,
    "confirmed": true
@@ -116,7 +116,19 @@
    "titleEn": "Wildwood",
    "poster": "/mcuUYNWGJHPEaRumOlgSZCzMRPc.jpg",
    "releaseDate": "2026-10-22",
-   "popularity": 40,
+   "popularity": 45,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1286656,
+   "section": "now",
+   "titlePt": "Eu Sou o Rocky",
+   "titleEn": "I Play Rocky",
+   "poster": "/798ggYI8xHBiya9evE9HimE79ib.jpg",
+   "releaseDate": "2026-11-06",
+   "popularity": 30,
    "during": false,
    "after": false,
    "confirmed": false
@@ -128,31 +140,19 @@
    "titleEn": "The Cat in the Hat",
    "poster": "/sAUr79TPVXMmZrpsqGh6xTH9jy6.jpg",
    "releaseDate": "2026-10-31",
-   "popularity": 27,
+   "popularity": 28,
    "during": true,
    "after": true,
    "confirmed": true
   },
   {
-   "id": 1286656,
+   "id": 1437511,
    "section": "now",
-   "titlePt": "Eu Sou o Rocky",
-   "titleEn": "I Play Rocky",
-   "poster": "/798ggYI8xHBiya9evE9HimE79ib.jpg",
-   "releaseDate": "2026-11-06",
-   "popularity": 27,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1244523,
-   "section": "now",
-   "titlePt": "Boiúna - Terror no Amazonas",
-   "titleEn": "Beware Boiúna",
-   "poster": "/r2HKWQ4kCQsEEsCAQGn5qsl4H29.jpg",
-   "releaseDate": "2026-10-01",
-   "popularity": 24,
+   "titlePt": "Como Roubar um Banco",
+   "titleEn": "How to Rob a Bank",
+   "poster": "/6QOVs2PMyxHtE4tHiMZS1eIboxl.jpg",
+   "releaseDate": "2026-11-10",
+   "popularity": 26,
    "during": false,
    "after": false,
    "confirmed": false
@@ -182,24 +182,24 @@
    "confirmed": false
   },
   {
-   "id": 1280738,
+   "id": 1244523,
    "section": "now",
-   "titlePt": "Fúria Incansável",
-   "titleEn": "The Furious",
-   "poster": "/s7hNelWMQCqPTYhZHCtUaSd4hvC.jpg",
-   "releaseDate": "2026-06-10",
+   "titlePt": "Boiúna - Terror no Amazonas",
+   "titleEn": "Beware Boiúna",
+   "poster": "/r2HKWQ4kCQsEEsCAQGn5qsl4H29.jpg",
+   "releaseDate": "2026-10-01",
    "popularity": 23,
    "during": false,
    "after": false,
    "confirmed": false
   },
   {
-   "id": 1437511,
+   "id": 1280738,
    "section": "now",
-   "titlePt": "Como Roubar um Banco",
-   "titleEn": "How to Rob a Bank",
-   "poster": "/6QOVs2PMyxHtE4tHiMZS1eIboxl.jpg",
-   "releaseDate": "2026-11-10",
+   "titlePt": "Fúria Incansável",
+   "titleEn": "The Furious",
+   "poster": "/s7hNelWMQCqPTYhZHCtUaSd4hvC.jpg",
+   "releaseDate": "2026-06-10",
    "popularity": 22,
    "during": false,
    "after": false,
@@ -212,7 +212,7 @@
    "titleEn": "Runner",
    "poster": "/vzb3bKOFtciIVSEIsLOZH4uJfxN.jpg",
    "releaseDate": "2026-09-07",
-   "popularity": 21,
+   "popularity": 22,
    "during": false,
    "after": false,
    "confirmed": false
@@ -224,6 +224,18 @@
    "titleEn": "A Terra do Meu Pai",
    "poster": "/iEAfQ7LwadmFkpJxAqWhVQHT6mC.jpg",
    "releaseDate": "2026-06-19",
+   "popularity": 16,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 858035,
+   "section": "now",
+   "titlePt": "Klara e o Sol",
+   "titleEn": "Klara and the Sun",
+   "poster": "/cO85DOKRaAzkU9WFDfDSF9rt1Dk.jpg",
+   "releaseDate": "2026-10-21",
    "popularity": 15,
    "during": false,
    "after": false,
@@ -236,19 +248,7 @@
    "titleEn": "Zero A.D.: The Birth of Christ",
    "poster": "/t7HF9jEVTOIG3DdCtPwWcQp7Vyd.jpg",
    "releaseDate": "2026-12-03",
-   "popularity": 10,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 858035,
-   "section": "now",
-   "titlePt": "Klara e o Sol",
-   "titleEn": "Klara and the Sun",
-   "poster": "/cO85DOKRaAzkU9WFDfDSF9rt1Dk.jpg",
-   "releaseDate": "2026-10-21",
-   "popularity": 10,
+   "popularity": 12,
    "during": false,
    "after": false,
    "confirmed": false
@@ -260,6 +260,42 @@
    "titleEn": "Sacrifice",
    "poster": "/zPAJgcCJOnQrHsxGCjvtmr3nrNC.jpg",
    "releaseDate": "2026-08-12",
+   "popularity": 10,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1232569,
+   "section": "now",
+   "titlePt": "Pinóquio: Maldição de Madeira",
+   "titleEn": "Pinocchio: Unstrung",
+   "poster": "/wgO649swkzsI58q3ikpxYNvkwv7.jpg",
+   "releaseDate": "2026-07-22",
+   "popularity": 10,
+   "during": false,
+   "after": true,
+   "confirmed": false
+  },
+  {
+   "id": 1564614,
+   "section": "now",
+   "titlePt": "Leviticus: Ritual de Sangue",
+   "titleEn": "Leviticus",
+   "poster": "/tA2pUPCx4TyWn6rkH4XtAsvMaYS.jpg",
+   "releaseDate": "2026-06-17",
+   "popularity": 10,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1379486,
+   "section": "now",
+   "titlePt": "Psicopata Vitoriana",
+   "titleEn": "Victorian Psycho",
+   "poster": "/PknxspZqEf739GAC4L50jF9aNv.jpg",
+   "releaseDate": "2026-11-11",
    "popularity": 10,
    "during": false,
    "after": false,
@@ -278,18 +314,6 @@
    "confirmed": false
   },
   {
-   "id": 1232569,
-   "section": "now",
-   "titlePt": "Pinóquio: Maldição de Madeira",
-   "titleEn": "Pinocchio: Unstrung",
-   "poster": "/wgO649swkzsI58q3ikpxYNvkwv7.jpg",
-   "releaseDate": "2026-07-22",
-   "popularity": 9,
-   "during": false,
-   "after": true,
-   "confirmed": false
-  },
-  {
    "id": 1299329,
    "section": "now",
    "titlePt": "Josephine: Fragmentos de um Crime",
@@ -302,36 +326,12 @@
    "confirmed": false
   },
   {
-   "id": 1564614,
-   "section": "now",
-   "titlePt": "Leviticus: Ritual de Sangue",
-   "titleEn": "Leviticus",
-   "poster": "/tA2pUPCx4TyWn6rkH4XtAsvMaYS.jpg",
-   "releaseDate": "2026-06-17",
-   "popularity": 9,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1397485,
    "section": "now",
    "titlePt": "Girls Like Girls: Uma História de Amor Entre Garotas",
    "titleEn": "Girls Like Girls",
    "poster": "/dBaJFZVqroSUHNErRz4ftkThvks.jpg",
    "releaseDate": "2026-06-18",
-   "popularity": 8,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1379486,
-   "section": "now",
-   "titlePt": "Psicopata Vitoriana",
-   "titleEn": "Victorian Psycho",
-   "poster": "/PknxspZqEf739GAC4L50jF9aNv.jpg",
-   "releaseDate": "2026-11-11",
    "popularity": 8,
    "during": false,
    "after": false,
@@ -554,6 +554,18 @@
    "confirmed": false
   },
   {
+   "id": 1260263,
+   "section": "now",
+   "titlePt": "Os Farofeiros 3",
+   "titleEn": "The Beachnickers 3",
+   "poster": "/8VINm6QWFqh2GgNQxIb9scxxe9w.jpg",
+   "releaseDate": "2026-11-05",
+   "popularity": 4,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 30017,
    "section": "now",
    "titlePt": "Close-Up",
@@ -566,12 +578,12 @@
    "confirmed": false
   },
   {
-   "id": 1260263,
+   "id": 1511171,
    "section": "now",
-   "titlePt": "Os Farofeiros 3",
-   "titleEn": "The Beachnickers 3",
-   "poster": "/8VINm6QWFqh2GgNQxIb9scxxe9w.jpg",
-   "releaseDate": "2026-11-05",
+   "titlePt": "A Virada: Ignição da Alma",
+   "titleEn": "Flywheel: Ignition of the Soul",
+   "poster": "/c4MLyvjowk8tCYmukhl1DFotuky.jpg",
+   "releaseDate": "2026-10-16",
    "popularity": 3,
    "during": false,
    "after": false,
@@ -614,18 +626,6 @@
    "confirmed": false
   },
   {
-   "id": 1511171,
-   "section": "now",
-   "titlePt": "A Virada: Ignição da Alma",
-   "titleEn": "Flywheel: Ignition of the Soul",
-   "poster": "/c4MLyvjowk8tCYmukhl1DFotuky.jpg",
-   "releaseDate": "2026-10-16",
-   "popularity": 2,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1154304,
    "section": "now",
    "titlePt": "Búfalo Kids",
@@ -662,24 +662,24 @@
    "confirmed": false
   },
   {
-   "id": 1748001,
-   "section": "now",
-   "titlePt": "Andrew Lloyd Webber’s Starlight Express - Live on Stage",
-   "titleEn": "Andrew Lloyd Webber's Starlight Express: Live On-Stage",
-   "poster": "/cQY8B61JZn0Gz8QeFa8c6D4OmCl.jpg",
-   "releaseDate": "2026-11-26",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1770234,
    "section": "now",
    "titlePt": "BTS WORLD TOUR [ARIRANG] in São Paulo",
    "titleEn": "BTS WORLD TOUR [ARIRANG] in São Paulo",
    "poster": "/qxzpeRLlTUE3thA027JqXgda7Rb.jpg",
    "releaseDate": "2026-10-30",
+   "popularity": 2,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1748001,
+   "section": "now",
+   "titlePt": "Andrew Lloyd Webber’s Starlight Express - Live on Stage",
+   "titleEn": "Andrew Lloyd Webber's Starlight Express: Live On-Stage",
+   "poster": "/cQY8B61JZn0Gz8QeFa8c6D4OmCl.jpg",
+   "releaseDate": "2026-11-26",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -764,7 +764,7 @@
    "titleEn": "One Piece: Clockwork Island Adventure",
    "poster": "/fDbaWhJd1H3WTlScidizriOm2hk.jpg",
    "releaseDate": "2001-03-03",
-   "popularity": 3,
+   "popularity": 4,
    "during": false,
    "after": false,
    "confirmed": false
@@ -842,18 +842,6 @@
    "confirmed": false
   },
   {
-   "id": 1506980,
-   "section": "soon",
-   "titlePt": "Se a Maré te Trouxe, Fica",
-   "titleEn": "Where the River Takes You",
-   "poster": "/gD3zQulPasnJzVVxZbVbphE5PJr.jpg",
-   "releaseDate": "2026-12-11",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1802656,
    "section": "soon",
    "titlePt": "O Rio É o Mesmo",
@@ -861,6 +849,18 @@
    "poster": "/widL2xpf15J9zGAc1rKfv4xLxTk.jpg",
    "releaseDate": "2026-12-12",
    "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1506980,
+   "section": "soon",
+   "titlePt": "Se a Maré te Trouxe, Fica",
+   "titleEn": "Where the River Takes You",
+   "poster": "/gD3zQulPasnJzVVxZbVbphE5PJr.jpg",
+   "releaseDate": "2026-12-11",
+   "popularity": 0,
    "during": false,
    "after": false,
    "confirmed": false
@@ -890,11 +890,11 @@
    "confirmed": false
   },
   {
-   "id": 1477082,
+   "id": 1542796,
    "section": "soon",
-   "titlePt": "Para Vigo Me Voy!",
-   "titleEn": "Para Vigo Me Voy!",
-   "poster": "/2AaovPHwSoKgkH73MbdJVn5bOrB.jpg",
+   "titlePt": "Ary",
+   "titleEn": "Ary",
+   "poster": "/mPN35ZXTU1l64zJj9ZKmXUtbptR.jpg",
    "releaseDate": "2026-12-10",
    "popularity": 0,
    "during": false,
@@ -902,11 +902,23 @@
    "confirmed": false
   },
   {
-   "id": 1542796,
+   "id": 1858173,
    "section": "soon",
-   "titlePt": "Ary",
-   "titleEn": "Ary",
-   "poster": "/mPN35ZXTU1l64zJj9ZKmXUtbptR.jpg",
+   "titlePt": "Hoje Me Sobram Palavras",
+   "titleEn": "Hoje Me Sobram Palavras",
+   "poster": "/9DJM66GwnGGAXUZ2Z7gUxfp02Um.jpg",
+   "releaseDate": "2026-12-12",
+   "popularity": 0,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1477082,
+   "section": "soon",
+   "titlePt": "Para Vigo Me Voy!",
+   "titleEn": "Para Vigo Me Voy!",
+   "poster": "/2AaovPHwSoKgkH73MbdJVn5bOrB.jpg",
    "releaseDate": "2026-12-10",
    "popularity": 0,
    "during": false,
@@ -938,12 +950,12 @@
    "confirmed": false
   },
   {
-   "id": 1858173,
+   "id": 1847658,
    "section": "soon",
-   "titlePt": "Hoje Me Sobram Palavras",
-   "titleEn": "Hoje Me Sobram Palavras",
-   "poster": "/9DJM66GwnGGAXUZ2Z7gUxfp02Um.jpg",
-   "releaseDate": "2026-12-12",
+   "titlePt": "Numa Tarde como Essa",
+   "titleEn": "Late Afternoon",
+   "poster": "/ib0ij1ZQwoVEfnQQAgHNW8RdPaG.jpg",
+   "releaseDate": "2026-12-18",
    "popularity": 0,
    "during": false,
    "after": false,
