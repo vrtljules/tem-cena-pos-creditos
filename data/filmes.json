@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T04:10:14.342Z",
+ "updatedAt": "2026-12-08T00:27:43.653Z",
  "movies": [
   {
    "id": 1300968,
@@ -32,7 +32,7 @@
    "titleEn": "Hexed",
    "poster": "/lhDdE2Uvis4Khtr1o366cAbnb57.jpg",
    "releaseDate": "2026-11-25",
-   "popularity": 78,
+   "popularity": 75,
    "during": false,
    "after": false,
    "confirmed": false
@@ -44,7 +44,7 @@
    "titleEn": "Violent Night 2",
    "poster": "/e2olETeXHDasOr30feVU7JCxFJN.jpg",
    "releaseDate": "2026-12-02",
-   "popularity": 55,
+   "popularity": 58,
    "during": false,
    "after": false,
    "confirmed": false
@@ -62,6 +62,18 @@
    "confirmed": true
   },
   {
+   "id": 1400336,
+   "section": "now",
+   "titlePt": "Entrando Numa Grande Fria",
+   "titleEn": "Focker In-Law",
+   "poster": "/aoJYSUEBOS1MYEf4nqjsH0K3PWB.jpg",
+   "releaseDate": "2026-11-21",
+   "popularity": 53,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1567605,
    "section": "now",
    "titlePt": "Ebenezer e os Fantasmas do Natal",
@@ -72,18 +84,6 @@
    "during": false,
    "after": false,
    "confirmed": true
-  },
-  {
-   "id": 1400336,
-   "section": "now",
-   "titlePt": "Entrando Numa Grande Fria",
-   "titleEn": "Focker In-Law",
-   "poster": "/aoJYSUEBOS1MYEf4nqjsH0K3PWB.jpg",
-   "releaseDate": "2026-11-21",
-   "popularity": 51,
-   "during": false,
-   "after": false,
-   "confirmed": false
   },
   {
    "id": 940009,
@@ -126,7 +126,7 @@
    "section": "now",
    "titlePt": "Eu Sou o Rocky",
    "titleEn": "I Play Rocky",
-   "poster": "/798ggYI8xHBiya9evE9HimE79ib.jpg",
+   "poster": "/DFmXHiHe1D18lUWsjiTvSlbV8f.jpg",
    "releaseDate": "2026-11-06",
    "popularity": 30,
    "during": false,
@@ -164,7 +164,7 @@
    "titleEn": "Behemoth!",
    "poster": "/uJga2NnCFaRldcFluPlVu5SsgxK.jpg",
    "releaseDate": "2026-12-02",
-   "popularity": 24,
+   "popularity": 23,
    "during": false,
    "after": false,
    "confirmed": false
@@ -176,7 +176,7 @@
    "titleEn": "Wild Horse Nine",
    "poster": "/xqxE6qkEKuBeXInpfLtp6WYZlZA.jpg",
    "releaseDate": "2026-10-30",
-   "popularity": 24,
+   "popularity": 23,
    "during": false,
    "after": false,
    "confirmed": false
@@ -254,6 +254,30 @@
    "confirmed": false
   },
   {
+   "id": 1379486,
+   "section": "now",
+   "titlePt": "Psicopata Vitoriana",
+   "titleEn": "Victorian Psycho",
+   "poster": "/PknxspZqEf739GAC4L50jF9aNv.jpg",
+   "releaseDate": "2026-11-11",
+   "popularity": 10,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1564614,
+   "section": "now",
+   "titlePt": "Leviticus: Ritual de Sangue",
+   "titleEn": "Leviticus",
+   "poster": "/tA2pUPCx4TyWn6rkH4XtAsvMaYS.jpg",
+   "releaseDate": "2026-06-17",
+   "popularity": 10,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1284186,
    "section": "now",
    "titlePt": "Sacrifício",
@@ -278,25 +302,13 @@
    "confirmed": false
   },
   {
-   "id": 1564614,
+   "id": 1299329,
    "section": "now",
-   "titlePt": "Leviticus: Ritual de Sangue",
-   "titleEn": "Leviticus",
-   "poster": "/tA2pUPCx4TyWn6rkH4XtAsvMaYS.jpg",
-   "releaseDate": "2026-06-17",
-   "popularity": 10,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1379486,
-   "section": "now",
-   "titlePt": "Psicopata Vitoriana",
-   "titleEn": "Victorian Psycho",
-   "poster": "/PknxspZqEf739GAC4L50jF9aNv.jpg",
-   "releaseDate": "2026-11-11",
-   "popularity": 10,
+   "titlePt": "Josephine: Fragmentos de um Crime",
+   "titleEn": "Josephine",
+   "poster": "/zmq4i0GZhy2KktKPhDB0REVSutM.jpg",
+   "releaseDate": "2026-11-19",
+   "popularity": 9,
    "during": false,
    "after": false,
    "confirmed": false
@@ -308,18 +320,6 @@
    "titleEn": "All of a Sudden",
    "poster": "/fQ9Ihr6RYRYHpMq4ybA83URwAtN.jpg",
    "releaseDate": "2026-06-19",
-   "popularity": 9,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1299329,
-   "section": "now",
-   "titlePt": "Josephine: Fragmentos de um Crime",
-   "titleEn": "Josephine",
-   "poster": "/zmq4i0GZhy2KktKPhDB0REVSutM.jpg",
-   "releaseDate": "2026-11-19",
    "popularity": 9,
    "during": false,
    "after": false,
@@ -374,13 +374,37 @@
    "confirmed": false
   },
   {
+   "id": 1227877,
+   "section": "now",
+   "titlePt": "I Love Boosters",
+   "titleEn": "I Love Boosters",
+   "poster": "/nVxsc7XVd25M8zLfTAFHzeyAEde.jpg",
+   "releaseDate": "2026-05-21",
+   "popularity": 6,
+   "during": false,
+   "after": true,
+   "confirmed": false
+  },
+  {
+   "id": 1404684,
+   "section": "now",
+   "titlePt": "Apenas uma Ilusão",
+   "titleEn": "Just an Illusion",
+   "poster": "/t900fOIoXaIfztfBQqLunAysfTH.jpg",
+   "releaseDate": "2026-04-15",
+   "popularity": 6,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 975335,
    "section": "now",
    "titlePt": "Fernão de Magalhães",
    "titleEn": "Magellan",
    "poster": "/iS6da0E4m3RyXRxNmQPzEGvofte.jpg",
    "releaseDate": "2025-09-10",
-   "popularity": 6,
+   "popularity": 5,
    "during": false,
    "after": false,
    "confirmed": false
@@ -395,30 +419,6 @@
    "popularity": 5,
    "during": false,
    "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1404684,
-   "section": "now",
-   "titlePt": "Apenas uma Ilusão",
-   "titleEn": "Just an Illusion",
-   "poster": "/t900fOIoXaIfztfBQqLunAysfTH.jpg",
-   "releaseDate": "2026-04-15",
-   "popularity": 5,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1227877,
-   "section": "now",
-   "titlePt": "I Love Boosters",
-   "titleEn": "I Love Boosters",
-   "poster": "/nVxsc7XVd25M8zLfTAFHzeyAEde.jpg",
-   "releaseDate": "2026-05-21",
-   "popularity": 5,
-   "during": false,
-   "after": true,
    "confirmed": false
   },
   {
@@ -446,12 +446,24 @@
    "confirmed": false
   },
   {
-   "id": 1649403,
+   "id": 1603262,
    "section": "now",
-   "titlePt": "George Michael: The Faith Tour",
-   "titleEn": "George Michael: The Faith Tour",
-   "poster": "/iYhKD5SxhCiRgcFzmjMSW3snRX0.jpg",
-   "releaseDate": "2026-11-04",
+   "titlePt": "Everest: O Outro Lado",
+   "titleEn": "Everest: The Other Side",
+   "poster": "/1kD9oVnxAOLAYdkTFcJtXCkKJZB.jpg",
+   "releaseDate": "2026-10-29",
+   "popularity": 5,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1074074,
+   "section": "now",
+   "titlePt": "O Ser Querido",
+   "titleEn": "The Beloved",
+   "poster": "/np85eyqM67U80U4mIlnB6X4dSnL.jpg",
+   "releaseDate": "2026-05-16",
    "popularity": 5,
    "during": false,
    "after": false,
@@ -470,48 +482,12 @@
    "confirmed": false
   },
   {
-   "id": 1603262,
-   "section": "now",
-   "titlePt": "Everest: O Outro Lado",
-   "titleEn": "Everest: The Other Side",
-   "poster": "/1kD9oVnxAOLAYdkTFcJtXCkKJZB.jpg",
-   "releaseDate": "2026-10-29",
-   "popularity": 4,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1157869,
    "section": "now",
    "titlePt": "Contos Paralelos",
    "titleEn": "Parallel Tales",
    "poster": "/vyrIBiX5iD2c5Ru38DljRx9VgEm.jpg",
    "releaseDate": "2026-05-14",
-   "popularity": 4,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1074074,
-   "section": "now",
-   "titlePt": "O Ser Querido",
-   "titleEn": "The Beloved",
-   "poster": "/np85eyqM67U80U4mIlnB6X4dSnL.jpg",
-   "releaseDate": "2026-05-16",
-   "popularity": 4,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1330421,
-   "section": "now",
-   "titlePt": "Lago dos Ossos",
-   "titleEn": "Bone Lake",
-   "poster": "/c8yxBsUmlotN4VHLXrCzz5kpwZo.jpg",
-   "releaseDate": "2025-10-02",
    "popularity": 4,
    "during": false,
    "after": false,
@@ -530,12 +506,24 @@
    "confirmed": false
   },
   {
-   "id": 1307474,
+   "id": 1649403,
    "section": "now",
-   "titlePt": "Vicentina Pede Desculpas",
-   "titleEn": "On Behalf of My Son",
-   "poster": "/v6JBUlm6nIYx3ixF38I5ZVpQZgq.jpg",
-   "releaseDate": "2026-11-05",
+   "titlePt": "George Michael: The Faith Tour",
+   "titleEn": "George Michael: The Faith Tour",
+   "poster": "/iYhKD5SxhCiRgcFzmjMSW3snRX0.jpg",
+   "releaseDate": "2026-11-04",
+   "popularity": 4,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1330421,
+   "section": "now",
+   "titlePt": "Lago dos Ossos",
+   "titleEn": "Bone Lake",
+   "poster": "/c8yxBsUmlotN4VHLXrCzz5kpwZo.jpg",
+   "releaseDate": "2025-10-02",
    "popularity": 4,
    "during": false,
    "after": false,
@@ -554,11 +542,11 @@
    "confirmed": false
   },
   {
-   "id": 1260263,
+   "id": 1307474,
    "section": "now",
-   "titlePt": "Os Farofeiros 3",
-   "titleEn": "The Beachnickers 3",
-   "poster": "/8VINm6QWFqh2GgNQxIb9scxxe9w.jpg",
+   "titlePt": "Vicentina Pede Desculpas",
+   "titleEn": "On Behalf of My Son",
+   "poster": "/v6JBUlm6nIYx3ixF38I5ZVpQZgq.jpg",
    "releaseDate": "2026-11-05",
    "popularity": 4,
    "during": false,
@@ -566,13 +554,13 @@
    "confirmed": false
   },
   {
-   "id": 30017,
+   "id": 1260263,
    "section": "now",
-   "titlePt": "Close-Up",
-   "titleEn": "Close-Up",
-   "poster": "/a1qwDiH7bzFEWPiKuQJ0YqDbu3c.jpg",
-   "releaseDate": "1990-05-09",
-   "popularity": 3,
+   "titlePt": "Os Farofeiros 3",
+   "titleEn": "The Beachnickers 3",
+   "poster": "/8VINm6QWFqh2GgNQxIb9scxxe9w.jpg",
+   "releaseDate": "2026-11-05",
+   "popularity": 4,
    "during": false,
    "after": false,
    "confirmed": false
@@ -590,13 +578,13 @@
    "confirmed": false
   },
   {
-   "id": 464198,
+   "id": 30017,
    "section": "now",
-   "titlePt": "One Piece: Rei do Futebol dos Sonhos",
-   "titleEn": "One Piece: Dream Soccer King!",
-   "poster": "/dZMYhcTT3H8h93Epm2gCqPDBDmd.jpg",
-   "releaseDate": "2002-03-02",
-   "popularity": 2,
+   "titlePt": "Close-Up",
+   "titleEn": "Close-Up",
+   "poster": "/a1qwDiH7bzFEWPiKuQJ0YqDbu3c.jpg",
+   "releaseDate": "1990-05-09",
+   "popularity": 3,
    "during": false,
    "after": false,
    "confirmed": false
@@ -608,6 +596,18 @@
    "titleEn": "Back to the Beginning: Ozzy's Final Bow",
    "poster": "/tXzWYLsOfVGjkEO7o3rPbV9fv0k.jpg",
    "releaseDate": "2026-10-28",
+   "popularity": 3,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 464198,
+   "section": "now",
+   "titlePt": "One Piece: Rei do Futebol dos Sonhos",
+   "titleEn": "One Piece: Dream Soccer King!",
+   "poster": "/dZMYhcTT3H8h93Epm2gCqPDBDmd.jpg",
+   "releaseDate": "2002-03-02",
    "popularity": 2,
    "during": false,
    "after": false,
@@ -638,24 +638,24 @@
    "confirmed": false
   },
   {
-   "id": 1218032,
-   "section": "now",
-   "titlePt": "Super Charlie",
-   "titleEn": "Super Charlie",
-   "poster": "/dvvXC1HJ1BXriK7S9Z00p9XlevS.jpg",
-   "releaseDate": "2024-12-25",
-   "popularity": 2,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1393615,
    "section": "now",
    "titlePt": "Feito Pipa",
    "titleEn": "Gugu's World",
    "poster": "/r57aBaVsIzaMqUYlX6UwvX5duh2.jpg",
    "releaseDate": "2026-06-05",
+   "popularity": 2,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1218032,
+   "section": "now",
+   "titlePt": "Super Charlie",
+   "titleEn": "Super Charlie",
+   "poster": "/dvvXC1HJ1BXriK7S9Z00p9XlevS.jpg",
+   "releaseDate": "2024-12-25",
    "popularity": 2,
    "during": false,
    "after": false,
@@ -698,6 +698,18 @@
    "confirmed": false
   },
   {
+   "id": 1587351,
+   "section": "now",
+   "titlePt": "Verão da Lata",
+   "titleEn": "Summer High",
+   "poster": "/sfisKhq7gMadGapvyj6T3sj4zE6.jpg",
+   "releaseDate": "2026-12-03",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1277882,
    "section": "now",
    "titlePt": "As Crianças Estão Bem",
@@ -710,25 +722,13 @@
    "confirmed": false
   },
   {
-   "id": 1652192,
-   "section": "now",
-   "titlePt": "Finding Faith",
-   "titleEn": "Finding Faith",
-   "poster": "/rXJcc4NtXjDwskudYWo3jCsN6Va.jpg",
-   "releaseDate": "2026-11-04",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1003596,
    "section": "soon",
    "titlePt": "Vingadores: Doutor Destino",
    "titleEn": "Avengers: Doomsday",
    "poster": "/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
    "releaseDate": "2026-12-16",
-   "popularity": 307,
+   "popularity": 315,
    "during": false,
    "after": false,
    "confirmed": false
@@ -740,7 +740,7 @@
    "titleEn": "Dune: Part Three",
    "poster": "/1vqK5KEGbD8ItrxHZnvuvvdBhKe.jpg",
    "releaseDate": "2026-12-15",
-   "popularity": 100,
+   "popularity": 106,
    "during": false,
    "after": false,
    "confirmed": false
@@ -782,6 +782,18 @@
    "confirmed": false
   },
   {
+   "id": 1397375,
+   "section": "soon",
+   "titlePt": "A Última Praia",
+   "titleEn": "Life Is Life",
+   "poster": "/qvaD0vZ78w3hFuEBGyhpEkmHUOS.jpg",
+   "releaseDate": "2025-10-23",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1218412,
    "section": "soon",
    "titlePt": "Paraíso Prometido",
@@ -794,12 +806,12 @@
    "confirmed": false
   },
   {
-   "id": 1397375,
+   "id": 1216052,
    "section": "soon",
-   "titlePt": "A Última Praia",
-   "titleEn": "Life Is Life",
-   "poster": "/qvaD0vZ78w3hFuEBGyhpEkmHUOS.jpg",
-   "releaseDate": "2025-10-23",
+   "titlePt": "Oceânico",
+   "titleEn": "Oceanic",
+   "poster": "/ApJjwvubKHDxWNh2PcCv2EO5yxQ.jpg",
+   "releaseDate": "2026-12-24",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -830,18 +842,6 @@
    "confirmed": false
   },
   {
-   "id": 1216052,
-   "section": "soon",
-   "titlePt": "Oceânico",
-   "titleEn": "Oceanic",
-   "poster": "/ApJjwvubKHDxWNh2PcCv2EO5yxQ.jpg",
-   "releaseDate": "2026-12-24",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1802656,
    "section": "soon",
    "titlePt": "O Rio É o Mesmo",
@@ -866,6 +866,30 @@
    "confirmed": false
   },
   {
+   "id": 1542796,
+   "section": "soon",
+   "titlePt": "Ary",
+   "titleEn": "Ary",
+   "poster": "/mPN35ZXTU1l64zJj9ZKmXUtbptR.jpg",
+   "releaseDate": "2026-12-10",
+   "popularity": 0,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1477082,
+   "section": "soon",
+   "titlePt": "Para Vigo Me Voy!",
+   "titleEn": "Para Vigo Me Voy!",
+   "poster": "/2AaovPHwSoKgkH73MbdJVn5bOrB.jpg",
+   "releaseDate": "2026-12-10",
+   "popularity": 0,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1770999,
    "section": "soon",
    "titlePt": "Suspect: The Road Rage Killer",
@@ -878,23 +902,11 @@
    "confirmed": false
   },
   {
-   "id": 1420851,
+   "id": 1784668,
    "section": "soon",
-   "titlePt": "8 Segundos: O Desafio",
-   "titleEn": "8 Segundos: O Desafio",
-   "poster": "/ryE72jpPwARrdYDkFu00MtAnTdv.jpg",
-   "releaseDate": "2026-12-17",
-   "popularity": 0,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1542796,
-   "section": "soon",
-   "titlePt": "Ary",
-   "titleEn": "Ary",
-   "poster": "/mPN35ZXTU1l64zJj9ZKmXUtbptR.jpg",
+   "titlePt": "Sobre Memória e Esquecimento",
+   "titleEn": "Regarding Memory and Neglect",
+   "poster": "/4xmtxFcXkoV8PbeEO1SOrmaBPE5.jpg",
    "releaseDate": "2026-12-10",
    "popularity": 0,
    "during": false,
@@ -914,24 +926,24 @@
    "confirmed": false
   },
   {
-   "id": 1477082,
+   "id": 1847658,
    "section": "soon",
-   "titlePt": "Para Vigo Me Voy!",
-   "titleEn": "Para Vigo Me Voy!",
-   "poster": "/2AaovPHwSoKgkH73MbdJVn5bOrB.jpg",
-   "releaseDate": "2026-12-10",
+   "titlePt": "Numa Tarde como Essa",
+   "titleEn": "Late Afternoon",
+   "poster": "/ib0ij1ZQwoVEfnQQAgHNW8RdPaG.jpg",
+   "releaseDate": "2026-12-18",
    "popularity": 0,
    "during": false,
    "after": false,
    "confirmed": false
   },
   {
-   "id": 1784668,
+   "id": 1420851,
    "section": "soon",
-   "titlePt": "Sobre Memória e Esquecimento",
-   "titleEn": "Regarding Memory and Neglect",
-   "poster": "/4xmtxFcXkoV8PbeEO1SOrmaBPE5.jpg",
-   "releaseDate": "2026-12-10",
+   "titlePt": "8 Segundos: O Desafio",
+   "titleEn": "8 Segundos: O Desafio",
+   "poster": "/ryE72jpPwARrdYDkFu00MtAnTdv.jpg",
+   "releaseDate": "2026-12-17",
    "popularity": 0,
    "during": false,
    "after": false,
@@ -950,12 +962,12 @@
    "confirmed": false
   },
   {
-   "id": 1847658,
+   "id": 1861806,
    "section": "soon",
-   "titlePt": "Numa Tarde como Essa",
-   "titleEn": "Late Afternoon",
-   "poster": "/ib0ij1ZQwoVEfnQQAgHNW8RdPaG.jpg",
-   "releaseDate": "2026-12-18",
+   "titlePt": "Kúma",
+   "titleEn": "Kúma",
+   "poster": "/yWEyVCd5EEFngMOB6YzYUSJXuOC.jpg",
+   "releaseDate": "2026-12-15",
    "popularity": 0,
    "during": false,
    "after": false,
@@ -980,18 +992,6 @@
    "titleEn": "Cinco Júlias",
    "poster": "/x6d3EFmH8p7yx2W1sbZ5GDAEi9K.jpg",
    "releaseDate": "2026-12-24",
-   "popularity": 0,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1861806,
-   "section": "soon",
-   "titlePt": "Kúma",
-   "titleEn": "Kúma",
-   "poster": "/yWEyVCd5EEFngMOB6YzYUSJXuOC.jpg",
-   "releaseDate": "2026-12-15",
    "popularity": 0,
    "during": false,
    "after": false,
