@@ -43,5 +43,40 @@
     "filme": "Zona Zero",
     "durante": false,
     "depois": false
+  },
+  "1538497": {
+    "filme": "Enfeitiçadas: Bem-vindos a Hexe",
+    "durante": true,
+    "depois": false
+  },
+  "1400336": {
+    "filme": "Entrando Numa Grande Fria",
+    "durante": false,
+    "depois": false
+  },
+  "1286656": {
+    "filme": "Eu Sou o Rocky",
+    "durante": true,
+    "depois": false
+  },
+  "1437511": {
+    "filme": "Como Roubar um Banco",
+    "durante": false,
+    "depois": false
+  },
+  "891621": {
+    "filme": "Cavalo Selvagem Nove",
+    "durante": false,
+    "depois": false
+  },
+  "858035": {
+    "filme": "Klara e o Sol",
+    "durante": false,
+    "depois": false
+  },
+  "1280738": {
+    "filme": "Fúria Incansável",
+    "durante": false,
+    "depois": false
   }
 }
