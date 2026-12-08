@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T15:35:16.264Z",
+ "updatedAt": "2026-12-08T15:54:12.138Z",
  "movies": [
   {
    "id": 1300968,
@@ -446,18 +446,6 @@
    "confirmed": false
   },
   {
-   "id": 1074074,
-   "section": "now",
-   "titlePt": "O Ser Querido",
-   "titleEn": "The Beloved",
-   "poster": "/np85eyqM67U80U4mIlnB6X4dSnL.jpg",
-   "releaseDate": "2026-05-16",
-   "popularity": 5,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1061798,
    "section": "now",
    "titlePt": "Jim Queen à la Recherche de la Chloroqueer",
@@ -470,13 +458,25 @@
    "confirmed": false
   },
   {
-   "id": 1753205,
+   "id": 1401334,
    "section": "now",
-   "titlePt": "Rammstein: Live in Mexico City",
-   "titleEn": "Rammstein: Live in Mexico City",
-   "poster": "/6M4nPsDpV38qOI62gDmBvJFUx7s.jpg",
-   "releaseDate": "2026-11-04",
-   "popularity": 4,
+   "titlePt": "Pecadora",
+   "titleEn": "Pecadora",
+   "poster": "/3jLwNepjuZ3ZQWxxTft645SqG84.jpg",
+   "releaseDate": "2026-11-26",
+   "popularity": 5,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1074074,
+   "section": "now",
+   "titlePt": "O Ser Querido",
+   "titleEn": "The Beloved",
+   "poster": "/np85eyqM67U80U4mIlnB6X4dSnL.jpg",
+   "releaseDate": "2026-05-16",
+   "popularity": 5,
    "during": false,
    "after": false,
    "confirmed": false
@@ -518,6 +518,18 @@
    "confirmed": false
   },
   {
+   "id": 1376415,
+   "section": "now",
+   "titlePt": "The Money Maker - O Falsificador",
+   "titleEn": "The Money Maker",
+   "poster": "/r60UQDxVX3ayqlvUDdjPWUfD3x4.jpg",
+   "releaseDate": "2026-01-14",
+   "popularity": 4,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1307474,
    "section": "now",
    "titlePt": "Vicentina Pede Desculpas",
@@ -530,12 +542,12 @@
    "confirmed": false
   },
   {
-   "id": 1376415,
+   "id": 1753205,
    "section": "now",
-   "titlePt": "The Money Maker - O Falsificador",
-   "titleEn": "The Money Maker",
-   "poster": "/r60UQDxVX3ayqlvUDdjPWUfD3x4.jpg",
-   "releaseDate": "2026-01-14",
+   "titlePt": "Rammstein: Live in Mexico City",
+   "titleEn": "Rammstein: Live in Mexico City",
+   "poster": "/6M4nPsDpV38qOI62gDmBvJFUx7s.jpg",
+   "releaseDate": "2026-11-04",
    "popularity": 4,
    "during": false,
    "after": false,
@@ -566,6 +578,18 @@
    "confirmed": false
   },
   {
+   "id": 1515139,
+   "section": "now",
+   "titlePt": "Ozzy & Black Sabbath: Back to the Beginning",
+   "titleEn": "Back to the Beginning: Ozzy's Final Bow",
+   "poster": "/tXzWYLsOfVGjkEO7o3rPbV9fv0k.jpg",
+   "releaseDate": "2026-10-28",
+   "popularity": 3,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 30017,
    "section": "now",
    "titlePt": "Close-Up",
@@ -578,12 +602,12 @@
    "confirmed": false
   },
   {
-   "id": 1515139,
+   "id": 1154304,
    "section": "now",
-   "titlePt": "Ozzy & Black Sabbath: Back to the Beginning",
-   "titleEn": "Back to the Beginning: Ozzy's Final Bow",
-   "poster": "/tXzWYLsOfVGjkEO7o3rPbV9fv0k.jpg",
-   "releaseDate": "2026-10-28",
+   "titlePt": "Búfalo Kids",
+   "titleEn": "Búfalo Kids",
+   "poster": "/jnDoq3MjxcZbU5h7uT4oWDO7aGM.jpg",
+   "releaseDate": "2024-08-14",
    "popularity": 3,
    "during": false,
    "after": false,
@@ -602,13 +626,13 @@
    "confirmed": false
   },
   {
-   "id": 1154304,
+   "id": 1218032,
    "section": "now",
-   "titlePt": "Búfalo Kids",
-   "titleEn": "Búfalo Kids",
-   "poster": "/jnDoq3MjxcZbU5h7uT4oWDO7aGM.jpg",
-   "releaseDate": "2024-08-14",
-   "popularity": 3,
+   "titlePt": "Super Charlie",
+   "titleEn": "Super Charlie",
+   "poster": "/dvvXC1HJ1BXriK7S9Z00p9XlevS.jpg",
+   "releaseDate": "2024-12-25",
+   "popularity": 2,
    "during": false,
    "after": false,
    "confirmed": false
@@ -635,19 +659,7 @@
    "popularity": 2,
    "during": false,
    "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1218032,
-   "section": "now",
-   "titlePt": "Super Charlie",
-   "titleEn": "Super Charlie",
-   "poster": "/dvvXC1HJ1BXriK7S9Z00p9XlevS.jpg",
-   "releaseDate": "2024-12-25",
-   "popularity": 2,
-   "during": false,
-   "after": false,
-   "confirmed": false
+   "confirmed": true
   },
   {
    "id": 1253389,
@@ -704,18 +716,6 @@
    "titleEn": "Out of Love",
    "poster": "/dcrYTOab05vGKfEePZg6peX75K5.jpg",
    "releaseDate": "2025-12-03",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1135433,
-   "section": "now",
-   "titlePt": "100 Dias",
-   "titleEn": "100 Days",
-   "poster": "/wwzgPR1vbRxgI0bq2QT5Y8BkEMY.jpg",
-   "releaseDate": "2026-09-24",
    "popularity": 1,
    "during": false,
    "after": false,
