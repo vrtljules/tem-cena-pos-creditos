@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T02:42:45.218Z",
+ "updatedAt": "2026-12-14T02:26:08.269Z",
  "movies": [
   {
    "id": 1003596,
@@ -8,7 +8,7 @@
    "titleEn": "Avengers: Doomsday",
    "poster": "/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
    "releaseDate": "2026-12-15",
-   "popularity": 372,
+   "popularity": 379,
    "during": false,
    "after": false,
    "confirmed": false
@@ -32,7 +32,7 @@
    "titleEn": "Dune: Part Three",
    "poster": "/1vqK5KEGbD8ItrxHZnvuvvdBhKe.jpg",
    "releaseDate": "2026-12-15",
-   "popularity": 148,
+   "popularity": 147,
    "during": false,
    "after": false,
    "confirmed": false
@@ -44,7 +44,7 @@
    "titleEn": "How to Rob a Bank",
    "poster": "/6QOVs2PMyxHtE4tHiMZS1eIboxl.jpg",
    "releaseDate": "2026-11-10",
-   "popularity": 118,
+   "popularity": 123,
    "during": false,
    "after": false,
    "confirmed": true
@@ -62,26 +62,26 @@
    "confirmed": true
   },
   {
+   "id": 858035,
+   "section": "now",
+   "titlePt": "Klara e o Sol",
+   "titleEn": "Klara and the Sun",
+   "poster": "/8wRXqNTdKx2pkbijp35liBQ50Ml.jpg",
+   "releaseDate": "2026-10-21",
+   "popularity": 59,
+   "during": false,
+   "after": false,
+   "confirmed": true
+  },
+  {
    "id": 1538497,
    "section": "now",
    "titlePt": "Enfeitiçadas: Bem-vindos a Hexe",
    "titleEn": "Hexed",
    "poster": "/lhDdE2Uvis4Khtr1o366cAbnb57.jpg",
    "releaseDate": "2026-11-25",
-   "popularity": 60,
+   "popularity": 57,
    "during": true,
-   "after": false,
-   "confirmed": true
-  },
-  {
-   "id": 858035,
-   "section": "now",
-   "titlePt": "Klara e o Sol",
-   "titleEn": "Klara and the Sun",
-   "poster": "/cO85DOKRaAzkU9WFDfDSF9rt1Dk.jpg",
-   "releaseDate": "2026-10-21",
-   "popularity": 59,
-   "during": false,
    "after": false,
    "confirmed": true
   },
@@ -92,7 +92,7 @@
    "titleEn": "Ramayana: Rise of a Legend",
    "poster": "/lV7b3n4tqwlKGUsl72r3fI7COH1.jpg",
    "releaseDate": "2026-11-05",
-   "popularity": 51,
+   "popularity": 53,
    "during": false,
    "after": true,
    "confirmed": true
@@ -102,9 +102,9 @@
    "section": "now",
    "titlePt": "Godzilla Minus Zero",
    "titleEn": "Godzilla Minus Zero",
-   "poster": "/ebVZ8n64rtHsSItTei4EgTKzPVu.jpg",
+   "poster": "/s2A0cWaNVhF1K7CWPFrdTasWirH.jpg",
    "releaseDate": "2026-11-03",
-   "popularity": 51,
+   "popularity": 52,
    "during": false,
    "after": false,
    "confirmed": true
@@ -146,25 +146,37 @@
    "confirmed": true
   },
   {
-   "id": 940009,
-   "section": "now",
-   "titlePt": "Ray Gunn",
-   "titleEn": "Ray Gunn",
-   "poster": "/zSy4FqG1TLGxOewR8up3nuK7E5g.jpg",
-   "releaseDate": "2026-12-02",
-   "popularity": 32,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1408207,
    "section": "now",
    "titlePt": "O Nascimento de Cristo: ZERO D.C.",
    "titleEn": "Zero A.D.: The Birth of Christ",
    "poster": "/t7HF9jEVTOIG3DdCtPwWcQp7Vyd.jpg",
    "releaseDate": "2026-12-03",
-   "popularity": 29,
+   "popularity": 33,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1117898,
+   "section": "now",
+   "titlePt": "O Gatola da Cartola",
+   "titleEn": "The Cat in the Hat",
+   "poster": "/sAUr79TPVXMmZrpsqGh6xTH9jy6.jpg",
+   "releaseDate": "2026-10-31",
+   "popularity": 25,
+   "during": true,
+   "after": true,
+   "confirmed": true
+  },
+  {
+   "id": 940009,
+   "section": "now",
+   "titlePt": "Ray Gunn",
+   "titleEn": "Ray Gunn",
+   "poster": "/zSy4FqG1TLGxOewR8up3nuK7E5g.jpg",
+   "releaseDate": "2026-12-02",
+   "popularity": 25,
    "during": false,
    "after": false,
    "confirmed": false
@@ -179,18 +191,6 @@
    "popularity": 25,
    "during": true,
    "after": false,
-   "confirmed": true
-  },
-  {
-   "id": 1117898,
-   "section": "now",
-   "titlePt": "O Gatola da Cartola",
-   "titleEn": "The Cat in the Hat",
-   "poster": "/sAUr79TPVXMmZrpsqGh6xTH9jy6.jpg",
-   "releaseDate": "2026-10-31",
-   "popularity": 25,
-   "during": true,
-   "after": true,
    "confirmed": true
   },
   {
@@ -212,7 +212,7 @@
    "titleEn": "Behemoth!",
    "poster": "/uJga2NnCFaRldcFluPlVu5SsgxK.jpg",
    "releaseDate": "2026-12-02",
-   "popularity": 22,
+   "popularity": 21,
    "during": false,
    "after": false,
    "confirmed": false
@@ -236,7 +236,7 @@
    "titleEn": "Beware Boiúna",
    "poster": "/r2HKWQ4kCQsEEsCAQGn5qsl4H29.jpg",
    "releaseDate": "2026-10-01",
-   "popularity": 17,
+   "popularity": 18,
    "during": false,
    "after": false,
    "confirmed": false
@@ -248,31 +248,19 @@
    "titleEn": "All of a Sudden",
    "poster": "/fQ9Ihr6RYRYHpMq4ybA83URwAtN.jpg",
    "releaseDate": "2026-06-19",
-   "popularity": 12,
+   "popularity": 13,
    "during": false,
    "after": false,
    "confirmed": false
   },
   {
-   "id": 1299329,
+   "id": 1227877,
    "section": "now",
-   "titlePt": "Josephine: Fragmentos de um Crime",
-   "titleEn": "Josephine",
-   "poster": "/zmq4i0GZhy2KktKPhDB0REVSutM.jpg",
-   "releaseDate": "2026-11-19",
-   "popularity": 10,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1232569,
-   "section": "now",
-   "titlePt": "Pinóquio: Maldição de Madeira",
-   "titleEn": "Pinocchio: Unstrung",
-   "poster": "/wgO649swkzsI58q3ikpxYNvkwv7.jpg",
-   "releaseDate": "2026-07-22",
-   "popularity": 9,
+   "titlePt": "I Love Boosters",
+   "titleEn": "I Love Boosters",
+   "poster": "/nVxsc7XVd25M8zLfTAFHzeyAEde.jpg",
+   "releaseDate": "2026-05-21",
+   "popularity": 11,
    "during": false,
    "after": true,
    "confirmed": false
@@ -284,6 +272,18 @@
    "titleEn": "Leviticus",
    "poster": "/tA2pUPCx4TyWn6rkH4XtAsvMaYS.jpg",
    "releaseDate": "2026-06-17",
+   "popularity": 9,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1299329,
+   "section": "now",
+   "titlePt": "Josephine: Fragmentos de um Crime",
+   "titleEn": "Josephine",
+   "poster": "/zmq4i0GZhy2KktKPhDB0REVSutM.jpg",
+   "releaseDate": "2026-11-19",
    "popularity": 9,
    "during": false,
    "after": false,
@@ -302,15 +302,27 @@
    "confirmed": false
   },
   {
-   "id": 31767,
+   "id": 1404684,
    "section": "now",
-   "titlePt": "Os Demônios",
-   "titleEn": "The Devils",
-   "poster": "/8pL9MIyfqhQSwAATOz7U7tBF1Z1.jpg",
-   "releaseDate": "1971-07-16",
-   "popularity": 8,
+   "titlePt": "Apenas uma Ilusão",
+   "titleEn": "Just an Illusion",
+   "poster": "/t900fOIoXaIfztfBQqLunAysfTH.jpg",
+   "releaseDate": "2026-04-15",
+   "popularity": 9,
    "during": false,
    "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1232569,
+   "section": "now",
+   "titlePt": "Pinóquio: Maldição de Madeira",
+   "titleEn": "Pinocchio: Unstrung",
+   "poster": "/wgO649swkzsI58q3ikpxYNvkwv7.jpg",
+   "releaseDate": "2026-07-22",
+   "popularity": 8,
+   "during": false,
+   "after": true,
    "confirmed": false
   },
   {
@@ -320,30 +332,6 @@
    "titleEn": "The Incomer",
    "poster": "/ymRR1YD9qJ8E6iwAJZlM6o1QP9I.jpg",
    "releaseDate": "2026-09-04",
-   "popularity": 8,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1227877,
-   "section": "now",
-   "titlePt": "I Love Boosters",
-   "titleEn": "I Love Boosters",
-   "poster": "/nVxsc7XVd25M8zLfTAFHzeyAEde.jpg",
-   "releaseDate": "2026-05-21",
-   "popularity": 8,
-   "during": false,
-   "after": true,
-   "confirmed": false
-  },
-  {
-   "id": 1379486,
-   "section": "now",
-   "titlePt": "Psicopata Vitoriana",
-   "titleEn": "Victorian Psycho",
-   "poster": "/PknxspZqEf739GAC4L50jF9aNv.jpg",
-   "releaseDate": "2026-11-11",
    "popularity": 7,
    "during": false,
    "after": false,
@@ -362,24 +350,12 @@
    "confirmed": false
   },
   {
-   "id": 1404684,
+   "id": 1379486,
    "section": "now",
-   "titlePt": "Apenas uma Ilusão",
-   "titleEn": "Just an Illusion",
-   "poster": "/t900fOIoXaIfztfBQqLunAysfTH.jpg",
-   "releaseDate": "2026-04-15",
-   "popularity": 6,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1074074,
-   "section": "now",
-   "titlePt": "O Ser Querido",
-   "titleEn": "The Beloved",
-   "poster": "/np85eyqM67U80U4mIlnB6X4dSnL.jpg",
-   "releaseDate": "2026-05-16",
+   "titlePt": "Psicopata Vitoriana",
+   "titleEn": "Victorian Psycho",
+   "poster": "/PknxspZqEf739GAC4L50jF9aNv.jpg",
+   "releaseDate": "2026-11-11",
    "popularity": 6,
    "during": false,
    "after": false,
@@ -392,6 +368,18 @@
    "titleEn": "Jim Queen",
    "poster": "/bILLk1YLaCWmJrhBXXWfYqZpMr8.jpg",
    "releaseDate": "2026-06-17",
+   "popularity": 6,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1074074,
+   "section": "now",
+   "titlePt": "O Ser Querido",
+   "titleEn": "The Beloved",
+   "poster": "/np85eyqM67U80U4mIlnB6X4dSnL.jpg",
+   "releaseDate": "2026-05-16",
    "popularity": 6,
    "during": false,
    "after": false,
@@ -422,13 +410,25 @@
    "confirmed": false
   },
   {
+   "id": 1376415,
+   "section": "now",
+   "titlePt": "The Money Maker - O Falsificador",
+   "titleEn": "The Money Maker",
+   "poster": "/r60UQDxVX3ayqlvUDdjPWUfD3x4.jpg",
+   "releaseDate": "2026-01-14",
+   "popularity": 5,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1401334,
    "section": "now",
    "titlePt": "Pecadora",
    "titleEn": "Pecadora",
    "poster": "/3jLwNepjuZ3ZQWxxTft645SqG84.jpg",
    "releaseDate": "2026-11-26",
-   "popularity": 5,
+   "popularity": 4,
    "during": false,
    "after": false,
    "confirmed": false
@@ -470,18 +470,6 @@
    "confirmed": false
   },
   {
-   "id": 1376415,
-   "section": "now",
-   "titlePt": "The Money Maker - O Falsificador",
-   "titleEn": "The Money Maker",
-   "poster": "/r60UQDxVX3ayqlvUDdjPWUfD3x4.jpg",
-   "releaseDate": "2026-01-14",
-   "popularity": 4,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 975335,
    "section": "now",
    "titlePt": "Fernão de Magalhães",
@@ -494,13 +482,25 @@
    "confirmed": false
   },
   {
+   "id": 1260263,
+   "section": "now",
+   "titlePt": "Os Farofeiros 3",
+   "titleEn": "The Beachnickers 3",
+   "poster": "/8VINm6QWFqh2GgNQxIb9scxxe9w.jpg",
+   "releaseDate": "2026-11-05",
+   "popularity": 4,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1753205,
    "section": "now",
    "titlePt": "Rammstein: Live in Mexico City",
    "titleEn": "Rammstein: Live in Mexico City",
    "poster": "/6M4nPsDpV38qOI62gDmBvJFUx7s.jpg",
    "releaseDate": "2026-11-04",
-   "popularity": 4,
+   "popularity": 3,
    "during": false,
    "after": false,
    "confirmed": false
@@ -512,18 +512,6 @@
    "titleEn": "Parallel Tales",
    "poster": "/vyrIBiX5iD2c5Ru38DljRx9VgEm.jpg",
    "releaseDate": "2026-05-14",
-   "popularity": 4,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1260263,
-   "section": "now",
-   "titlePt": "Os Farofeiros 3",
-   "titleEn": "The Beachnickers 3",
-   "poster": "/8VINm6QWFqh2GgNQxIb9scxxe9w.jpg",
-   "releaseDate": "2026-11-05",
    "popularity": 3,
    "during": false,
    "after": false,
@@ -547,6 +535,18 @@
    "titlePt": "One Piece: O Reino de Chopper na Ilha dos Animais Estranhos",
    "titleEn": "One Piece: Chopper's Kingdom in the Strange Animal Island",
    "poster": "/oUMaaYH3Dr7B79XlrMsB8W1nxki.jpg",
+   "releaseDate": "2002-03-02",
+   "popularity": 3,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 464198,
+   "section": "now",
+   "titlePt": "One Piece: Rei do Futebol dos Sonhos",
+   "titleEn": "One Piece: Dream Soccer King!",
+   "poster": "/dZMYhcTT3H8h93Epm2gCqPDBDmd.jpg",
    "releaseDate": "2002-03-02",
    "popularity": 3,
    "during": false,
@@ -578,36 +578,12 @@
    "confirmed": false
   },
   {
-   "id": 464198,
-   "section": "now",
-   "titlePt": "One Piece: Rei do Futebol dos Sonhos",
-   "titleEn": "One Piece: Dream Soccer King!",
-   "poster": "/dZMYhcTT3H8h93Epm2gCqPDBDmd.jpg",
-   "releaseDate": "2002-03-02",
-   "popularity": 3,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1836128,
    "section": "now",
    "titlePt": "Consolar",
    "titleEn": "Consolar",
    "poster": "/zhCWoMnRjQhcYutlLYFTWrvHQ74.jpg",
    "releaseDate": "2026-11-06",
-   "popularity": 2,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1253389,
-   "section": "now",
-   "titlePt": "Reliquary",
-   "titleEn": "Reliquary",
-   "poster": null,
-   "releaseDate": "2026-11-21",
    "popularity": 2,
    "during": false,
    "after": false,
@@ -638,6 +614,30 @@
    "confirmed": false
   },
   {
+   "id": 1253389,
+   "section": "now",
+   "titlePt": "Reliquary",
+   "titleEn": "Reliquary",
+   "poster": null,
+   "releaseDate": "2026-11-21",
+   "popularity": 2,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 26606,
+   "section": "now",
+   "titlePt": "Performance",
+   "titleEn": "Performance",
+   "poster": "/yKuqk84TtTpj0nYZS5m680JmprG.jpg",
+   "releaseDate": "1970-08-03",
+   "popularity": 2,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1280405,
    "section": "now",
    "titlePt": "Guardiões do Reino",
@@ -662,25 +662,25 @@
    "confirmed": false
   },
   {
-   "id": 1397375,
-   "section": "now",
-   "titlePt": "A Última Praia",
-   "titleEn": "Life Is Life",
-   "poster": "/iwXvHcXoZ3LdgaYJTNa4mrFtSbB.jpg",
-   "releaseDate": "2025-10-23",
-   "popularity": 2,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1277882,
    "section": "now",
    "titlePt": "As Crianças Estão Bem",
    "titleEn": "Out of Love",
    "poster": "/dcrYTOab05vGKfEePZg6peX75K5.jpg",
    "releaseDate": "2025-12-03",
-   "popularity": 2,
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1397375,
+   "section": "now",
+   "titlePt": "A Última Praia",
+   "titleEn": "Life Is Life",
+   "poster": "/iwXvHcXoZ3LdgaYJTNa4mrFtSbB.jpg",
+   "releaseDate": "2025-10-23",
+   "popularity": 1,
    "during": false,
    "after": false,
    "confirmed": false
@@ -692,7 +692,19 @@
    "titleEn": "Andrew Lloyd Webber's Starlight Express: Live On-Stage",
    "poster": "/cQY8B61JZn0Gz8QeFa8c6D4OmCl.jpg",
    "releaseDate": "2026-11-26",
-   "popularity": 2,
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 464305,
+   "section": "now",
+   "titlePt": "Mire! O Rei do Beisebol Pirata",
+   "titleEn": "One Piece: Take Aim! The Pirate Baseball King",
+   "poster": "/7NJz6sLxEgk5a6u6WCBWs9qVo6i.jpg",
+   "releaseDate": "2004-03-06",
+   "popularity": 1,
    "during": false,
    "after": false,
    "confirmed": false
@@ -710,24 +722,12 @@
    "confirmed": false
   },
   {
-   "id": 1817447,
-   "section": "now",
-   "titlePt": "A Virada",
-   "titleEn": "A Virada",
-   "poster": "/r0uLkNiyNKpYFsl0WtbUiUYnMro.jpg",
-   "releaseDate": "2026-11-04",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1300926,
    "section": "soon",
    "titlePt": "Angry Birds 3: O Filme",
    "titleEn": "The Angry Birds Movie 3",
    "poster": "/xiDH4CAZoyQTEjiCXdb5XYtLAGx.jpg",
-   "releaseDate": "2026-12-06",
+   "releaseDate": "2026-12-23",
    "popularity": 20,
    "during": false,
    "after": false,
@@ -740,7 +740,7 @@
    "titleEn": "Coward",
    "poster": "/pePsTAhnEc7w7jUU3lI7l1SNnN9.jpg",
    "releaseDate": "2026-10-21",
-   "popularity": 11,
+   "popularity": 12,
    "during": false,
    "after": false,
    "confirmed": false
@@ -818,6 +818,18 @@
    "confirmed": false
   },
   {
+   "id": 1847658,
+   "section": "soon",
+   "titlePt": "Numa Tarde como Essa",
+   "titleEn": "Late Afternoon",
+   "poster": "/ib0ij1ZQwoVEfnQQAgHNW8RdPaG.jpg",
+   "releaseDate": "2026-12-18",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1280623,
    "section": "soon",
    "titlePt": "A Morte Não Se Farta",
@@ -836,18 +848,6 @@
    "titleEn": "Five Júlias",
    "poster": "/fJVkyK2BH91LXyr1b4fX0E39g7S.jpg",
    "releaseDate": "2026-12-24",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1847658,
-   "section": "soon",
-   "titlePt": "Numa Tarde como Essa",
-   "titleEn": "Late Afternoon",
-   "poster": "/ib0ij1ZQwoVEfnQQAgHNW8RdPaG.jpg",
-   "releaseDate": "2026-12-18",
    "popularity": 1,
    "during": false,
    "after": false,
