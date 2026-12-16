@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T05:00:07.120Z",
+ "updatedAt": "2026-12-16T20:14:49.348Z",
  "movies": [
   {
    "id": 1003596,
@@ -44,7 +44,7 @@
    "titleEn": "How to Rob a Bank",
    "poster": "/6QOVs2PMyxHtE4tHiMZS1eIboxl.jpg",
    "releaseDate": "2026-11-10",
-   "popularity": 113,
+   "popularity": 94,
    "during": false,
    "after": false,
    "confirmed": true
@@ -56,7 +56,7 @@
    "titleEn": "You Can See Everything",
    "poster": "/l2AEzJ4AQn1p67RKNfYlskvFSAJ.jpg",
    "releaseDate": "2026-10-16",
-   "popularity": 77,
+   "popularity": 73,
    "during": false,
    "after": false,
    "confirmed": true
@@ -92,7 +92,7 @@
    "titleEn": "Hexed",
    "poster": "/lhDdE2Uvis4Khtr1o366cAbnb57.jpg",
    "releaseDate": "2026-11-25",
-   "popularity": 51,
+   "popularity": 50,
    "during": true,
    "after": false,
    "confirmed": true
@@ -116,7 +116,7 @@
    "titleEn": "Focker In-Law",
    "poster": "/aoJYSUEBOS1MYEf4nqjsH0K3PWB.jpg",
    "releaseDate": "2026-11-21",
-   "popularity": 37,
+   "popularity": 36,
    "during": false,
    "after": false,
    "confirmed": true
@@ -128,7 +128,7 @@
    "titleEn": "Zero A.D.: The Birth of Christ",
    "poster": "/t7HF9jEVTOIG3DdCtPwWcQp7Vyd.jpg",
    "releaseDate": "2026-12-03",
-   "popularity": 37,
+   "popularity": 36,
    "during": false,
    "after": false,
    "confirmed": false
@@ -170,18 +170,6 @@
    "confirmed": true
   },
   {
-   "id": 1117898,
-   "section": "now",
-   "titlePt": "O Gatola da Cartola",
-   "titleEn": "The Cat in the Hat",
-   "poster": "/sAUr79TPVXMmZrpsqGh6xTH9jy6.jpg",
-   "releaseDate": "2026-10-31",
-   "popularity": 23,
-   "during": true,
-   "after": true,
-   "confirmed": true
-  },
-  {
    "id": 1452168,
    "section": "now",
    "titlePt": "Behemoth! Uma Vida Composta em Peças",
@@ -206,18 +194,6 @@
    "confirmed": false
   },
   {
-   "id": 891621,
-   "section": "now",
-   "titlePt": "Cavalo Selvagem Nove",
-   "titleEn": "Wild Horse Nine",
-   "poster": "/xqxE6qkEKuBeXInpfLtp6WYZlZA.jpg",
-   "releaseDate": "2026-10-30",
-   "popularity": 19,
-   "during": false,
-   "after": false,
-   "confirmed": true
-  },
-  {
    "id": 1244523,
    "section": "now",
    "titlePt": "Boiúna - Terror no Amazonas",
@@ -230,25 +206,13 @@
    "confirmed": false
   },
   {
-   "id": 1476614,
+   "id": 1437981,
    "section": "now",
-   "titlePt": "O Sentido da Vida",
-   "titleEn": "All of a Sudden",
-   "poster": "/fQ9Ihr6RYRYHpMq4ybA83URwAtN.jpg",
-   "releaseDate": "2026-06-19",
-   "popularity": 11,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1404684,
-   "section": "now",
-   "titlePt": "Apenas uma Ilusão",
-   "titleEn": "Just an Illusion",
-   "poster": "/t900fOIoXaIfztfBQqLunAysfTH.jpg",
-   "releaseDate": "2026-04-15",
-   "popularity": 11,
+   "titlePt": "Covarde",
+   "titleEn": "Coward",
+   "poster": "/pePsTAhnEc7w7jUU3lI7l1SNnN9.jpg",
+   "releaseDate": "2026-10-21",
+   "popularity": 13,
    "during": false,
    "after": false,
    "confirmed": false
@@ -263,6 +227,18 @@
    "popularity": 10,
    "during": false,
    "after": true,
+   "confirmed": false
+  },
+  {
+   "id": 1404684,
+   "section": "now",
+   "titlePt": "Apenas uma Ilusão",
+   "titleEn": "Just an Illusion",
+   "poster": "/t900fOIoXaIfztfBQqLunAysfTH.jpg",
+   "releaseDate": "2026-04-15",
+   "popularity": 10,
+   "during": false,
+   "after": false,
    "confirmed": false
   },
   {
@@ -302,6 +278,18 @@
    "confirmed": false
   },
   {
+   "id": 1397485,
+   "section": "now",
+   "titlePt": "Girls Like Girls: Uma História de Amor Entre Garotas",
+   "titleEn": "Girls Like Girls",
+   "poster": "/dBaJFZVqroSUHNErRz4ftkThvks.jpg",
+   "releaseDate": "2026-06-18",
+   "popularity": 8,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1299329,
    "section": "now",
    "titlePt": "Josephine: Fragmentos de um Crime",
@@ -326,18 +314,6 @@
    "confirmed": false
   },
   {
-   "id": 1397485,
-   "section": "now",
-   "titlePt": "Girls Like Girls: Uma História de Amor Entre Garotas",
-   "titleEn": "Girls Like Girls",
-   "poster": "/dBaJFZVqroSUHNErRz4ftkThvks.jpg",
-   "releaseDate": "2026-06-18",
-   "popularity": 7,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1554956,
    "section": "now",
    "titlePt": "O Intruso",
@@ -345,6 +321,66 @@
    "poster": "/ymRR1YD9qJ8E6iwAJZlM6o1QP9I.jpg",
    "releaseDate": "2026-09-04",
    "popularity": 5,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1074074,
+   "section": "now",
+   "titlePt": "O Ser Querido",
+   "titleEn": "The Beloved",
+   "poster": "/np85eyqM67U80U4mIlnB6X4dSnL.jpg",
+   "releaseDate": "2026-05-16",
+   "popularity": 5,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1720486,
+   "section": "now",
+   "titlePt": "Lilo & Scratch",
+   "titleEn": "Lilo & Scratch",
+   "poster": "/4dtJOWyqKofHa6cAyv96lk5MkFs.jpg",
+   "releaseDate": "2026-11-25",
+   "popularity": 5,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1476746,
+   "section": "now",
+   "titlePt": "A Última Entrega",
+   "titleEn": "The Florist",
+   "poster": "/iVYJbqGrAgwPAcihayklVRd7ZMF.jpg",
+   "releaseDate": "2026-09-24",
+   "popularity": 5,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1401334,
+   "section": "now",
+   "titlePt": "Pecadora",
+   "titleEn": "Pecadora",
+   "poster": "/3jLwNepjuZ3ZQWxxTft645SqG84.jpg",
+   "releaseDate": "2026-11-26",
+   "popularity": 4,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1330421,
+   "section": "now",
+   "titlePt": "Lago dos Ossos",
+   "titleEn": "Bone Lake",
+   "poster": "/c8yxBsUmlotN4VHLXrCzz5kpwZo.jpg",
+   "releaseDate": "2025-10-02",
+   "popularity": 4,
    "during": false,
    "after": false,
    "confirmed": false
@@ -374,30 +410,6 @@
    "confirmed": false
   },
   {
-   "id": 1330421,
-   "section": "now",
-   "titlePt": "Lago dos Ossos",
-   "titleEn": "Bone Lake",
-   "poster": "/c8yxBsUmlotN4VHLXrCzz5kpwZo.jpg",
-   "releaseDate": "2025-10-02",
-   "popularity": 4,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1157869,
-   "section": "now",
-   "titlePt": "Contos Paralelos",
-   "titleEn": "Parallel Tales",
-   "poster": "/vyrIBiX5iD2c5Ru38DljRx9VgEm.jpg",
-   "releaseDate": "2026-05-14",
-   "popularity": 3,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 975335,
    "section": "now",
    "titlePt": "Fernão de Magalhães",
@@ -416,6 +428,18 @@
    "titleEn": "One Piece: Chopper's Kingdom in the Strange Animal Island",
    "poster": "/oUMaaYH3Dr7B79XlrMsB8W1nxki.jpg",
    "releaseDate": "2002-03-02",
+   "popularity": 3,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1157869,
+   "section": "now",
+   "titlePt": "Contos Paralelos",
+   "titleEn": "Parallel Tales",
+   "poster": "/vyrIBiX5iD2c5Ru38DljRx9VgEm.jpg",
+   "releaseDate": "2026-05-14",
    "popularity": 3,
    "during": false,
    "after": false,
@@ -470,12 +494,12 @@
    "confirmed": false
   },
   {
-   "id": 26606,
+   "id": 117404,
    "section": "now",
-   "titlePt": "Performance",
-   "titleEn": "Performance",
-   "poster": "/yKuqk84TtTpj0nYZS5m680JmprG.jpg",
-   "releaseDate": "1970-08-03",
+   "titlePt": "ABC África",
+   "titleEn": "ABC Africa",
+   "poster": "/mRtbkFt1bXNrlYMC3OJWYX4IYht.jpg",
+   "releaseDate": "2001-10-24",
    "popularity": 2,
    "during": false,
    "after": false,
@@ -494,36 +518,12 @@
    "confirmed": false
   },
   {
-   "id": 1253389,
+   "id": 26606,
    "section": "now",
-   "titlePt": "Reliquary",
-   "titleEn": "Reliquary",
-   "poster": null,
-   "releaseDate": "2026-11-21",
-   "popularity": 2,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 36265,
-   "section": "now",
-   "titlePt": "Simão do Deserto",
-   "titleEn": "Simon of the Desert",
-   "poster": "/dKnBlUJpMFFaZKPuZV0FkCY146C.jpg",
-   "releaseDate": "1965-08-27",
-   "popularity": 2,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 117404,
-   "section": "now",
-   "titlePt": "ABC África",
-   "titleEn": "ABC Africa",
-   "poster": "/mRtbkFt1bXNrlYMC3OJWYX4IYht.jpg",
-   "releaseDate": "2001-10-24",
+   "titlePt": "Performance",
+   "titleEn": "Performance",
+   "poster": "/yKuqk84TtTpj0nYZS5m680JmprG.jpg",
+   "releaseDate": "1970-08-03",
    "popularity": 2,
    "during": false,
    "after": false,
@@ -536,7 +536,19 @@
    "titleEn": "Out of the Nest",
    "poster": "/c1W7gyvpfu92ZkB7oPkRabgu9Uh.jpg",
    "releaseDate": "2024-09-05",
-   "popularity": 1,
+   "popularity": 2,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1253389,
+   "section": "now",
+   "titlePt": "Reliquary",
+   "titleEn": "Reliquary",
+   "poster": null,
+   "releaseDate": "2026-11-21",
+   "popularity": 2,
    "during": false,
    "after": false,
    "confirmed": false
@@ -548,18 +560,6 @@
    "titleEn": "The Unthinkable Daughter",
    "poster": "/pO3BpFyC9B2fnfByJulxjs3hM4P.jpg",
    "releaseDate": "2026-11-11",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1277882,
-   "section": "now",
-   "titlePt": "As Crianças Estão Bem",
-   "titleEn": "Out of Love",
-   "poster": "/dcrYTOab05vGKfEePZg6peX75K5.jpg",
-   "releaseDate": "2025-12-03",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -590,24 +590,24 @@
    "confirmed": false
   },
   {
-   "id": 1397375,
+   "id": 36265,
    "section": "now",
-   "titlePt": "A Última Praia",
-   "titleEn": "Life Is Life",
-   "poster": "/iwXvHcXoZ3LdgaYJTNa4mrFtSbB.jpg",
-   "releaseDate": "2025-10-23",
+   "titlePt": "Simão do Deserto",
+   "titleEn": "Simon of the Desert",
+   "poster": "/dKnBlUJpMFFaZKPuZV0FkCY146C.jpg",
+   "releaseDate": "1965-08-27",
    "popularity": 1,
    "during": false,
    "after": false,
    "confirmed": false
   },
   {
-   "id": 1542796,
+   "id": 1277882,
    "section": "now",
-   "titlePt": "Ary",
-   "titleEn": "Ary",
-   "poster": "/mPN35ZXTU1l64zJj9ZKmXUtbptR.jpg",
-   "releaseDate": "2026-12-10",
+   "titlePt": "As Crianças Estão Bem",
+   "titleEn": "Out of Love",
+   "poster": "/dcrYTOab05vGKfEePZg6peX75K5.jpg",
+   "releaseDate": "2025-12-03",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -626,18 +626,6 @@
    "confirmed": false
   },
   {
-   "id": 1793945,
-   "section": "now",
-   "titlePt": "Camisas Negras",
-   "titleEn": "Black Shirts",
-   "poster": "/dTCJZpYurHxPbipqDw9NVL43QG5.jpg",
-   "releaseDate": "2026-11-19",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1817963,
    "section": "now",
    "titlePt": "Malu Tatu",
@@ -650,12 +638,36 @@
    "confirmed": false
   },
   {
-   "id": 1815438,
+   "id": 1542796,
    "section": "now",
-   "titlePt": "erōtikós",
-   "titleEn": "erōtikós",
-   "poster": "/w1Lk1jynfYEAmQxuLfpZX8TIcSo.jpg",
-   "releaseDate": "2026-11-16",
+   "titlePt": "Ary",
+   "titleEn": "Ary",
+   "poster": "/mPN35ZXTU1l64zJj9ZKmXUtbptR.jpg",
+   "releaseDate": "2026-12-10",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1397375,
+   "section": "now",
+   "titlePt": "A Última Praia",
+   "titleEn": "Life Is Life",
+   "poster": "/iwXvHcXoZ3LdgaYJTNa4mrFtSbB.jpg",
+   "releaseDate": "2025-10-23",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1793945,
+   "section": "now",
+   "titlePt": "Camisas Negras",
+   "titleEn": "Black Shirts",
+   "poster": "/dTCJZpYurHxPbipqDw9NVL43QG5.jpg",
+   "releaseDate": "2026-11-19",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -686,12 +698,12 @@
    "confirmed": false
   },
   {
-   "id": 1472651,
+   "id": 1815438,
    "section": "now",
-   "titlePt": "Talismã",
-   "titleEn": "Talented",
-   "poster": "/kQVBAFzvQZm2WfXbFQK6DNgGhU6.jpg",
-   "releaseDate": "2026-12-10",
+   "titlePt": "erōtikós",
+   "titleEn": "erōtikós",
+   "poster": "/w1Lk1jynfYEAmQxuLfpZX8TIcSo.jpg",
+   "releaseDate": "2026-11-16",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -704,18 +716,6 @@
    "titleEn": "NMIXX 1ST WORLD TOUR 〈EPISODE 1: ZERO FRONTIER〉 FINALE IN INCHEON LIVE VIEWING",
    "poster": "/pjkFMUo2Cm4mQkveSeInd7m1Iwq.jpg",
    "releaseDate": "2026-11-29",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1872848,
-   "section": "now",
-   "titlePt": "Espiral",
-   "titleEn": "Spiral",
-   "poster": "/mzXoDM9vXCtnQXuDlLmICJNLL3S.jpg",
-   "releaseDate": "2026-12-14",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -752,19 +752,7 @@
    "titleEn": "The Angry Birds Movie 3",
    "poster": "/xiDH4CAZoyQTEjiCXdb5XYtLAGx.jpg",
    "releaseDate": "2026-12-23",
-   "popularity": 21,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1437981,
-   "section": "soon",
-   "titlePt": "Covarde",
-   "titleEn": "Coward",
-   "poster": "/pePsTAhnEc7w7jUU3lI7l1SNnN9.jpg",
-   "releaseDate": "2026-10-21",
-   "popularity": 13,
+   "popularity": 24,
    "during": false,
    "after": false,
    "confirmed": false
@@ -830,24 +818,24 @@
    "confirmed": false
   },
   {
-   "id": 1443069,
-   "section": "soon",
-   "titlePt": "3xHelô",
-   "titleEn": "3xHelô",
-   "poster": "/uD8ScsbQgz6EsXU2GyvdyTbQEMe.jpg",
-   "releaseDate": "2026-12-31",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1216052,
    "section": "soon",
    "titlePt": "Oceânico",
    "titleEn": "Oceanic",
    "poster": "/ApJjwvubKHDxWNh2PcCv2EO5yxQ.jpg",
    "releaseDate": "2026-12-24",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1443069,
+   "section": "soon",
+   "titlePt": "3xHelô",
+   "titleEn": "3xHelô",
+   "poster": "/uD8ScsbQgz6EsXU2GyvdyTbQEMe.jpg",
+   "releaseDate": "2026-12-31",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -926,11 +914,11 @@
    "confirmed": false
   },
   {
-   "id": 1701996,
+   "id": 1861086,
    "section": "soon",
-   "titlePt": "Quando a Noite Brilha",
-   "titleEn": "When the Night Shines",
-   "poster": "/hn9ytbmRFkXAgObRplJwSXBuRqx.jpg",
+   "titlePt": "Mão Humana Diz Olá",
+   "titleEn": "Human Hand Says Hi",
+   "poster": "/j3pBf6l688lXnbkPWZAj4ffiv8a.jpg",
    "releaseDate": "2027-01-01",
    "popularity": 0,
    "during": false,
@@ -938,11 +926,11 @@
    "confirmed": false
   },
   {
-   "id": 1861086,
+   "id": 1701996,
    "section": "soon",
-   "titlePt": "Mão Humana Diz Olá",
-   "titleEn": "Human Hand Says Hi",
-   "poster": "/j3pBf6l688lXnbkPWZAj4ffiv8a.jpg",
+   "titlePt": "Quando a Noite Brilha",
+   "titleEn": "When the Night Shines",
+   "poster": "/hn9ytbmRFkXAgObRplJwSXBuRqx.jpg",
    "releaseDate": "2027-01-01",
    "popularity": 0,
    "during": false,
