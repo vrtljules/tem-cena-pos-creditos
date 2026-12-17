@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T20:14:49.348Z",
+ "updatedAt": "2026-12-17T03:10:17.969Z",
  "movies": [
   {
    "id": 1003596,
@@ -8,7 +8,7 @@
    "titleEn": "Avengers: Doomsday",
    "poster": "/j8ThEXgdGWYg1uWdSqygOSnlIA2.jpg",
    "releaseDate": "2026-12-16",
-   "popularity": 707,
+   "popularity": 1326,
    "during": false,
    "after": false,
    "confirmed": false
@@ -20,7 +20,7 @@
    "titleEn": "Dune: Part Three",
    "poster": "/1vqK5KEGbD8ItrxHZnvuvvdBhKe.jpg",
    "releaseDate": "2026-12-15",
-   "popularity": 313,
+   "popularity": 358,
    "during": false,
    "after": false,
    "confirmed": false
@@ -44,19 +44,7 @@
    "titleEn": "How to Rob a Bank",
    "poster": "/6QOVs2PMyxHtE4tHiMZS1eIboxl.jpg",
    "releaseDate": "2026-11-10",
-   "popularity": 94,
-   "during": false,
-   "after": false,
-   "confirmed": true
-  },
-  {
-   "id": 1765072,
-   "section": "now",
-   "titlePt": "Tudo Pode Ser Visto",
-   "titleEn": "You Can See Everything",
-   "poster": "/l2AEzJ4AQn1p67RKNfYlskvFSAJ.jpg",
-   "releaseDate": "2026-10-16",
-   "popularity": 73,
+   "popularity": 76,
    "during": false,
    "after": false,
    "confirmed": true
@@ -70,6 +58,18 @@
    "releaseDate": "2026-11-06",
    "popularity": 73,
    "during": true,
+   "after": false,
+   "confirmed": true
+  },
+  {
+   "id": 1765072,
+   "section": "now",
+   "titlePt": "Tudo Pode Ser Visto",
+   "titleEn": "You Can See Everything",
+   "poster": "/l2AEzJ4AQn1p67RKNfYlskvFSAJ.jpg",
+   "releaseDate": "2026-10-16",
+   "popularity": 69,
+   "during": false,
    "after": false,
    "confirmed": true
   },
@@ -128,7 +128,19 @@
    "titleEn": "Zero A.D.: The Birth of Christ",
    "poster": "/t7HF9jEVTOIG3DdCtPwWcQp7Vyd.jpg",
    "releaseDate": "2026-12-03",
-   "popularity": 36,
+   "popularity": 35,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1379486,
+   "section": "now",
+   "titlePt": "Psicopata Vitoriana",
+   "titleEn": "Victorian Psycho",
+   "poster": "/PknxspZqEf739GAC4L50jF9aNv.jpg",
+   "releaseDate": "2026-11-11",
+   "popularity": 35,
    "during": false,
    "after": false,
    "confirmed": false
@@ -146,23 +158,11 @@
    "confirmed": false
   },
   {
-   "id": 1379486,
-   "section": "now",
-   "titlePt": "Psicopata Vitoriana",
-   "titleEn": "Victorian Psycho",
-   "poster": "/PknxspZqEf739GAC4L50jF9aNv.jpg",
-   "releaseDate": "2026-11-11",
-   "popularity": 30,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1280738,
    "section": "now",
    "titlePt": "Fúria Incansável",
    "titleEn": "The Furious",
-   "poster": "/s7hNelWMQCqPTYhZHCtUaSd4hvC.jpg",
+   "poster": "/AsDF2DNjEPb3y7T6DRw8LiWN77P.jpg",
    "releaseDate": "2026-06-10",
    "popularity": 24,
    "during": false,
@@ -272,7 +272,7 @@
    "titleEn": "Pinocchio: Unstrung",
    "poster": "/wgO649swkzsI58q3ikpxYNvkwv7.jpg",
    "releaseDate": "2026-07-22",
-   "popularity": 8,
+   "popularity": 9,
    "during": false,
    "after": true,
    "confirmed": false
@@ -284,7 +284,7 @@
    "titleEn": "Girls Like Girls",
    "poster": "/dBaJFZVqroSUHNErRz4ftkThvks.jpg",
    "releaseDate": "2026-06-18",
-   "popularity": 8,
+   "popularity": 9,
    "during": false,
    "after": false,
    "confirmed": false
@@ -356,7 +356,7 @@
    "titleEn": "The Florist",
    "poster": "/iVYJbqGrAgwPAcihayklVRd7ZMF.jpg",
    "releaseDate": "2026-09-24",
-   "popularity": 5,
+   "popularity": 4,
    "during": false,
    "after": false,
    "confirmed": false
@@ -368,18 +368,6 @@
    "titleEn": "Pecadora",
    "poster": "/3jLwNepjuZ3ZQWxxTft645SqG84.jpg",
    "releaseDate": "2026-11-26",
-   "popularity": 4,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1330421,
-   "section": "now",
-   "titlePt": "Lago dos Ossos",
-   "titleEn": "Bone Lake",
-   "poster": "/c8yxBsUmlotN4VHLXrCzz5kpwZo.jpg",
-   "releaseDate": "2025-10-02",
    "popularity": 4,
    "during": false,
    "after": false,
@@ -405,6 +393,18 @@
    "poster": "/fDbaWhJd1H3WTlScidizriOm2hk.jpg",
    "releaseDate": "2001-03-03",
    "popularity": 4,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1330421,
+   "section": "now",
+   "titlePt": "Lago dos Ossos",
+   "titleEn": "Bone Lake",
+   "poster": "/c8yxBsUmlotN4VHLXrCzz5kpwZo.jpg",
+   "releaseDate": "2025-10-02",
+   "popularity": 3,
    "during": false,
    "after": false,
    "confirmed": false
@@ -728,7 +728,7 @@
    "titleEn": "Paper Tiger",
    "poster": "/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
    "releaseDate": "2026-11-13",
-   "popularity": 58,
+   "popularity": 72,
    "during": false,
    "after": false,
    "confirmed": false
@@ -740,7 +740,7 @@
    "titleEn": "Jumanji: Open World",
    "poster": "/AfkMmf0xkazKDgtFjN0mHcW4DYN.jpg",
    "releaseDate": "2026-12-23",
-   "popularity": 29,
+   "popularity": 31,
    "during": false,
    "after": false,
    "confirmed": false
@@ -942,7 +942,7 @@
    "section": "soon",
    "titlePt": "Máquina Abdutora",
    "titleEn": "Máquina Abdutora",
-   "poster": null,
+   "poster": "/mFjsFT2p7Xm1viQH5Xvpkl8lUZv.jpg",
    "releaseDate": "2027-01-01",
    "popularity": 0,
    "during": false,
