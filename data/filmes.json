@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T21:02:50.535Z",
+ "updatedAt": "2026-12-19T01:59:00.904Z",
  "movies": [
   {
    "id": 1003596,
@@ -8,7 +8,7 @@
    "titleEn": "Avengers: Doomsday",
    "poster": "/j8ThEXgdGWYg1uWdSqygOSnlIA2.jpg",
    "releaseDate": "2026-12-15",
-   "popularity": 1624,
+   "popularity": 1743,
    "during": false,
    "after": false,
    "confirmed": false
@@ -44,7 +44,7 @@
    "titleEn": "Ramayana: Rise of a Legend",
    "poster": "/lV7b3n4tqwlKGUsl72r3fI7COH1.jpg",
    "releaseDate": "2026-11-05",
-   "popularity": 101,
+   "popularity": 105,
    "during": false,
    "after": true,
    "confirmed": true
@@ -56,7 +56,7 @@
    "titleEn": "I Play Rocky",
    "poster": "/DFmXHiHe1D18lUWsjiTvSlbV8f.jpg",
    "releaseDate": "2026-11-06",
-   "popularity": 89,
+   "popularity": 93,
    "during": true,
    "after": false,
    "confirmed": true
@@ -128,7 +128,7 @@
    "titleEn": "Focker In-Law",
    "poster": "/aoJYSUEBOS1MYEf4nqjsH0K3PWB.jpg",
    "releaseDate": "2026-11-21",
-   "popularity": 32,
+   "popularity": 31,
    "during": false,
    "after": false,
    "confirmed": true
@@ -356,7 +356,7 @@
    "titleEn": "The Florist",
    "poster": "/iVYJbqGrAgwPAcihayklVRd7ZMF.jpg",
    "releaseDate": "2026-09-24",
-   "popularity": 5,
+   "popularity": 4,
    "during": false,
    "after": false,
    "confirmed": false
@@ -554,24 +554,24 @@
    "confirmed": false
   },
   {
-   "id": 1277882,
-   "section": "now",
-   "titlePt": "As Crianças Estão Bem",
-   "titleEn": "Out of Love",
-   "poster": "/dcrYTOab05vGKfEePZg6peX75K5.jpg",
-   "releaseDate": "2025-12-03",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 50254,
    "section": "now",
    "titlePt": "Edvard Munch",
    "titleEn": "Edvard Munch",
    "poster": "/aXAkJld5UTIa0nijWvDm7DcyBe0.jpg",
    "releaseDate": "1974-11-12",
+   "popularity": 2,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1277882,
+   "section": "now",
+   "titlePt": "As Crianças Estão Bem",
+   "titleEn": "Out of Love",
+   "poster": "/dcrYTOab05vGKfEePZg6peX75K5.jpg",
+   "releaseDate": "2025-12-03",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -728,7 +728,7 @@
    "titleEn": "Paper Tiger",
    "poster": "/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
    "releaseDate": "2026-11-13",
-   "popularity": 64,
+   "popularity": 69,
    "during": false,
    "after": false,
    "confirmed": false
@@ -764,7 +764,7 @@
    "titleEn": "Queen at Sea",
    "poster": "/1cjodpelW7hTxpyDv3rNk3OW3ZG.jpg",
    "releaseDate": "2026-09-18",
-   "popularity": 3,
+   "popularity": 4,
    "during": false,
    "after": false,
    "confirmed": false
