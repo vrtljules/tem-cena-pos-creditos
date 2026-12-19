@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T15:48:19.549Z",
+ "updatedAt": "2026-12-19T20:11:46.944Z",
  "movies": [
   {
    "id": 1003596,
@@ -218,18 +218,6 @@
    "confirmed": false
   },
   {
-   "id": 1227877,
-   "section": "now",
-   "titlePt": "I Love Boosters",
-   "titleEn": "I Love Boosters",
-   "poster": "/nVxsc7XVd25M8zLfTAFHzeyAEde.jpg",
-   "releaseDate": "2026-05-21",
-   "popularity": 9,
-   "during": false,
-   "after": true,
-   "confirmed": false
-  },
-  {
    "id": 1397485,
    "section": "now",
    "titlePt": "Girls Like Girls: Uma História de Amor Entre Garotas",
@@ -254,15 +242,15 @@
    "confirmed": false
   },
   {
-   "id": 1404684,
+   "id": 1227877,
    "section": "now",
-   "titlePt": "Apenas uma Ilusão",
-   "titleEn": "Just an Illusion",
-   "poster": "/t900fOIoXaIfztfBQqLunAysfTH.jpg",
-   "releaseDate": "2026-04-15",
-   "popularity": 8,
+   "titlePt": "I Love Boosters",
+   "titleEn": "I Love Boosters",
+   "poster": "/nVxsc7XVd25M8zLfTAFHzeyAEde.jpg",
+   "releaseDate": "2026-05-21",
+   "popularity": 9,
    "during": false,
-   "after": false,
+   "after": true,
    "confirmed": false
   },
   {
@@ -287,6 +275,18 @@
    "popularity": 8,
    "during": false,
    "after": true,
+   "confirmed": false
+  },
+  {
+   "id": 1404684,
+   "section": "now",
+   "titlePt": "Apenas uma Ilusão",
+   "titleEn": "Just an Illusion",
+   "poster": "/t900fOIoXaIfztfBQqLunAysfTH.jpg",
+   "releaseDate": "2026-04-15",
+   "popularity": 8,
+   "during": false,
+   "after": false,
    "confirmed": false
   },
   {
@@ -356,6 +356,18 @@
    "titleEn": "The Florist",
    "poster": "/iVYJbqGrAgwPAcihayklVRd7ZMF.jpg",
    "releaseDate": "2026-09-24",
+   "popularity": 4,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1376415,
+   "section": "now",
+   "titlePt": "The Money Maker - O Falsificador",
+   "titleEn": "The Money Maker",
+   "poster": "/r60UQDxVX3ayqlvUDdjPWUfD3x4.jpg",
+   "releaseDate": "2026-01-14",
    "popularity": 4,
    "during": false,
    "after": false,
@@ -710,18 +722,6 @@
    "confirmed": false
   },
   {
-   "id": 87308,
-   "section": "now",
-   "titlePt": "Shirin",
-   "titleEn": "Shirin",
-   "poster": "/tAGQbQ9Qt5JQMFXuJIvXY6JLf1z.jpg",
-   "releaseDate": "2009-04-18",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1381273,
    "section": "soon",
    "titlePt": "Tigre de Papel",
@@ -932,18 +932,6 @@
    "titleEn": "When the Night Shines",
    "poster": "/hn9ytbmRFkXAgObRplJwSXBuRqx.jpg",
    "releaseDate": "2027-01-01",
-   "popularity": 0,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1881058,
-   "section": "soon",
-   "titlePt": "MARTA",
-   "titleEn": "MARTA",
-   "poster": "/re0EgoLbmKg9pivI6H8YIFopdtd.jpg",
-   "releaseDate": "2026-12-23",
    "popularity": 0,
    "during": false,
    "after": false,
