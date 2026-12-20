@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T20:11:46.944Z",
+ "updatedAt": "2026-12-20T01:48:20.616Z",
  "movies": [
   {
    "id": 1003596,
@@ -92,7 +92,7 @@
    "titleEn": "How to Rob a Bank",
    "poster": "/6QOVs2PMyxHtE4tHiMZS1eIboxl.jpg",
    "releaseDate": "2026-11-10",
-   "popularity": 57,
+   "popularity": 50,
    "during": false,
    "after": false,
    "confirmed": true
@@ -230,18 +230,6 @@
    "confirmed": false
   },
   {
-   "id": 848700,
-   "section": "now",
-   "titlePt": "Minotauro",
-   "titleEn": "Minotaur",
-   "poster": "/3MMxmWhcGJTboXgw6HMAgwbvWuA.jpg",
-   "releaseDate": "2026-10-14",
-   "popularity": 9,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1227877,
    "section": "now",
    "titlePt": "I Love Boosters",
@@ -251,6 +239,18 @@
    "popularity": 9,
    "during": false,
    "after": true,
+   "confirmed": false
+  },
+  {
+   "id": 848700,
+   "section": "now",
+   "titlePt": "Minotauro",
+   "titleEn": "Minotaur",
+   "poster": "/3MMxmWhcGJTboXgw6HMAgwbvWuA.jpg",
+   "releaseDate": "2026-10-14",
+   "popularity": 8,
+   "during": false,
+   "after": false,
    "confirmed": false
   },
   {
@@ -896,7 +896,7 @@
    "titleEn": "Five Júlias",
    "poster": "/fJVkyK2BH91LXyr1b4fX0E39g7S.jpg",
    "releaseDate": "2026-12-24",
-   "popularity": 1,
+   "popularity": 0,
    "during": false,
    "after": false,
    "confirmed": false
