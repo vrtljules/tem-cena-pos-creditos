@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T01:48:20.616Z",
+ "updatedAt": "2026-12-20T16:02:51.360Z",
  "movies": [
   {
    "id": 1003596,
@@ -8,7 +8,7 @@
    "titleEn": "Avengers: Doomsday",
    "poster": "/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
    "releaseDate": "2026-12-15",
-   "popularity": 1743,
+   "popularity": 1781,
    "during": false,
    "after": false,
    "confirmed": false
@@ -20,7 +20,7 @@
    "titleEn": "Dune: Part Three",
    "poster": "/xKiLcWoUpbZEaeUKoLfiU9bXOf1.jpg",
    "releaseDate": "2026-12-15",
-   "popularity": 407,
+   "popularity": 415,
    "during": false,
    "after": false,
    "confirmed": false
@@ -32,10 +32,22 @@
    "titleEn": "The Hunger Games: Sunrise on the Reaping",
    "poster": "/ibZ6GSHtCeC7fLDJ2uyXNemgYwr.jpg",
    "releaseDate": "2026-11-18",
-   "popularity": 140,
+   "popularity": 136,
    "during": false,
    "after": false,
    "confirmed": true
+  },
+  {
+   "id": 940009,
+   "section": "now",
+   "titlePt": "Ray Gunn",
+   "titleEn": "Ray Gunn",
+   "poster": "/zSy4FqG1TLGxOewR8up3nuK7E5g.jpg",
+   "releaseDate": "2026-12-02",
+   "popularity": 136,
+   "during": false,
+   "after": false,
+   "confirmed": false
   },
   {
    "id": 656908,
@@ -44,7 +56,7 @@
    "titleEn": "Ramayana: Rise of a Legend",
    "poster": "/lV7b3n4tqwlKGUsl72r3fI7COH1.jpg",
    "releaseDate": "2026-11-05",
-   "popularity": 105,
+   "popularity": 104,
    "during": false,
    "after": true,
    "confirmed": true
@@ -56,22 +68,10 @@
    "titleEn": "I Play Rocky",
    "poster": "/DFmXHiHe1D18lUWsjiTvSlbV8f.jpg",
    "releaseDate": "2026-11-06",
-   "popularity": 93,
+   "popularity": 96,
    "during": true,
    "after": false,
    "confirmed": true
-  },
-  {
-   "id": 940009,
-   "section": "now",
-   "titlePt": "Ray Gunn",
-   "titleEn": "Ray Gunn",
-   "poster": "/zSy4FqG1TLGxOewR8up3nuK7E5g.jpg",
-   "releaseDate": "2026-12-02",
-   "popularity": 89,
-   "during": false,
-   "after": false,
-   "confirmed": false
   },
   {
    "id": 1765072,
@@ -80,7 +80,7 @@
    "titleEn": "You Can See Everything",
    "poster": "/l2AEzJ4AQn1p67RKNfYlskvFSAJ.jpg",
    "releaseDate": "2026-10-16",
-   "popularity": 64,
+   "popularity": 61,
    "during": false,
    "after": false,
    "confirmed": true
@@ -104,7 +104,7 @@
    "titleEn": "Ebenezer",
    "poster": "/7MBeM27NNcCYUszjTNYJUycPDhV.jpg",
    "releaseDate": "2026-11-11",
-   "popularity": 44,
+   "popularity": 46,
    "during": false,
    "after": false,
    "confirmed": true
@@ -116,7 +116,7 @@
    "titleEn": "Hexed",
    "poster": "/lhDdE2Uvis4Khtr1o366cAbnb57.jpg",
    "releaseDate": "2026-11-25",
-   "popularity": 42,
+   "popularity": 41,
    "during": true,
    "after": false,
    "confirmed": true
@@ -164,7 +164,7 @@
    "titleEn": "Violent Night 2",
    "poster": "/e2olETeXHDasOr30feVU7JCxFJN.jpg",
    "releaseDate": "2026-12-02",
-   "popularity": 27,
+   "popularity": 25,
    "during": false,
    "after": false,
    "confirmed": false
@@ -176,7 +176,7 @@
    "titleEn": "The Furious",
    "poster": "/AsDF2DNjEPb3y7T6DRw8LiWN77P.jpg",
    "releaseDate": "2026-06-10",
-   "popularity": 25,
+   "popularity": 24,
    "during": false,
    "after": false,
    "confirmed": true
@@ -188,7 +188,7 @@
    "titleEn": "Beware Boiúna",
    "poster": "/r2HKWQ4kCQsEEsCAQGn5qsl4H29.jpg",
    "releaseDate": "2026-10-01",
-   "popularity": 18,
+   "popularity": 17,
    "during": false,
    "after": false,
    "confirmed": false
@@ -200,7 +200,7 @@
    "titleEn": "Behemoth!",
    "poster": "/uJga2NnCFaRldcFluPlVu5SsgxK.jpg",
    "releaseDate": "2026-12-02",
-   "popularity": 17,
+   "popularity": 15,
    "during": false,
    "after": false,
    "confirmed": false
@@ -224,21 +224,9 @@
    "titleEn": "Girls Like Girls",
    "poster": "/dBaJFZVqroSUHNErRz4ftkThvks.jpg",
    "releaseDate": "2026-06-18",
-   "popularity": 9,
+   "popularity": 10,
    "during": false,
    "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1227877,
-   "section": "now",
-   "titlePt": "I Love Boosters",
-   "titleEn": "I Love Boosters",
-   "poster": "/nVxsc7XVd25M8zLfTAFHzeyAEde.jpg",
-   "releaseDate": "2026-05-21",
-   "popularity": 9,
-   "during": false,
-   "after": true,
    "confirmed": false
   },
   {
@@ -251,6 +239,18 @@
    "popularity": 8,
    "during": false,
    "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1227877,
+   "section": "now",
+   "titlePt": "I Love Boosters",
+   "titleEn": "I Love Boosters",
+   "poster": "/nVxsc7XVd25M8zLfTAFHzeyAEde.jpg",
+   "releaseDate": "2026-05-21",
+   "popularity": 8,
+   "during": false,
+   "after": true,
    "confirmed": false
   },
   {
@@ -284,7 +284,7 @@
    "titleEn": "Just an Illusion",
    "poster": "/t900fOIoXaIfztfBQqLunAysfTH.jpg",
    "releaseDate": "2026-04-15",
-   "popularity": 8,
+   "popularity": 7,
    "during": false,
    "after": false,
    "confirmed": false
@@ -344,7 +344,7 @@
    "titleEn": "Lilo & Scratch",
    "poster": "/4dtJOWyqKofHa6cAyv96lk5MkFs.jpg",
    "releaseDate": "2026-11-25",
-   "popularity": 4,
+   "popularity": 5,
    "during": false,
    "after": false,
    "confirmed": false
@@ -392,7 +392,7 @@
    "titleEn": "One Piece: Clockwork Island Adventure",
    "poster": "/fDbaWhJd1H3WTlScidizriOm2hk.jpg",
    "releaseDate": "2001-03-03",
-   "popularity": 4,
+   "popularity": 3,
    "during": false,
    "after": false,
    "confirmed": false
@@ -446,13 +446,25 @@
    "confirmed": false
   },
   {
+   "id": 1824086,
+   "section": "now",
+   "titlePt": "NMIXX 1st World Tour Live Viewing",
+   "titleEn": "NMIXX 1ST WORLD TOUR 〈EPISODE 1: ZERO FRONTIER〉 FINALE IN INCHEON LIVE VIEWING",
+   "poster": "/pjkFMUo2Cm4mQkveSeInd7m1Iwq.jpg",
+   "releaseDate": "2026-11-29",
+   "popularity": 3,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 464198,
    "section": "now",
    "titlePt": "One Piece: Rei do Futebol dos Sonhos",
    "titleEn": "One Piece: Dream Soccer King!",
    "poster": "/dZMYhcTT3H8h93Epm2gCqPDBDmd.jpg",
    "releaseDate": "2002-03-02",
-   "popularity": 3,
+   "popularity": 2,
    "during": false,
    "after": false,
    "confirmed": false
@@ -464,7 +476,7 @@
    "titleEn": "Close-Up",
    "poster": "/a1qwDiH7bzFEWPiKuQJ0YqDbu3c.jpg",
    "releaseDate": "1990-05-09",
-   "popularity": 3,
+   "popularity": 2,
    "during": false,
    "after": false,
    "confirmed": false
@@ -476,18 +488,6 @@
    "titleEn": "Flywheel: Ignition of the Soul",
    "poster": "/c4MLyvjowk8tCYmukhl1DFotuky.jpg",
    "releaseDate": "2026-10-16",
-   "popularity": 2,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1824086,
-   "section": "now",
-   "titlePt": "NMIXX 1st World Tour Live Viewing",
-   "titleEn": "NMIXX 1ST WORLD TOUR 〈EPISODE 1: ZERO FRONTIER〉 FINALE IN INCHEON LIVE VIEWING",
-   "poster": "/pjkFMUo2Cm4mQkveSeInd7m1Iwq.jpg",
-   "releaseDate": "2026-11-29",
    "popularity": 2,
    "during": false,
    "after": false,
@@ -584,7 +584,7 @@
    "titleEn": "Abyssal Fish",
    "poster": "/pwdUbi1KYluH7Z6Pl8lJAIBO5us.jpg",
    "releaseDate": "2026-11-12",
-   "popularity": 1,
+   "popularity": 2,
    "during": false,
    "after": false,
    "confirmed": false
@@ -596,7 +596,7 @@
    "titleEn": "Out of Love",
    "poster": "/dcrYTOab05vGKfEePZg6peX75K5.jpg",
    "releaseDate": "2025-12-03",
-   "popularity": 1,
+   "popularity": 2,
    "during": false,
    "after": false,
    "confirmed": false
@@ -728,7 +728,7 @@
    "titleEn": "Paper Tiger",
    "poster": "/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
    "releaseDate": "2026-11-13",
-   "popularity": 69,
+   "popularity": 71,
    "during": false,
    "after": false,
    "confirmed": false
@@ -740,7 +740,7 @@
    "titleEn": "Jumanji: Open World",
    "poster": "/AfkMmf0xkazKDgtFjN0mHcW4DYN.jpg",
    "releaseDate": "2026-12-23",
-   "popularity": 39,
+   "popularity": 42,
    "during": false,
    "after": false,
    "confirmed": false
@@ -764,7 +764,7 @@
    "titleEn": "Queen at Sea",
    "poster": "/1cjodpelW7hTxpyDv3rNk3OW3ZG.jpg",
    "releaseDate": "2026-09-18",
-   "popularity": 4,
+   "popularity": 3,
    "during": false,
    "after": false,
    "confirmed": false
@@ -800,7 +800,7 @@
    "titleEn": "The Tasters",
    "poster": "/gEZil4ruWKPaZGCoo4uYxn7F0be.jpg",
    "releaseDate": "2025-03-27",
-   "popularity": 1,
+   "popularity": 2,
    "during": false,
    "after": false,
    "confirmed": false
@@ -884,7 +884,7 @@
    "titleEn": "Death Always Craves",
    "poster": "/oY2YeqBk1eBXOh0peuXxnz51wBL.jpg",
    "releaseDate": "2027-01-01",
-   "popularity": 1,
+   "popularity": 0,
    "during": false,
    "after": false,
    "confirmed": false
