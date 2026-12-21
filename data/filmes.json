@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T20:32:51.118Z",
+ "updatedAt": "2026-12-21T01:58:10.814Z",
  "movies": [
   {
    "id": 1003596,
@@ -8,7 +8,7 @@
    "titleEn": "Avengers: Doomsday",
    "poster": "/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
    "releaseDate": "2026-12-15",
-   "popularity": 1781,
+   "popularity": 1802,
    "during": false,
    "after": false,
    "confirmed": false
@@ -26,6 +26,18 @@
    "confirmed": false
   },
   {
+   "id": 940009,
+   "section": "now",
+   "titlePt": "Ray Gunn",
+   "titleEn": "Ray Gunn",
+   "poster": "/zSy4FqG1TLGxOewR8up3nuK7E5g.jpg",
+   "releaseDate": "2026-12-02",
+   "popularity": 157,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1300968,
    "section": "now",
    "titlePt": "Jogos Vorazes: Amanhecer na Colheita",
@@ -36,18 +48,6 @@
    "during": false,
    "after": false,
    "confirmed": true
-  },
-  {
-   "id": 940009,
-   "section": "now",
-   "titlePt": "Ray Gunn",
-   "titleEn": "Ray Gunn",
-   "poster": "/zSy4FqG1TLGxOewR8up3nuK7E5g.jpg",
-   "releaseDate": "2026-12-02",
-   "popularity": 136,
-   "during": false,
-   "after": false,
-   "confirmed": false
   },
   {
    "id": 656908,
@@ -128,7 +128,7 @@
    "titleEn": "Zero A.D.: The Birth of Christ",
    "poster": "/t7HF9jEVTOIG3DdCtPwWcQp7Vyd.jpg",
    "releaseDate": "2026-12-03",
-   "popularity": 34,
+   "popularity": 33,
    "during": false,
    "after": false,
    "confirmed": false
@@ -224,7 +224,7 @@
    "titleEn": "Girls Like Girls",
    "poster": "/dBaJFZVqroSUHNErRz4ftkThvks.jpg",
    "releaseDate": "2026-06-18",
-   "popularity": 10,
+   "popularity": 11,
    "during": false,
    "after": false,
    "confirmed": false
@@ -254,18 +254,6 @@
    "confirmed": false
   },
   {
-   "id": 1227877,
-   "section": "now",
-   "titlePt": "I Love Boosters",
-   "titleEn": "I Love Boosters",
-   "poster": "/nVxsc7XVd25M8zLfTAFHzeyAEde.jpg",
-   "releaseDate": "2026-05-21",
-   "popularity": 8,
-   "during": false,
-   "after": true,
-   "confirmed": false
-  },
-  {
    "id": 1232569,
    "section": "now",
    "titlePt": "Pinóquio: Maldição de Madeira",
@@ -273,6 +261,18 @@
    "poster": "/wgO649swkzsI58q3ikpxYNvkwv7.jpg",
    "releaseDate": "2026-07-22",
    "popularity": 8,
+   "during": false,
+   "after": true,
+   "confirmed": false
+  },
+  {
+   "id": 1227877,
+   "section": "now",
+   "titlePt": "I Love Boosters",
+   "titleEn": "I Love Boosters",
+   "poster": "/nVxsc7XVd25M8zLfTAFHzeyAEde.jpg",
+   "releaseDate": "2026-05-21",
+   "popularity": 7,
    "during": false,
    "after": true,
    "confirmed": false
@@ -434,18 +434,6 @@
    "confirmed": false
   },
   {
-   "id": 44725,
-   "section": "now",
-   "titlePt": "One Piece: O Reino de Chopper na Ilha dos Animais Estranhos",
-   "titleEn": "One Piece: Chopper's Kingdom in the Strange Animal Island",
-   "poster": "/oUMaaYH3Dr7B79XlrMsB8W1nxki.jpg",
-   "releaseDate": "2002-03-02",
-   "popularity": 3,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1824086,
    "section": "now",
    "titlePt": "NMIXX 1st World Tour Live Viewing",
@@ -453,6 +441,18 @@
    "poster": "/pjkFMUo2Cm4mQkveSeInd7m1Iwq.jpg",
    "releaseDate": "2026-11-29",
    "popularity": 3,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 44725,
+   "section": "now",
+   "titlePt": "One Piece: O Reino de Chopper na Ilha dos Animais Estranhos",
+   "titleEn": "One Piece: Chopper's Kingdom in the Strange Animal Island",
+   "poster": "/oUMaaYH3Dr7B79XlrMsB8W1nxki.jpg",
+   "releaseDate": "2002-03-02",
+   "popularity": 2,
    "during": false,
    "after": false,
    "confirmed": false
@@ -578,18 +578,6 @@
    "confirmed": false
   },
   {
-   "id": 1154304,
-   "section": "now",
-   "titlePt": "Búfalo Kids",
-   "titleEn": "Búfalo Kids",
-   "poster": "/jnDoq3MjxcZbU5h7uT4oWDO7aGM.jpg",
-   "releaseDate": "2024-08-14",
-   "popularity": 2,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1066466,
    "section": "now",
    "titlePt": "Peixe Abissal",
@@ -602,12 +590,12 @@
    "confirmed": false
   },
   {
-   "id": 26606,
+   "id": 1154304,
    "section": "now",
-   "titlePt": "Performance",
-   "titleEn": "Performance",
-   "poster": "/yKuqk84TtTpj0nYZS5m680JmprG.jpg",
-   "releaseDate": "1970-08-03",
+   "titlePt": "Búfalo Kids",
+   "titleEn": "Búfalo Kids",
+   "poster": "/jnDoq3MjxcZbU5h7uT4oWDO7aGM.jpg",
+   "releaseDate": "2024-08-14",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -638,36 +626,48 @@
    "confirmed": false
   },
   {
+   "id": 26606,
+   "section": "now",
+   "titlePt": "Performance",
+   "titleEn": "Performance",
+   "poster": "/yKuqk84TtTpj0nYZS5m680JmprG.jpg",
+   "releaseDate": "1970-08-03",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1616523,
+   "section": "now",
+   "titlePt": "Fiz um Foguete Imaginando Que Você Vinha",
+   "titleEn": "I Built a Rocket Imagining Your Arrival",
+   "poster": "/hjf4K7LRJT10V9YvZUCdXp35ip4.jpg",
+   "releaseDate": "2026-12-03",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1770999,
+   "section": "now",
+   "titlePt": "Suspect: The Road Rage Killer",
+   "titleEn": "Suspect: The Road Rage Killer",
+   "poster": "/h9wGwLLFQztknv7QaXwF6Evyw0c.jpg",
+   "releaseDate": "2026-10-01",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 36265,
    "section": "now",
    "titlePt": "Simão do Deserto",
    "titleEn": "Simon of the Desert",
    "poster": "/dKnBlUJpMFFaZKPuZV0FkCY146C.jpg",
    "releaseDate": "1965-08-27",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1542796,
-   "section": "now",
-   "titlePt": "Ary",
-   "titleEn": "Ary",
-   "poster": "/mPN35ZXTU1l64zJj9ZKmXUtbptR.jpg",
-   "releaseDate": "2026-12-10",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 94513,
-   "section": "now",
-   "titlePt": "Duas Soluções para Um Problema",
-   "titleEn": "Two Solutions to One Problem",
-   "poster": "/vQCLc5ULGNowk2GB99f3dNCGstj.jpg",
-   "releaseDate": "1975-01-01",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -686,36 +686,36 @@
    "confirmed": false
   },
   {
-   "id": 1817963,
+   "id": 1542796,
    "section": "now",
-   "titlePt": "Malu Tatu",
-   "titleEn": "Malu Tatu",
-   "poster": "/QhO07Xgu5YwCcwHkbFNpwr5qWU.jpg",
-   "releaseDate": "2026-12-17",
+   "titlePt": "Ary",
+   "titleEn": "Ary",
+   "poster": "/mPN35ZXTU1l64zJj9ZKmXUtbptR.jpg",
+   "releaseDate": "2026-12-10",
    "popularity": 1,
    "during": false,
    "after": false,
    "confirmed": false
   },
   {
-   "id": 1839754,
+   "id": 1757371,
    "section": "now",
-   "titlePt": "Madorna",
-   "titleEn": "Madorna",
-   "poster": "/zzGlKaGLEmdXygSCjgyacvgNg8m.jpg",
-   "releaseDate": "2026-11-22",
+   "titlePt": "Alucinação",
+   "titleEn": "Delusion",
+   "poster": "/yICJ7zarN4elFfIRueWZOSVQsX1.jpg",
+   "releaseDate": "2026-11-26",
    "popularity": 1,
    "during": false,
    "after": false,
    "confirmed": false
   },
   {
-   "id": 1616523,
+   "id": 94513,
    "section": "now",
-   "titlePt": "Fiz um Foguete Imaginando Que Você Vinha",
-   "titleEn": "I Built a Rocket Imagining Your Arrival",
-   "poster": "/hjf4K7LRJT10V9YvZUCdXp35ip4.jpg",
-   "releaseDate": "2026-12-03",
+   "titlePt": "Duas Soluções para Um Problema",
+   "titleEn": "Two Solutions to One Problem",
+   "poster": "/vQCLc5ULGNowk2GB99f3dNCGstj.jpg",
+   "releaseDate": "1975-01-01",
    "popularity": 1,
    "during": false,
    "after": false,
