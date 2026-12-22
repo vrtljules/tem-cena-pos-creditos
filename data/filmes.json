@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T03:48:11.383Z",
+ "updatedAt": "2026-12-22T17:56:11.797Z",
  "movies": [
   {
    "id": 1003596,
@@ -20,7 +20,7 @@
    "titleEn": "Dune: Part Three",
    "poster": "/46qTJvJLtJSZ1rk3QTSOrsGrGz7.jpg",
    "releaseDate": "2026-12-15",
-   "popularity": 430,
+   "popularity": 401,
    "during": false,
    "after": false,
    "confirmed": false
@@ -80,7 +80,7 @@
    "titleEn": "You Can See Everything",
    "poster": "/l2AEzJ4AQn1p67RKNfYlskvFSAJ.jpg",
    "releaseDate": "2026-10-16",
-   "popularity": 61,
+   "popularity": 60,
    "during": false,
    "after": false,
    "confirmed": true
@@ -104,7 +104,7 @@
    "titleEn": "How to Rob a Bank",
    "poster": "/6QOVs2PMyxHtE4tHiMZS1eIboxl.jpg",
    "releaseDate": "2026-11-10",
-   "popularity": 44,
+   "popularity": 39,
    "during": false,
    "after": false,
    "confirmed": true
@@ -122,25 +122,13 @@
    "confirmed": true
   },
   {
-   "id": 1379486,
-   "section": "now",
-   "titlePt": "Psicopata Vitoriana",
-   "titleEn": "Victorian Psycho",
-   "poster": "/PknxspZqEf739GAC4L50jF9aNv.jpg",
-   "releaseDate": "2026-11-11",
-   "popularity": 33,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1408207,
    "section": "now",
    "titlePt": "O Nascimento de Cristo: ZERO D.C.",
    "titleEn": "Zero A.D.: The Birth of Christ",
    "poster": "/t7HF9jEVTOIG3DdCtPwWcQp7Vyd.jpg",
    "releaseDate": "2026-12-03",
-   "popularity": 33,
+   "popularity": 32,
    "during": false,
    "after": false,
    "confirmed": false
@@ -152,10 +140,22 @@
    "titleEn": "Focker In-Law",
    "poster": "/aoJYSUEBOS1MYEf4nqjsH0K3PWB.jpg",
    "releaseDate": "2026-11-21",
-   "popularity": 32,
+   "popularity": 31,
    "during": false,
    "after": false,
    "confirmed": true
+  },
+  {
+   "id": 1379486,
+   "section": "now",
+   "titlePt": "Psicopata Vitoriana",
+   "titleEn": "Victorian Psycho",
+   "poster": "/PknxspZqEf739GAC4L50jF9aNv.jpg",
+   "releaseDate": "2026-11-11",
+   "popularity": 30,
+   "during": false,
+   "after": false,
+   "confirmed": false
   },
   {
    "id": 1078446,
@@ -230,36 +230,24 @@
    "confirmed": false
   },
   {
-   "id": 848700,
-   "section": "now",
-   "titlePt": "Minotauro",
-   "titleEn": "Minotaur",
-   "poster": "/3MMxmWhcGJTboXgw6HMAgwbvWuA.jpg",
-   "releaseDate": "2026-10-14",
-   "popularity": 8,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1232569,
-   "section": "now",
-   "titlePt": "Pinóquio: Maldição de Madeira",
-   "titleEn": "Pinocchio: Unstrung",
-   "poster": "/wgO649swkzsI58q3ikpxYNvkwv7.jpg",
-   "releaseDate": "2026-07-22",
-   "popularity": 8,
-   "during": false,
-   "after": true,
-   "confirmed": false
-  },
-  {
    "id": 1564614,
    "section": "now",
    "titlePt": "Leviticus: Ritual de Sangue",
    "titleEn": "Leviticus",
    "poster": "/tA2pUPCx4TyWn6rkH4XtAsvMaYS.jpg",
    "releaseDate": "2026-06-17",
+   "popularity": 8,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 848700,
+   "section": "now",
+   "titlePt": "Minotauro",
+   "titleEn": "Minotaur",
+   "poster": "/3MMxmWhcGJTboXgw6HMAgwbvWuA.jpg",
+   "releaseDate": "2026-10-14",
    "popularity": 8,
    "during": false,
    "after": false,
@@ -278,13 +266,13 @@
    "confirmed": false
   },
   {
-   "id": 1227877,
+   "id": 1232569,
    "section": "now",
-   "titlePt": "I Love Boosters",
-   "titleEn": "I Love Boosters",
-   "poster": "/nVxsc7XVd25M8zLfTAFHzeyAEde.jpg",
-   "releaseDate": "2026-05-21",
-   "popularity": 7,
+   "titlePt": "Pinóquio: Maldição de Madeira",
+   "titleEn": "Pinocchio: Unstrung",
+   "poster": "/wgO649swkzsI58q3ikpxYNvkwv7.jpg",
+   "releaseDate": "2026-07-22",
+   "popularity": 8,
    "during": false,
    "after": true,
    "confirmed": false
@@ -302,6 +290,18 @@
    "confirmed": false
   },
   {
+   "id": 1227877,
+   "section": "now",
+   "titlePt": "I Love Boosters",
+   "titleEn": "I Love Boosters",
+   "poster": "/nVxsc7XVd25M8zLfTAFHzeyAEde.jpg",
+   "releaseDate": "2026-05-21",
+   "popularity": 7,
+   "during": false,
+   "after": true,
+   "confirmed": false
+  },
+  {
    "id": 1554956,
    "section": "now",
    "titlePt": "O Intruso",
@@ -314,12 +314,12 @@
    "confirmed": false
   },
   {
-   "id": 1404684,
+   "id": 1720486,
    "section": "now",
-   "titlePt": "Apenas uma Ilusão",
-   "titleEn": "Just an Illusion",
-   "poster": "/t900fOIoXaIfztfBQqLunAysfTH.jpg",
-   "releaseDate": "2026-04-15",
+   "titlePt": "Lilo & Scratch",
+   "titleEn": "Lilo & Scratch",
+   "poster": "/4dtJOWyqKofHa6cAyv96lk5MkFs.jpg",
+   "releaseDate": "2026-11-25",
    "popularity": 5,
    "during": false,
    "after": false,
@@ -338,12 +338,12 @@
    "confirmed": false
   },
   {
-   "id": 1720486,
+   "id": 1404684,
    "section": "now",
-   "titlePt": "Lilo & Scratch",
-   "titleEn": "Lilo & Scratch",
-   "poster": "/4dtJOWyqKofHa6cAyv96lk5MkFs.jpg",
-   "releaseDate": "2026-11-25",
+   "titlePt": "Apenas uma Ilusão",
+   "titleEn": "Just an Illusion",
+   "poster": "/t900fOIoXaIfztfBQqLunAysfTH.jpg",
+   "releaseDate": "2026-04-15",
    "popularity": 5,
    "during": false,
    "after": false,
@@ -356,30 +356,6 @@
    "titleEn": "The Florist",
    "poster": "/iVYJbqGrAgwPAcihayklVRd7ZMF.jpg",
    "releaseDate": "2026-09-24",
-   "popularity": 4,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1824086,
-   "section": "now",
-   "titlePt": "NMIXX 1st World Tour Live Viewing",
-   "titleEn": "NMIXX 1ST WORLD TOUR 〈EPISODE 1: ZERO FRONTIER〉 FINALE IN INCHEON LIVE VIEWING",
-   "poster": "/pjkFMUo2Cm4mQkveSeInd7m1Iwq.jpg",
-   "releaseDate": "2026-11-29",
-   "popularity": 4,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1376415,
-   "section": "now",
-   "titlePt": "The Money Maker - O Falsificador",
-   "titleEn": "The Money Maker",
-   "poster": "/r60UQDxVX3ayqlvUDdjPWUfD3x4.jpg",
-   "releaseDate": "2026-01-14",
    "popularity": 4,
    "during": false,
    "after": false,
@@ -405,6 +381,18 @@
    "poster": "/3jLwNepjuZ3ZQWxxTft645SqG84.jpg",
    "releaseDate": "2026-11-26",
    "popularity": 4,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1376415,
+   "section": "now",
+   "titlePt": "The Money Maker - O Falsificador",
+   "titleEn": "The Money Maker",
+   "poster": "/r60UQDxVX3ayqlvUDdjPWUfD3x4.jpg",
+   "releaseDate": "2026-01-14",
+   "popularity": 3,
    "during": false,
    "after": false,
    "confirmed": false
@@ -458,6 +446,18 @@
    "confirmed": false
   },
   {
+   "id": 1511171,
+   "section": "now",
+   "titlePt": "A Virada: Ignição da Alma",
+   "titleEn": "Flywheel: Ignition of the Soul",
+   "poster": "/c4MLyvjowk8tCYmukhl1DFotuky.jpg",
+   "releaseDate": "2026-10-16",
+   "popularity": 3,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1664682,
    "section": "now",
    "titlePt": "Suzane von Richthofen: O Que o Tempo Não Apaga",
@@ -476,18 +476,6 @@
    "titleEn": "One Piece: Chopper's Kingdom in the Strange Animal Island",
    "poster": "/oUMaaYH3Dr7B79XlrMsB8W1nxki.jpg",
    "releaseDate": "2002-03-02",
-   "popularity": 2,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1511171,
-   "section": "now",
-   "titlePt": "A Virada: Ignição da Alma",
-   "titleEn": "Flywheel: Ignition of the Soul",
-   "poster": "/c4MLyvjowk8tCYmukhl1DFotuky.jpg",
-   "releaseDate": "2026-10-16",
    "popularity": 2,
    "during": false,
    "after": false,
@@ -722,6 +710,18 @@
    "confirmed": false
   },
   {
+   "id": 1397375,
+   "section": "now",
+   "titlePt": "A Última Praia",
+   "titleEn": "Life Is Life",
+   "poster": "/iwXvHcXoZ3LdgaYJTNa4mrFtSbB.jpg",
+   "releaseDate": "2025-10-23",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1381273,
    "section": "soon",
    "titlePt": "Tigre de Papel",
@@ -752,7 +752,7 @@
    "titleEn": "The Angry Birds Movie 3",
    "poster": "/xiDH4CAZoyQTEjiCXdb5XYtLAGx.jpg",
    "releaseDate": "2026-12-23",
-   "popularity": 28,
+   "popularity": 32,
    "during": false,
    "after": false,
    "confirmed": false
@@ -794,48 +794,24 @@
    "confirmed": false
   },
   {
-   "id": 1291712,
-   "section": "soon",
-   "titlePt": "As Provadoras de Hitler",
-   "titleEn": "The Tasters",
-   "poster": "/gEZil4ruWKPaZGCoo4uYxn7F0be.jpg",
-   "releaseDate": "2025-03-27",
-   "popularity": 2,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1536433,
-   "section": "soon",
-   "titlePt": "Chicas tristes",
-   "titleEn": "Sad Girlz",
-   "poster": "/2s1Ef00EOuVwPSdMovsJxDBGq1v.jpg",
-   "releaseDate": "2026-08-12",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1405205,
-   "section": "soon",
-   "titlePt": "A Margem do Rio",
-   "titleEn": "The Riverbank",
-   "poster": "/rQrDcFyTUdiYdXtNYWpQeeJG4aa.jpg",
-   "releaseDate": "2027-01-07",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1216052,
    "section": "soon",
    "titlePt": "Oceânico",
    "titleEn": "Oceanic",
    "poster": "/ApJjwvubKHDxWNh2PcCv2EO5yxQ.jpg",
    "releaseDate": "2026-12-24",
+   "popularity": 2,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1291712,
+   "section": "soon",
+   "titlePt": "As Provadoras de Hitler",
+   "titleEn": "The Tasters",
+   "poster": "/gEZil4ruWKPaZGCoo4uYxn7F0be.jpg",
+   "releaseDate": "2025-03-27",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -866,23 +842,35 @@
    "confirmed": false
   },
   {
-   "id": 1470173,
+   "id": 1536433,
    "section": "soon",
-   "titlePt": "Homens mortos não contam histórias",
-   "titleEn": "Homens mortos não contam histórias",
-   "poster": "/e2IsRDY2w692MkkP65dCprEE26Q.jpg",
-   "releaseDate": "2027-01-01",
+   "titlePt": "Chicas tristes",
+   "titleEn": "Sad Girlz",
+   "poster": "/2s1Ef00EOuVwPSdMovsJxDBGq1v.jpg",
+   "releaseDate": "2026-08-12",
    "popularity": 1,
    "during": false,
    "after": false,
    "confirmed": false
   },
   {
-   "id": 1280623,
+   "id": 1405205,
    "section": "soon",
-   "titlePt": "A Morte Não Se Farta",
-   "titleEn": "Death Always Craves",
-   "poster": "/oY2YeqBk1eBXOh0peuXxnz51wBL.jpg",
+   "titlePt": "A Margem do Rio",
+   "titleEn": "The Riverbank",
+   "poster": "/rQrDcFyTUdiYdXtNYWpQeeJG4aa.jpg",
+   "releaseDate": "2027-01-07",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1470173,
+   "section": "soon",
+   "titlePt": "Homens mortos não contam histórias",
+   "titleEn": "Homens mortos não contam histórias",
+   "poster": "/e2IsRDY2w692MkkP65dCprEE26Q.jpg",
    "releaseDate": "2027-01-01",
    "popularity": 1,
    "during": false,
@@ -896,6 +884,18 @@
    "titleEn": "Five Júlias",
    "poster": "/fJVkyK2BH91LXyr1b4fX0E39g7S.jpg",
    "releaseDate": "2026-12-24",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1280623,
+   "section": "soon",
+   "titlePt": "A Morte Não Se Farta",
+   "titleEn": "Death Always Craves",
+   "poster": "/oY2YeqBk1eBXOh0peuXxnz51wBL.jpg",
+   "releaseDate": "2027-01-01",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -919,18 +919,6 @@
    "titlePt": "Máquina Abdutora",
    "titleEn": "Abductor Machine",
    "poster": "/mFjsFT2p7Xm1viQH5Xvpkl8lUZv.jpg",
-   "releaseDate": "2027-01-01",
-   "popularity": 0,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1701996,
-   "section": "soon",
-   "titlePt": "Quando a Noite Brilha",
-   "titleEn": "When the Night Shines",
-   "poster": "/hn9ytbmRFkXAgObRplJwSXBuRqx.jpg",
    "releaseDate": "2027-01-01",
    "popularity": 0,
    "during": false,
