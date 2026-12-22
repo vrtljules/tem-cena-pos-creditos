@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T20:10:53.759Z",
+ "updatedAt": "2026-12-22T03:48:11.383Z",
  "movies": [
   {
    "id": 1003596,
@@ -8,7 +8,7 @@
    "titleEn": "Avengers: Doomsday",
    "poster": "/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
    "releaseDate": "2026-12-16",
-   "popularity": 1802,
+   "popularity": 1651,
    "during": false,
    "after": false,
    "confirmed": false
@@ -32,7 +32,7 @@
    "titleEn": "Ray Gunn",
    "poster": "/zSy4FqG1TLGxOewR8up3nuK7E5g.jpg",
    "releaseDate": "2026-12-02",
-   "popularity": 157,
+   "popularity": 177,
    "during": false,
    "after": false,
    "confirmed": false
@@ -44,7 +44,7 @@
    "titleEn": "The Hunger Games: Sunrise on the Reaping",
    "poster": "/ibZ6GSHtCeC7fLDJ2uyXNemgYwr.jpg",
    "releaseDate": "2026-11-18",
-   "popularity": 131,
+   "popularity": 127,
    "during": false,
    "after": false,
    "confirmed": true
@@ -56,7 +56,7 @@
    "titleEn": "Ramayana: Rise of a Legend",
    "poster": "/lV7b3n4tqwlKGUsl72r3fI7COH1.jpg",
    "releaseDate": "2026-11-05",
-   "popularity": 111,
+   "popularity": 107,
    "during": false,
    "after": true,
    "confirmed": true
@@ -68,7 +68,7 @@
    "titleEn": "I Play Rocky",
    "poster": "/DFmXHiHe1D18lUWsjiTvSlbV8f.jpg",
    "releaseDate": "2026-11-06",
-   "popularity": 98,
+   "popularity": 94,
    "during": true,
    "after": false,
    "confirmed": true
@@ -92,7 +92,7 @@
    "titleEn": "Ebenezer",
    "poster": "/7MBeM27NNcCYUszjTNYJUycPDhV.jpg",
    "releaseDate": "2026-11-11",
-   "popularity": 50,
+   "popularity": 54,
    "during": false,
    "after": false,
    "confirmed": true
@@ -116,22 +116,10 @@
    "titleEn": "Hexed",
    "poster": "/lhDdE2Uvis4Khtr1o366cAbnb57.jpg",
    "releaseDate": "2026-11-25",
-   "popularity": 40,
+   "popularity": 38,
    "during": true,
    "after": false,
    "confirmed": true
-  },
-  {
-   "id": 1408207,
-   "section": "now",
-   "titlePt": "O Nascimento de Cristo: ZERO D.C.",
-   "titleEn": "Zero A.D.: The Birth of Christ",
-   "poster": "/t7HF9jEVTOIG3DdCtPwWcQp7Vyd.jpg",
-   "releaseDate": "2026-12-03",
-   "popularity": 33,
-   "during": false,
-   "after": false,
-   "confirmed": false
   },
   {
    "id": 1379486,
@@ -140,6 +128,18 @@
    "titleEn": "Victorian Psycho",
    "poster": "/PknxspZqEf739GAC4L50jF9aNv.jpg",
    "releaseDate": "2026-11-11",
+   "popularity": 33,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1408207,
+   "section": "now",
+   "titlePt": "O Nascimento de Cristo: ZERO D.C.",
+   "titleEn": "Zero A.D.: The Birth of Christ",
+   "poster": "/t7HF9jEVTOIG3DdCtPwWcQp7Vyd.jpg",
+   "releaseDate": "2026-12-03",
    "popularity": 33,
    "during": false,
    "after": false,
@@ -188,7 +188,7 @@
    "titleEn": "Beware Boiúna",
    "poster": "/r2HKWQ4kCQsEEsCAQGn5qsl4H29.jpg",
    "releaseDate": "2026-10-01",
-   "popularity": 18,
+   "popularity": 17,
    "during": false,
    "after": false,
    "confirmed": false
@@ -296,7 +296,7 @@
    "titleEn": "Josephine",
    "poster": "/zmq4i0GZhy2KktKPhDB0REVSutM.jpg",
    "releaseDate": "2026-11-19",
-   "popularity": 6,
+   "popularity": 7,
    "during": false,
    "after": false,
    "confirmed": false
@@ -308,7 +308,7 @@
    "titleEn": "The Incomer",
    "poster": "/ymRR1YD9qJ8E6iwAJZlM6o1QP9I.jpg",
    "releaseDate": "2026-09-04",
-   "popularity": 6,
+   "popularity": 7,
    "during": false,
    "after": false,
    "confirmed": false
@@ -320,7 +320,7 @@
    "titleEn": "Just an Illusion",
    "poster": "/t900fOIoXaIfztfBQqLunAysfTH.jpg",
    "releaseDate": "2026-04-15",
-   "popularity": 6,
+   "popularity": 5,
    "during": false,
    "after": false,
    "confirmed": false
@@ -446,24 +446,24 @@
    "confirmed": false
   },
   {
-   "id": 1664682,
-   "section": "now",
-   "titlePt": "Suzane von Richthofen: O Que o Tempo Não Apaga",
-   "titleEn": "The Unthinkable Daughter",
-   "poster": "/pO3BpFyC9B2fnfByJulxjs3hM4P.jpg",
-   "releaseDate": "2026-11-11",
-   "popularity": 3,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 117404,
    "section": "now",
    "titlePt": "ABC África",
    "titleEn": "ABC Africa",
    "poster": "/mRtbkFt1bXNrlYMC3OJWYX4IYht.jpg",
    "releaseDate": "2001-10-24",
+   "popularity": 3,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1664682,
+   "section": "now",
+   "titlePt": "Suzane von Richthofen: O Que o Tempo Não Apaga",
+   "titleEn": "The Unthinkable Daughter",
+   "poster": "/pO3BpFyC9B2fnfByJulxjs3hM4P.jpg",
+   "releaseDate": "2026-11-11",
    "popularity": 2,
    "during": false,
    "after": false,
@@ -590,6 +590,18 @@
    "confirmed": false
   },
   {
+   "id": 1616523,
+   "section": "now",
+   "titlePt": "Fiz um Foguete Imaginando Que Você Vinha",
+   "titleEn": "I Built a Rocket Imagining Your Arrival",
+   "poster": "/hjf4K7LRJT10V9YvZUCdXp35ip4.jpg",
+   "releaseDate": "2026-12-03",
+   "popularity": 2,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1154304,
    "section": "now",
    "titlePt": "Búfalo Kids",
@@ -608,18 +620,6 @@
    "titleEn": "One Piece: Take Aim! The Pirate Baseball King",
    "poster": "/7NJz6sLxEgk5a6u6WCBWs9qVo6i.jpg",
    "releaseDate": "2004-03-06",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1616523,
-   "section": "now",
-   "titlePt": "Fiz um Foguete Imaginando Que Você Vinha",
-   "titleEn": "I Built a Rocket Imagining Your Arrival",
-   "poster": "/hjf4K7LRJT10V9YvZUCdXp35ip4.jpg",
-   "releaseDate": "2026-12-03",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -728,7 +728,7 @@
    "titleEn": "Paper Tiger",
    "poster": "/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
    "releaseDate": "2026-11-13",
-   "popularity": 71,
+   "popularity": 67,
    "during": false,
    "after": false,
    "confirmed": false
@@ -740,7 +740,7 @@
    "titleEn": "Jumanji: Open World",
    "poster": "/AfkMmf0xkazKDgtFjN0mHcW4DYN.jpg",
    "releaseDate": "2026-12-23",
-   "popularity": 47,
+   "popularity": 55,
    "during": false,
    "after": false,
    "confirmed": false
@@ -786,7 +786,7 @@
    "section": "soon",
    "titlePt": "Victor, como Hugo",
    "titleEn": "Hugo",
-   "poster": "/eQnsG3eFupvzgn6BWuCNAFqlgMT.jpg",
+   "poster": "/n9cEIvxhT5KVIUP8wIRqze08WEc.jpg",
    "releaseDate": "2026-03-11",
    "popularity": 2,
    "during": false,
@@ -896,7 +896,7 @@
    "titleEn": "Five Júlias",
    "poster": "/fJVkyK2BH91LXyr1b4fX0E39g7S.jpg",
    "releaseDate": "2026-12-24",
-   "popularity": 0,
+   "popularity": 1,
    "during": false,
    "after": false,
    "confirmed": false
@@ -931,6 +931,18 @@
    "titlePt": "Quando a Noite Brilha",
    "titleEn": "When the Night Shines",
    "poster": "/hn9ytbmRFkXAgObRplJwSXBuRqx.jpg",
+   "releaseDate": "2027-01-01",
+   "popularity": 0,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1839262,
+   "section": "soon",
+   "titlePt": "Vinho Seco",
+   "titleEn": "Vinho Seco",
+   "poster": "/mlFZbvf8oLjHzbfQ2z4F7ZbMXlO.jpg",
    "releaseDate": "2027-01-01",
    "popularity": 0,
    "during": false,
