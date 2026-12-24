@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T03:07:49.727Z",
+ "updatedAt": "2026-12-24T17:38:43.865Z",
  "movies": [
   {
    "id": 1003596,
@@ -8,7 +8,7 @@
    "titleEn": "Avengers: Doomsday",
    "poster": "/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
    "releaseDate": "2026-12-16",
-   "popularity": 1571,
+   "popularity": 1390,
    "during": false,
    "after": false,
    "confirmed": false
@@ -20,7 +20,7 @@
    "titleEn": "Dune: Part Three",
    "poster": "/46qTJvJLtJSZ1rk3QTSOrsGrGz7.jpg",
    "releaseDate": "2026-12-15",
-   "popularity": 399,
+   "popularity": 372,
    "during": false,
    "after": false,
    "confirmed": false
@@ -32,7 +32,19 @@
    "titleEn": "Ray Gunn",
    "poster": "/zSy4FqG1TLGxOewR8up3nuK7E5g.jpg",
    "releaseDate": "2026-12-02",
-   "popularity": 193,
+   "popularity": 194,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1457866,
+   "section": "now",
+   "titlePt": "As Novas Desventuras de Cliff Booth",
+   "titleEn": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+   "poster": "/yVqtzYkxx8EDEZql4JfBUzCcejq.jpg",
+   "releaseDate": "2026-11-24",
+   "popularity": 142,
    "during": false,
    "after": false,
    "confirmed": false
@@ -56,7 +68,7 @@
    "titleEn": "Ramayana: Rise of a Legend",
    "poster": "/lV7b3n4tqwlKGUsl72r3fI7COH1.jpg",
    "releaseDate": "2026-11-05",
-   "popularity": 103,
+   "popularity": 99,
    "during": false,
    "after": true,
    "confirmed": true
@@ -80,7 +92,7 @@
    "titleEn": "You Can See Everything",
    "poster": "/l2AEzJ4AQn1p67RKNfYlskvFSAJ.jpg",
    "releaseDate": "2026-10-16",
-   "popularity": 59,
+   "popularity": 58,
    "during": false,
    "after": false,
    "confirmed": true
@@ -134,30 +146,6 @@
    "confirmed": false
   },
   {
-   "id": 1457866,
-   "section": "now",
-   "titlePt": "As Novas Desventuras de Cliff Booth",
-   "titleEn": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-   "poster": "/a4iq22ikbcICABQEvPbbABvI5Rf.jpg",
-   "releaseDate": "2026-11-24",
-   "popularity": 28,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1379486,
-   "section": "now",
-   "titlePt": "Psicopata Vitoriana",
-   "titleEn": "Victorian Psycho",
-   "poster": "/PknxspZqEf739GAC4L50jF9aNv.jpg",
-   "releaseDate": "2026-11-11",
-   "popularity": 27,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1280738,
    "section": "now",
    "titlePt": "Fúria Incansável",
@@ -168,6 +156,18 @@
    "during": false,
    "after": false,
    "confirmed": true
+  },
+  {
+   "id": 1379486,
+   "section": "now",
+   "titlePt": "Psicopata Vitoriana",
+   "titleEn": "Victorian Psycho",
+   "poster": "/PknxspZqEf739GAC4L50jF9aNv.jpg",
+   "releaseDate": "2026-11-11",
+   "popularity": 23,
+   "during": false,
+   "after": false,
+   "confirmed": false
   },
   {
    "id": 1078446,
@@ -182,18 +182,6 @@
    "confirmed": false
   },
   {
-   "id": 1452168,
-   "section": "now",
-   "titlePt": "Behemoth! Uma Vida Composta em Peças",
-   "titleEn": "Behemoth!",
-   "poster": "/uJga2NnCFaRldcFluPlVu5SsgxK.jpg",
-   "releaseDate": "2026-12-02",
-   "popularity": 13,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1437981,
    "section": "now",
    "titlePt": "Covarde",
@@ -201,6 +189,18 @@
    "poster": "/pePsTAhnEc7w7jUU3lI7l1SNnN9.jpg",
    "releaseDate": "2026-10-21",
    "popularity": 13,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1452168,
+   "section": "now",
+   "titlePt": "Behemoth! Uma Vida Composta em Peças",
+   "titleEn": "Behemoth!",
+   "poster": "/uJga2NnCFaRldcFluPlVu5SsgxK.jpg",
+   "releaseDate": "2026-12-02",
+   "popularity": 12,
    "during": false,
    "after": false,
    "confirmed": false
@@ -338,24 +338,24 @@
    "confirmed": false
   },
   {
-   "id": 1824086,
-   "section": "now",
-   "titlePt": "NMIXX 1st World Tour Live Viewing",
-   "titleEn": "NMIXX 1ST WORLD TOUR 〈EPISODE 1: ZERO FRONTIER〉 FINALE IN INCHEON LIVE VIEWING",
-   "poster": "/pjkFMUo2Cm4mQkveSeInd7m1Iwq.jpg",
-   "releaseDate": "2026-11-29",
-   "popularity": 3,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 30017,
    "section": "now",
    "titlePt": "Close-Up",
    "titleEn": "Close-Up",
    "poster": "/a1qwDiH7bzFEWPiKuQJ0YqDbu3c.jpg",
    "releaseDate": "1990-05-09",
+   "popularity": 4,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1824086,
+   "section": "now",
+   "titlePt": "NMIXX 1st World Tour Live Viewing",
+   "titleEn": "NMIXX 1ST WORLD TOUR 〈EPISODE 1: ZERO FRONTIER〉 FINALE IN INCHEON LIVE VIEWING",
+   "poster": "/pjkFMUo2Cm4mQkveSeInd7m1Iwq.jpg",
+   "releaseDate": "2026-11-29",
    "popularity": 3,
    "during": false,
    "after": false,
@@ -374,25 +374,13 @@
    "confirmed": false
   },
   {
-   "id": 117404,
-   "section": "now",
-   "titlePt": "ABC África",
-   "titleEn": "ABC Africa",
-   "poster": "/mRtbkFt1bXNrlYMC3OJWYX4IYht.jpg",
-   "releaseDate": "2001-10-24",
-   "popularity": 3,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 975335,
    "section": "now",
    "titlePt": "Fernão de Magalhães",
    "titleEn": "Magellan",
    "poster": "/iS6da0E4m3RyXRxNmQPzEGvofte.jpg",
    "releaseDate": "2025-09-10",
-   "popularity": 2,
+   "popularity": 3,
    "during": false,
    "after": false,
    "confirmed": false
@@ -404,6 +392,18 @@
    "titleEn": "One Piece: Chopper's Kingdom in the Strange Animal Island",
    "poster": "/oUMaaYH3Dr7B79XlrMsB8W1nxki.jpg",
    "releaseDate": "2002-03-02",
+   "popularity": 3,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 117404,
+   "section": "now",
+   "titlePt": "ABC África",
+   "titleEn": "ABC Africa",
+   "poster": "/mRtbkFt1bXNrlYMC3OJWYX4IYht.jpg",
+   "releaseDate": "2001-10-24",
    "popularity": 2,
    "during": false,
    "after": false,
@@ -482,6 +482,30 @@
    "confirmed": false
   },
   {
+   "id": 1856497,
+   "section": "now",
+   "titlePt": "Réquiem",
+   "titleEn": "Réquiem",
+   "poster": null,
+   "releaseDate": "2026-11-26",
+   "popularity": 2,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1858269,
+   "section": "now",
+   "titlePt": "Asfixia",
+   "titleEn": "Asfixia",
+   "poster": "/lSDnXX5UvOaZWwEYorXc5AUAGWH.jpg",
+   "releaseDate": "2026-12-01",
+   "popularity": 2,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 26606,
    "section": "now",
    "titlePt": "Performance",
@@ -512,18 +536,6 @@
    "titleEn": "I Built a Rocket Imagining Your Arrival",
    "poster": "/hjf4K7LRJT10V9YvZUCdXp35ip4.jpg",
    "releaseDate": "2026-12-03",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1856497,
-   "section": "now",
-   "titlePt": "Réquiem",
-   "titleEn": "Réquiem",
-   "poster": null,
-   "releaseDate": "2026-11-26",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -674,18 +686,6 @@
    "confirmed": false
   },
   {
-   "id": 1858269,
-   "section": "now",
-   "titlePt": "Asfixia",
-   "titleEn": "Asfixia",
-   "poster": "/lSDnXX5UvOaZWwEYorXc5AUAGWH.jpg",
-   "releaseDate": "2026-12-01",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1841615,
    "section": "now",
    "titlePt": "Almeidinha e o Sertão Gelado",
@@ -728,7 +728,7 @@
    "titleEn": "Jumanji: Open World",
    "poster": "/AfkMmf0xkazKDgtFjN0mHcW4DYN.jpg",
    "releaseDate": "2026-12-23",
-   "popularity": 68,
+   "popularity": 81,
    "during": false,
    "after": false,
    "confirmed": false
@@ -788,7 +788,7 @@
    "titleEn": "River",
    "poster": "/1IhVTulFu17zsU0yV7u5b3wmvKs.jpg",
    "releaseDate": "2027-01-14",
-   "popularity": 6,
+   "popularity": 7,
    "during": true,
    "after": false,
    "confirmed": false
@@ -824,7 +824,7 @@
    "titleEn": "Senhorita Moxy",
    "poster": "/8YFuRsNOgDHB4hg5pdlDJJ3eM0q.jpg",
    "releaseDate": "2025-06-06",
-   "popularity": 2,
+   "popularity": 3,
    "during": false,
    "after": false,
    "confirmed": false
@@ -926,18 +926,6 @@
    "confirmed": false
   },
   {
-   "id": 1280623,
-   "section": "soon",
-   "titlePt": "A Morte Não Se Farta",
-   "titleEn": "Death Always Craves",
-   "poster": "/oY2YeqBk1eBXOh0peuXxnz51wBL.jpg",
-   "releaseDate": "2027-01-01",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1199179,
    "section": "soon",
    "titlePt": "Uivo de Inverno",
@@ -945,6 +933,18 @@
    "poster": "/dPzfJqIT8VeTHVjepsZ7Bz5LI6u.jpg",
    "releaseDate": "2024-11-14",
    "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1280623,
+   "section": "soon",
+   "titlePt": "A Morte Não Se Farta",
+   "titleEn": "Death Always Craves",
+   "poster": "/oY2YeqBk1eBXOh0peuXxnz51wBL.jpg",
+   "releaseDate": "2027-01-01",
+   "popularity": 0,
    "during": false,
    "after": false,
    "confirmed": false
