@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T17:37:25.241Z",
+ "updatedAt": "2026-12-26T02:53:18.936Z",
  "movies": [
   {
    "id": 1003596,
@@ -8,7 +8,7 @@
    "titleEn": "Avengers: Doomsday",
    "poster": "/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
    "releaseDate": "2026-12-16",
-   "popularity": 1204,
+   "popularity": 1120,
    "during": true,
    "after": true,
    "confirmed": false
@@ -20,7 +20,7 @@
    "titleEn": "Dune: Part Three",
    "poster": "/46qTJvJLtJSZ1rk3QTSOrsGrGz7.jpg",
    "releaseDate": "2026-12-15",
-   "popularity": 345,
+   "popularity": 330,
    "during": false,
    "after": false,
    "confirmed": false
@@ -32,7 +32,7 @@
    "titleEn": "Ray Gunn",
    "poster": "/zSy4FqG1TLGxOewR8up3nuK7E5g.jpg",
    "releaseDate": "2026-12-02",
-   "popularity": 192,
+   "popularity": 180,
    "during": false,
    "after": false,
    "confirmed": false
@@ -92,7 +92,7 @@
    "titleEn": "You Can See Everything",
    "poster": "/l2AEzJ4AQn1p67RKNfYlskvFSAJ.jpg",
    "releaseDate": "2026-10-16",
-   "popularity": 61,
+   "popularity": 60,
    "during": false,
    "after": false,
    "confirmed": true
@@ -176,7 +176,7 @@
    "titleEn": "Victorian Psycho",
    "poster": "/PknxspZqEf739GAC4L50jF9aNv.jpg",
    "releaseDate": "2026-11-11",
-   "popularity": 21,
+   "popularity": 20,
    "during": false,
    "after": false,
    "confirmed": false
@@ -230,24 +230,24 @@
    "confirmed": false
   },
   {
-   "id": 1554956,
-   "section": "now",
-   "titlePt": "O Intruso",
-   "titleEn": "The Incomer",
-   "poster": "/ymRR1YD9qJ8E6iwAJZlM6o1QP9I.jpg",
-   "releaseDate": "2026-09-04",
-   "popularity": 7,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1299329,
    "section": "now",
    "titlePt": "Josephine: Fragmentos de um Crime",
    "titleEn": "Josephine",
    "poster": "/zmq4i0GZhy2KktKPhDB0REVSutM.jpg",
    "releaseDate": "2026-11-19",
+   "popularity": 9,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1554956,
+   "section": "now",
+   "titlePt": "O Intruso",
+   "titleEn": "The Incomer",
+   "poster": "/ymRR1YD9qJ8E6iwAJZlM6o1QP9I.jpg",
+   "releaseDate": "2026-09-04",
    "popularity": 7,
    "during": false,
    "after": false,
@@ -314,6 +314,18 @@
    "confirmed": false
   },
   {
+   "id": 44725,
+   "section": "now",
+   "titlePt": "One Piece: O Reino de Chopper na Ilha dos Animais Estranhos",
+   "titleEn": "One Piece: Chopper's Kingdom in the Strange Animal Island",
+   "poster": "/oUMaaYH3Dr7B79XlrMsB8W1nxki.jpg",
+   "releaseDate": "2002-03-02",
+   "popularity": 5,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 23446,
    "section": "now",
    "titlePt": "One Piece: Aventura na Ilha Espiral",
@@ -356,18 +368,6 @@
    "titleEn": "Pecadora",
    "poster": "/3jLwNepjuZ3ZQWxxTft645SqG84.jpg",
    "releaseDate": "2026-11-26",
-   "popularity": 3,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 44725,
-   "section": "now",
-   "titlePt": "One Piece: O Reino de Chopper na Ilha dos Animais Estranhos",
-   "titleEn": "One Piece: Chopper's Kingdom in the Strange Animal Island",
-   "poster": "/oUMaaYH3Dr7B79XlrMsB8W1nxki.jpg",
-   "releaseDate": "2002-03-02",
    "popularity": 3,
    "during": false,
    "after": false,
@@ -548,7 +548,19 @@
    "titleEn": "Performance",
    "poster": "/yKuqk84TtTpj0nYZS5m680JmprG.jpg",
    "releaseDate": "1970-08-03",
-   "popularity": 1,
+   "popularity": 2,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1154304,
+   "section": "now",
+   "titlePt": "Búfalo Kids",
+   "titleEn": "Búfalo Kids",
+   "poster": "/jnDoq3MjxcZbU5h7uT4oWDO7aGM.jpg",
+   "releaseDate": "2024-08-14",
+   "popularity": 2,
    "during": false,
    "after": false,
    "confirmed": false
@@ -584,18 +596,6 @@
    "titleEn": "Reliquary",
    "poster": null,
    "releaseDate": "2026-11-21",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1154304,
-   "section": "now",
-   "titlePt": "Búfalo Kids",
-   "titleEn": "Búfalo Kids",
-   "poster": "/jnDoq3MjxcZbU5h7uT4oWDO7aGM.jpg",
-   "releaseDate": "2024-08-14",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -740,7 +740,7 @@
    "titleEn": "The Angry Birds Movie 3",
    "poster": "/xiDH4CAZoyQTEjiCXdb5XYtLAGx.jpg",
    "releaseDate": "2026-12-23",
-   "popularity": 47,
+   "popularity": 48,
    "during": false,
    "after": false,
    "confirmed": false
@@ -752,7 +752,7 @@
    "titleEn": "LA BOLA NEGRA",
    "poster": "/66Pj7O90qWce4pYZYKriVkFNcOS.jpg",
    "releaseDate": "2026-09-25",
-   "popularity": 42,
+   "popularity": 40,
    "during": false,
    "after": false,
    "confirmed": false
@@ -806,24 +806,24 @@
    "confirmed": false
   },
   {
-   "id": 1364953,
-   "section": "soon",
-   "titlePt": "Marama: A Herança do Mal",
-   "titleEn": "Mārama",
-   "poster": "/tD9yi1i2t6cgXDrqaBRzjUy7bEX.jpg",
-   "releaseDate": "2026-04-17",
-   "popularity": 4,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1021848,
    "section": "soon",
    "titlePt": "Rainha ao Mar",
    "titleEn": "Queen at Sea",
    "poster": "/1cjodpelW7hTxpyDv3rNk3OW3ZG.jpg",
    "releaseDate": "2026-09-18",
+   "popularity": 4,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1364953,
+   "section": "soon",
+   "titlePt": "Marama: A Herança do Mal",
+   "titleEn": "Mārama",
+   "poster": "/tD9yi1i2t6cgXDrqaBRzjUy7bEX.jpg",
+   "releaseDate": "2026-04-17",
    "popularity": 4,
    "during": false,
    "after": false,
@@ -854,24 +854,24 @@
    "confirmed": false
   },
   {
-   "id": 1591027,
-   "section": "soon",
-   "titlePt": "Tadaima",
-   "titleEn": "Tadaima",
-   "poster": "/cjHQIU1UiM6O1bs8ALjOdjDvZwO.jpg",
-   "releaseDate": "2026-12-31",
-   "popularity": 2,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1291712,
    "section": "soon",
    "titlePt": "As Provadoras de Hitler",
    "titleEn": "The Tasters",
    "poster": "/gEZil4ruWKPaZGCoo4uYxn7F0be.jpg",
    "releaseDate": "2025-03-27",
+   "popularity": 2,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1591027,
+   "section": "soon",
+   "titlePt": "Tadaima",
+   "titleEn": "Tadaima",
+   "poster": "/cjHQIU1UiM6O1bs8ALjOdjDvZwO.jpg",
+   "releaseDate": "2026-12-31",
    "popularity": 2,
    "during": false,
    "after": false,
@@ -902,18 +902,6 @@
    "confirmed": false
   },
   {
-   "id": 1405205,
-   "section": "soon",
-   "titlePt": "A Margem do Rio",
-   "titleEn": "The Riverbank",
-   "poster": "/rQrDcFyTUdiYdXtNYWpQeeJG4aa.jpg",
-   "releaseDate": "2027-01-07",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1881050,
    "section": "soon",
    "titlePt": "Máquina Abdutora",
@@ -926,11 +914,35 @@
    "confirmed": false
   },
   {
+   "id": 1405205,
+   "section": "soon",
+   "titlePt": "A Margem do Rio",
+   "titleEn": "The Riverbank",
+   "poster": "/rQrDcFyTUdiYdXtNYWpQeeJG4aa.jpg",
+   "releaseDate": "2027-01-07",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1470173,
    "section": "soon",
    "titlePt": "Homens mortos não contam histórias",
    "titleEn": "Homens mortos não contam histórias",
    "poster": "/e2IsRDY2w692MkkP65dCprEE26Q.jpg",
+   "releaseDate": "2027-01-01",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1839262,
+   "section": "soon",
+   "titlePt": "Vinho Seco",
+   "titleEn": "Vinho Seco",
+   "poster": "/mlFZbvf8oLjHzbfQ2z4F7ZbMXlO.jpg",
    "releaseDate": "2027-01-01",
    "popularity": 1,
    "during": false,
@@ -950,13 +962,13 @@
    "confirmed": false
   },
   {
-   "id": 1839262,
+   "id": 1280623,
    "section": "soon",
-   "titlePt": "Vinho Seco",
-   "titleEn": "Vinho Seco",
-   "poster": "/mlFZbvf8oLjHzbfQ2z4F7ZbMXlO.jpg",
+   "titlePt": "A Morte Não Se Farta",
+   "titleEn": "Death Always Craves",
+   "poster": "/oY2YeqBk1eBXOh0peuXxnz51wBL.jpg",
    "releaseDate": "2027-01-01",
-   "popularity": 1,
+   "popularity": 0,
    "during": false,
    "after": false,
    "confirmed": false
@@ -968,18 +980,6 @@
    "titleEn": "Winter Howl",
    "poster": "/dPzfJqIT8VeTHVjepsZ7Bz5LI6u.jpg",
    "releaseDate": "2024-11-14",
-   "popularity": 0,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1280623,
-   "section": "soon",
-   "titlePt": "A Morte Não Se Farta",
-   "titleEn": "Death Always Craves",
-   "poster": "/oY2YeqBk1eBXOh0peuXxnz51wBL.jpg",
-   "releaseDate": "2027-01-01",
    "popularity": 0,
    "during": false,
    "after": false,
@@ -1010,24 +1010,24 @@
    "confirmed": false
   },
   {
-   "id": 1719552,
-   "section": "soon",
-   "titlePt": "JLI JIS",
-   "titleEn": "JLI JIS",
-   "poster": "/hKTrKAzyxJ1N9JjNZgNRsxQSs1Z.jpg",
-   "releaseDate": "2027-01-19",
-   "popularity": 0,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1701996,
    "section": "soon",
    "titlePt": "Quando a Noite Brilha",
    "titleEn": "When the Night Shines",
    "poster": "/hn9ytbmRFkXAgObRplJwSXBuRqx.jpg",
    "releaseDate": "2027-01-01",
+   "popularity": 0,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1719552,
+   "section": "soon",
+   "titlePt": "JLI JIS",
+   "titleEn": "JLI JIS",
+   "poster": "/hKTrKAzyxJ1N9JjNZgNRsxQSs1Z.jpg",
+   "releaseDate": "2027-01-19",
    "popularity": 0,
    "during": false,
    "after": false,
