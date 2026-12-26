@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T02:53:18.936Z",
+ "updatedAt": "2026-12-26T16:50:01.446Z",
  "movies": [
   {
    "id": 1003596,
@@ -26,6 +26,18 @@
    "confirmed": false
   },
   {
+   "id": 1457866,
+   "section": "now",
+   "titlePt": "As Novas Desventuras de Cliff Booth",
+   "titleEn": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+   "poster": "/yVqtzYkxx8EDEZql4JfBUzCcejq.jpg",
+   "releaseDate": "2026-11-24",
+   "popularity": 197,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 940009,
    "section": "now",
    "titlePt": "Ray Gunn",
@@ -33,18 +45,6 @@
    "poster": "/zSy4FqG1TLGxOewR8up3nuK7E5g.jpg",
    "releaseDate": "2026-12-02",
    "popularity": 180,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1457866,
-   "section": "now",
-   "titlePt": "As Novas Desventuras de Cliff Booth",
-   "titleEn": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-   "poster": "/yVqtzYkxx8EDEZql4JfBUzCcejq.jpg",
-   "releaseDate": "2026-11-24",
-   "popularity": 179,
    "during": false,
    "after": false,
    "confirmed": false
@@ -68,7 +68,7 @@
    "titleEn": "Ramayana: Rise of a Legend",
    "poster": "/lV7b3n4tqwlKGUsl72r3fI7COH1.jpg",
    "releaseDate": "2026-11-05",
-   "popularity": 91,
+   "popularity": 87,
    "during": false,
    "after": true,
    "confirmed": true
@@ -80,7 +80,7 @@
    "titleEn": "I Play Rocky",
    "poster": "/DFmXHiHe1D18lUWsjiTvSlbV8f.jpg",
    "releaseDate": "2026-11-06",
-   "popularity": 73,
+   "popularity": 71,
    "during": true,
    "after": false,
    "confirmed": true
@@ -104,7 +104,7 @@
    "titleEn": "Paper Tiger",
    "poster": "/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
    "releaseDate": "2026-11-13",
-   "popularity": 44,
+   "popularity": 41,
    "during": false,
    "after": false,
    "confirmed": false
@@ -116,7 +116,7 @@
    "titleEn": "Hexed",
    "poster": "/lhDdE2Uvis4Khtr1o366cAbnb57.jpg",
    "releaseDate": "2026-11-25",
-   "popularity": 39,
+   "popularity": 40,
    "during": true,
    "after": false,
    "confirmed": true
@@ -128,7 +128,7 @@
    "titleEn": "Focker In-Law",
    "poster": "/aoJYSUEBOS1MYEf4nqjsH0K3PWB.jpg",
    "releaseDate": "2026-11-21",
-   "popularity": 32,
+   "popularity": 34,
    "during": false,
    "after": false,
    "confirmed": true
@@ -140,7 +140,7 @@
    "titleEn": "The Furious",
    "poster": "/AsDF2DNjEPb3y7T6DRw8LiWN77P.jpg",
    "releaseDate": "2026-06-10",
-   "popularity": 28,
+   "popularity": 30,
    "during": false,
    "after": false,
    "confirmed": true
@@ -164,7 +164,7 @@
    "titleEn": "Violent Night 2",
    "poster": "/e2olETeXHDasOr30feVU7JCxFJN.jpg",
    "releaseDate": "2026-12-02",
-   "popularity": 25,
+   "popularity": 27,
    "during": false,
    "after": false,
    "confirmed": false
@@ -188,7 +188,7 @@
    "titleEn": "Coward",
    "poster": "/pePsTAhnEc7w7jUU3lI7l1SNnN9.jpg",
    "releaseDate": "2026-10-21",
-   "popularity": 13,
+   "popularity": 14,
    "during": false,
    "after": false,
    "confirmed": false
@@ -218,24 +218,24 @@
    "confirmed": false
   },
   {
-   "id": 1564614,
-   "section": "now",
-   "titlePt": "Leviticus: Ritual de Sangue",
-   "titleEn": "Leviticus",
-   "poster": "/tA2pUPCx4TyWn6rkH4XtAsvMaYS.jpg",
-   "releaseDate": "2026-06-17",
-   "popularity": 9,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1299329,
    "section": "now",
    "titlePt": "Josephine: Fragmentos de um Crime",
    "titleEn": "Josephine",
    "poster": "/zmq4i0GZhy2KktKPhDB0REVSutM.jpg",
    "releaseDate": "2026-11-19",
+   "popularity": 9,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1564614,
+   "section": "now",
+   "titlePt": "Leviticus: Ritual de Sangue",
+   "titleEn": "Leviticus",
+   "poster": "/tA2pUPCx4TyWn6rkH4XtAsvMaYS.jpg",
+   "releaseDate": "2026-06-17",
    "popularity": 9,
    "during": false,
    "after": false,
@@ -254,18 +254,6 @@
    "confirmed": false
   },
   {
-   "id": 1061798,
-   "section": "now",
-   "titlePt": "Jim Queen à la recherche de la Chloroqueer",
-   "titleEn": "Jim Queen",
-   "poster": "/bILLk1YLaCWmJrhBXXWfYqZpMr8.jpg",
-   "releaseDate": "2026-06-17",
-   "popularity": 7,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1227877,
    "section": "now",
    "titlePt": "I Love Boosters",
@@ -278,6 +266,18 @@
    "confirmed": false
   },
   {
+   "id": 1061798,
+   "section": "now",
+   "titlePt": "Jim Queen à la recherche de la Chloroqueer",
+   "titleEn": "Jim Queen",
+   "poster": "/bILLk1YLaCWmJrhBXXWfYqZpMr8.jpg",
+   "releaseDate": "2026-06-17",
+   "popularity": 7,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1720486,
    "section": "now",
    "titlePt": "Lilo & Scratch",
@@ -285,6 +285,42 @@
    "poster": "/4dtJOWyqKofHa6cAyv96lk5MkFs.jpg",
    "releaseDate": "2026-11-25",
    "popularity": 6,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 44725,
+   "section": "now",
+   "titlePt": "One Piece: O Reino de Chopper na Ilha dos Animais Estranhos",
+   "titleEn": "One Piece: Chopper's Kingdom in the Strange Animal Island",
+   "poster": "/oUMaaYH3Dr7B79XlrMsB8W1nxki.jpg",
+   "releaseDate": "2002-03-02",
+   "popularity": 5,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 30017,
+   "section": "now",
+   "titlePt": "Close-Up",
+   "titleEn": "Close-Up",
+   "poster": "/a1qwDiH7bzFEWPiKuQJ0YqDbu3c.jpg",
+   "releaseDate": "1990-05-09",
+   "popularity": 5,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 23446,
+   "section": "now",
+   "titlePt": "One Piece: Aventura na Ilha Espiral",
+   "titleEn": "One Piece: Clockwork Island Adventure",
+   "poster": "/fDbaWhJd1H3WTlScidizriOm2hk.jpg",
+   "releaseDate": "2001-03-03",
+   "popularity": 5,
    "during": false,
    "after": false,
    "confirmed": false
@@ -308,42 +344,6 @@
    "titleEn": "The Beloved",
    "poster": "/np85eyqM67U80U4mIlnB6X4dSnL.jpg",
    "releaseDate": "2026-05-16",
-   "popularity": 5,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 44725,
-   "section": "now",
-   "titlePt": "One Piece: O Reino de Chopper na Ilha dos Animais Estranhos",
-   "titleEn": "One Piece: Chopper's Kingdom in the Strange Animal Island",
-   "poster": "/oUMaaYH3Dr7B79XlrMsB8W1nxki.jpg",
-   "releaseDate": "2002-03-02",
-   "popularity": 5,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 23446,
-   "section": "now",
-   "titlePt": "One Piece: Aventura na Ilha Espiral",
-   "titleEn": "One Piece: Clockwork Island Adventure",
-   "poster": "/fDbaWhJd1H3WTlScidizriOm2hk.jpg",
-   "releaseDate": "2001-03-03",
-   "popularity": 4,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 30017,
-   "section": "now",
-   "titlePt": "Close-Up",
-   "titleEn": "Close-Up",
-   "poster": "/a1qwDiH7bzFEWPiKuQJ0YqDbu3c.jpg",
-   "releaseDate": "1990-05-09",
    "popularity": 4,
    "during": false,
    "after": false,
@@ -410,6 +410,18 @@
    "confirmed": false
   },
   {
+   "id": 87308,
+   "section": "now",
+   "titlePt": "Shirin",
+   "titleEn": "Shirin",
+   "poster": "/tAGQbQ9Qt5JQMFXuJIvXY6JLf1z.jpg",
+   "releaseDate": "2009-04-18",
+   "popularity": 3,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1858269,
    "section": "now",
    "titlePt": "Asfixia",
@@ -428,18 +440,6 @@
    "titleEn": "NMIXX 1ST WORLD TOUR 〈EPISODE 1: ZERO FRONTIER〉 FINALE IN INCHEON LIVE VIEWING",
    "poster": "/pjkFMUo2Cm4mQkveSeInd7m1Iwq.jpg",
    "releaseDate": "2026-11-29",
-   "popularity": 2,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 87308,
-   "section": "now",
-   "titlePt": "Shirin",
-   "titleEn": "Shirin",
-   "poster": "/tAGQbQ9Qt5JQMFXuJIvXY6JLf1z.jpg",
-   "releaseDate": "2009-04-18",
    "popularity": 2,
    "during": false,
    "after": false,
@@ -506,18 +506,6 @@
    "confirmed": false
   },
   {
-   "id": 1598234,
-   "section": "now",
-   "titlePt": "O Projeto",
-   "titleEn": "The Project",
-   "poster": "/t3YWqHwTaMKk7JZxBDVUlFNrvvr.jpg",
-   "releaseDate": "2026-11-19",
-   "popularity": 2,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1872848,
    "section": "now",
    "titlePt": "Espiral",
@@ -554,36 +542,36 @@
    "confirmed": false
   },
   {
-   "id": 1154304,
+   "id": 1881058,
    "section": "now",
-   "titlePt": "Búfalo Kids",
-   "titleEn": "Búfalo Kids",
-   "poster": "/jnDoq3MjxcZbU5h7uT4oWDO7aGM.jpg",
-   "releaseDate": "2024-08-14",
+   "titlePt": "MARTA",
+   "titleEn": "MARTA",
+   "poster": "/re0EgoLbmKg9pivI6H8YIFopdtd.jpg",
+   "releaseDate": "2026-12-23",
    "popularity": 2,
    "during": false,
    "after": false,
    "confirmed": false
   },
   {
-   "id": 1748001,
+   "id": 1598234,
    "section": "now",
-   "titlePt": "Andrew Lloyd Webber’s Starlight Express - Live on Stage",
-   "titleEn": "Andrew Lloyd Webber's Starlight Express: Live On-Stage",
-   "poster": "/cQY8B61JZn0Gz8QeFa8c6D4OmCl.jpg",
-   "releaseDate": "2026-11-26",
+   "titlePt": "O Projeto",
+   "titleEn": "The Project",
+   "poster": "/t3YWqHwTaMKk7JZxBDVUlFNrvvr.jpg",
+   "releaseDate": "2026-11-19",
    "popularity": 1,
    "during": false,
    "after": false,
    "confirmed": false
   },
   {
-   "id": 1616523,
+   "id": 1472651,
    "section": "now",
-   "titlePt": "Fiz um Foguete Imaginando Que Você Vinha",
-   "titleEn": "I Built a Rocket Imagining Your Arrival",
-   "poster": "/hjf4K7LRJT10V9YvZUCdXp35ip4.jpg",
-   "releaseDate": "2026-12-03",
+   "titlePt": "Talismã",
+   "titleEn": "Talented",
+   "poster": "/kQVBAFzvQZm2WfXbFQK6DNgGhU6.jpg",
+   "releaseDate": "2026-12-10",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -602,12 +590,36 @@
    "confirmed": false
   },
   {
-   "id": 1277882,
+   "id": 1616523,
    "section": "now",
-   "titlePt": "As Crianças Estão Bem",
-   "titleEn": "Out of Love",
-   "poster": "/dcrYTOab05vGKfEePZg6peX75K5.jpg",
-   "releaseDate": "2025-12-03",
+   "titlePt": "Fiz um Foguete Imaginando Que Você Vinha",
+   "titleEn": "I Built a Rocket Imagining Your Arrival",
+   "poster": "/hjf4K7LRJT10V9YvZUCdXp35ip4.jpg",
+   "releaseDate": "2026-12-03",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 36265,
+   "section": "now",
+   "titlePt": "Simão do Deserto",
+   "titleEn": "Simon of the Desert",
+   "poster": "/dKnBlUJpMFFaZKPuZV0FkCY146C.jpg",
+   "releaseDate": "1965-08-27",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1529639,
+   "section": "now",
+   "titlePt": "Fiesta 2010",
+   "titleEn": "Fiesta 2010",
+   "poster": "/o5WO1dFY9Pkw8IowC8OszOlSURK.jpg",
+   "releaseDate": "2026-12-16",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -620,30 +632,6 @@
    "titleEn": "Madorna",
    "poster": "/zzGlKaGLEmdXygSCjgyacvgNg8m.jpg",
    "releaseDate": "2026-11-22",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1881058,
-   "section": "now",
-   "titlePt": "MARTA",
-   "titleEn": "MARTA",
-   "poster": "/re0EgoLbmKg9pivI6H8YIFopdtd.jpg",
-   "releaseDate": "2026-12-23",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1541094,
-   "section": "now",
-   "titlePt": "Dona Onete: Meu Coração Neste Pedacinho Aqui",
-   "titleEn": "Dona Onete – This Tiny Piece of My Heart",
-   "poster": "/eEfgJczx8LaA3xwxB5FgaBWIbhc.jpg",
-   "releaseDate": "2026-11-26",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -674,12 +662,48 @@
    "confirmed": false
   },
   {
+   "id": 1277882,
+   "section": "now",
+   "titlePt": "As Crianças Estão Bem",
+   "titleEn": "Out of Love",
+   "poster": "/dcrYTOab05vGKfEePZg6peX75K5.jpg",
+   "releaseDate": "2025-12-03",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1825228,
    "section": "now",
    "titlePt": "Que Você Me Enterre",
    "titleEn": "Que Você Me Enterre",
    "poster": "/f4cPvhZ46Zo0OiXgMaRnGF8pohf.jpg",
    "releaseDate": "2026-12-03",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 464305,
+   "section": "now",
+   "titlePt": "Mire! O Rei do Beisebol Pirata",
+   "titleEn": "One Piece: Take Aim! The Pirate Baseball King",
+   "poster": "/7NJz6sLxEgk5a6u6WCBWs9qVo6i.jpg",
+   "releaseDate": "2004-03-06",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1541094,
+   "section": "now",
+   "titlePt": "Dona Onete: Meu Coração Neste Pedacinho Aqui",
+   "titleEn": "Dona Onete – This Tiny Piece of My Heart",
+   "poster": "/eEfgJczx8LaA3xwxB5FgaBWIbhc.jpg",
+   "releaseDate": "2026-11-26",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -698,37 +722,13 @@
    "confirmed": false
   },
   {
-   "id": 1472651,
-   "section": "now",
-   "titlePt": "Talismã",
-   "titleEn": "Talented",
-   "poster": "/kQVBAFzvQZm2WfXbFQK6DNgGhU6.jpg",
-   "releaseDate": "2026-12-10",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 36265,
-   "section": "now",
-   "titlePt": "Simão do Deserto",
-   "titleEn": "Simon of the Desert",
-   "poster": "/dKnBlUJpMFFaZKPuZV0FkCY146C.jpg",
-   "releaseDate": "1965-08-27",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1260649,
    "section": "soon",
    "titlePt": "Jumanji: Mundo Real",
    "titleEn": "Jumanji: Open World",
    "poster": "/AfkMmf0xkazKDgtFjN0mHcW4DYN.jpg",
    "releaseDate": "2026-12-23",
-   "popularity": 93,
+   "popularity": 132,
    "during": false,
    "after": false,
    "confirmed": false
@@ -764,7 +764,7 @@
    "titleEn": "The Beekeeper 2",
    "poster": "/6qF4Z9sfP2rDsn8SBdLAiGEaRlQ.jpg",
    "releaseDate": "2027-01-13",
-   "popularity": 18,
+   "popularity": 21,
    "during": false,
    "after": false,
    "confirmed": false
@@ -776,7 +776,7 @@
    "titleEn": "Elsinore",
    "poster": "/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
    "releaseDate": "2026-11-20",
-   "popularity": 9,
+   "popularity": 10,
    "during": false,
    "after": false,
    "confirmed": false
@@ -788,7 +788,7 @@
    "titleEn": "Children of Blood and Bone",
    "poster": "/x2oTek9TnFyLSPXwaU5NBjfwZJl.jpg",
    "releaseDate": "2027-01-13",
-   "popularity": 9,
+   "popularity": 10,
    "during": false,
    "after": false,
    "confirmed": false
@@ -802,18 +802,6 @@
    "releaseDate": "2027-01-14",
    "popularity": 7,
    "during": true,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1021848,
-   "section": "soon",
-   "titlePt": "Rainha ao Mar",
-   "titleEn": "Queen at Sea",
-   "poster": "/1cjodpelW7hTxpyDv3rNk3OW3ZG.jpg",
-   "releaseDate": "2026-09-18",
-   "popularity": 4,
-   "during": false,
    "after": false,
    "confirmed": false
   },
@@ -836,6 +824,18 @@
    "titleEn": "Senhorita Moxy",
    "poster": "/8YFuRsNOgDHB4hg5pdlDJJ3eM0q.jpg",
    "releaseDate": "2025-06-06",
+   "popularity": 4,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1021848,
+   "section": "soon",
+   "titlePt": "Rainha ao Mar",
+   "titleEn": "Queen at Sea",
+   "poster": "/1cjodpelW7hTxpyDv3rNk3OW3ZG.jpg",
+   "releaseDate": "2026-09-18",
    "popularity": 3,
    "during": false,
    "after": false,
@@ -878,24 +878,24 @@
    "confirmed": false
   },
   {
-   "id": 1536433,
-   "section": "soon",
-   "titlePt": "Chicas tristes",
-   "titleEn": "Sad Girlz",
-   "poster": "/2s1Ef00EOuVwPSdMovsJxDBGq1v.jpg",
-   "releaseDate": "2026-08-12",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1443069,
    "section": "soon",
    "titlePt": "3xHelô",
    "titleEn": "3xHelô",
    "poster": "/uD8ScsbQgz6EsXU2GyvdyTbQEMe.jpg",
    "releaseDate": "2026-12-31",
+   "popularity": 2,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1536433,
+   "section": "soon",
+   "titlePt": "Chicas tristes",
+   "titleEn": "Sad Girlz",
+   "poster": "/2s1Ef00EOuVwPSdMovsJxDBGq1v.jpg",
+   "releaseDate": "2026-08-12",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -962,6 +962,18 @@
    "confirmed": false
   },
   {
+   "id": 1717013,
+   "section": "soon",
+   "titlePt": "O Homem do Fraque Verde",
+   "titleEn": "O Homem do Fraque Verde",
+   "poster": "/7KxkpiMsufENKpj6MX9TAz6JJND.jpg",
+   "releaseDate": "2027-01-07",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1280623,
    "section": "soon",
    "titlePt": "A Morte Não Se Farta",
@@ -980,18 +992,6 @@
    "titleEn": "Winter Howl",
    "poster": "/dPzfJqIT8VeTHVjepsZ7Bz5LI6u.jpg",
    "releaseDate": "2024-11-14",
-   "popularity": 0,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1717013,
-   "section": "soon",
-   "titlePt": "O Homem do Fraque Verde",
-   "titleEn": "O Homem do Fraque Verde",
-   "poster": "/7KxkpiMsufENKpj6MX9TAz6JJND.jpg",
-   "releaseDate": "2027-01-07",
    "popularity": 0,
    "during": false,
    "after": false,
