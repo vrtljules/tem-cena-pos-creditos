@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T20:45:18.360Z",
+ "updatedAt": "2026-12-27T02:25:47.320Z",
  "movies": [
   {
    "id": 1003596,
@@ -68,7 +68,7 @@
    "titleEn": "Ramayana: Rise of a Legend",
    "poster": "/lV7b3n4tqwlKGUsl72r3fI7COH1.jpg",
    "releaseDate": "2026-11-05",
-   "popularity": 87,
+   "popularity": 88,
    "during": false,
    "after": true,
    "confirmed": true
@@ -290,6 +290,18 @@
    "confirmed": false
   },
   {
+   "id": 1476746,
+   "section": "now",
+   "titlePt": "A Última Entrega",
+   "titleEn": "The Florist",
+   "poster": "/iVYJbqGrAgwPAcihayklVRd7ZMF.jpg",
+   "releaseDate": "2026-09-24",
+   "popularity": 6,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 44725,
    "section": "now",
    "titlePt": "One Piece: O Reino de Chopper na Ilha dos Animais Estranhos",
@@ -320,18 +332,6 @@
    "titleEn": "One Piece: Clockwork Island Adventure",
    "poster": "/fDbaWhJd1H3WTlScidizriOm2hk.jpg",
    "releaseDate": "2001-03-03",
-   "popularity": 5,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1476746,
-   "section": "now",
-   "titlePt": "A Última Entrega",
-   "titleEn": "The Florist",
-   "poster": "/iVYJbqGrAgwPAcihayklVRd7ZMF.jpg",
-   "releaseDate": "2026-09-24",
    "popularity": 5,
    "during": false,
    "after": false,
@@ -386,18 +386,6 @@
    "confirmed": false
   },
   {
-   "id": 87308,
-   "section": "now",
-   "titlePt": "Shirin",
-   "titleEn": "Shirin",
-   "poster": "/tAGQbQ9Qt5JQMFXuJIvXY6JLf1z.jpg",
-   "releaseDate": "2009-04-18",
-   "popularity": 3,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 975335,
    "section": "now",
    "titlePt": "Fernão de Magalhães",
@@ -428,6 +416,30 @@
    "titleEn": "Asfixia",
    "poster": "/lSDnXX5UvOaZWwEYorXc5AUAGWH.jpg",
    "releaseDate": "2026-12-01",
+   "popularity": 3,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1757371,
+   "section": "now",
+   "titlePt": "Alucinação",
+   "titleEn": "Delusion",
+   "poster": "/yICJ7zarN4elFfIRueWZOSVQsX1.jpg",
+   "releaseDate": "2026-11-26",
+   "popularity": 3,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 87308,
+   "section": "now",
+   "titlePt": "Shirin",
+   "titleEn": "Shirin",
+   "poster": "/tAGQbQ9Qt5JQMFXuJIvXY6JLf1z.jpg",
+   "releaseDate": "2009-04-18",
    "popularity": 2,
    "during": false,
    "after": false,
@@ -518,18 +530,6 @@
    "confirmed": false
   },
   {
-   "id": 1757371,
-   "section": "now",
-   "titlePt": "Alucinação",
-   "titleEn": "Delusion",
-   "poster": "/yICJ7zarN4elFfIRueWZOSVQsX1.jpg",
-   "releaseDate": "2026-11-26",
-   "popularity": 2,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1748001,
    "section": "now",
    "titlePt": "Andrew Lloyd Webber’s Starlight Express - Live on Stage",
@@ -578,6 +578,18 @@
    "confirmed": false
   },
   {
+   "id": 1253389,
+   "section": "now",
+   "titlePt": "Reliquary",
+   "titleEn": "Reliquary",
+   "poster": null,
+   "releaseDate": "2026-11-21",
+   "popularity": 2,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1598234,
    "section": "now",
    "titlePt": "O Projeto",
@@ -608,18 +620,6 @@
    "titleEn": "Talented",
    "poster": "/kQVBAFzvQZm2WfXbFQK6DNgGhU6.jpg",
    "releaseDate": "2026-12-10",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1253389,
-   "section": "now",
-   "titlePt": "Reliquary",
-   "titleEn": "Reliquary",
-   "poster": null,
-   "releaseDate": "2026-11-21",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -764,7 +764,7 @@
    "titleEn": "The Beekeeper 2",
    "poster": "/6qF4Z9sfP2rDsn8SBdLAiGEaRlQ.jpg",
    "releaseDate": "2027-01-13",
-   "popularity": 21,
+   "popularity": 20,
    "during": false,
    "after": false,
    "confirmed": false
@@ -836,7 +836,7 @@
    "titleEn": "Queen at Sea",
    "poster": "/1cjodpelW7hTxpyDv3rNk3OW3ZG.jpg",
    "releaseDate": "2026-09-18",
-   "popularity": 3,
+   "popularity": 4,
    "during": false,
    "after": false,
    "confirmed": false
