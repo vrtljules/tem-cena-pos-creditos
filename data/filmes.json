@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T17:20:33.951Z",
+ "updatedAt": "2026-12-28T02:46:14.423Z",
  "movies": [
   {
    "id": 1003596,
@@ -20,7 +20,7 @@
    "titleEn": "Dune: Part Three",
    "poster": "/46qTJvJLtJSZ1rk3QTSOrsGrGz7.jpg",
    "releaseDate": "2026-12-15",
-   "popularity": 325,
+   "popularity": 315,
    "during": false,
    "after": false,
    "confirmed": false
@@ -32,7 +32,7 @@
    "titleEn": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
    "poster": "/yVqtzYkxx8EDEZql4JfBUzCcejq.jpg",
    "releaseDate": "2026-11-24",
-   "popularity": 221,
+   "popularity": 240,
    "during": false,
    "after": false,
    "confirmed": false
@@ -44,7 +44,7 @@
    "titleEn": "Ray Gunn",
    "poster": "/zSy4FqG1TLGxOewR8up3nuK7E5g.jpg",
    "releaseDate": "2026-12-02",
-   "popularity": 168,
+   "popularity": 156,
    "during": false,
    "after": false,
    "confirmed": false
@@ -56,7 +56,7 @@
    "titleEn": "The Hunger Games: Sunrise on the Reaping",
    "poster": "/ibZ6GSHtCeC7fLDJ2uyXNemgYwr.jpg",
    "releaseDate": "2026-11-18",
-   "popularity": 124,
+   "popularity": 129,
    "during": false,
    "after": false,
    "confirmed": true
@@ -68,7 +68,7 @@
    "titleEn": "Ramayana: Rise of a Legend",
    "poster": "/lV7b3n4tqwlKGUsl72r3fI7COH1.jpg",
    "releaseDate": "2026-11-05",
-   "popularity": 88,
+   "popularity": 91,
    "during": false,
    "after": true,
    "confirmed": true
@@ -92,7 +92,7 @@
    "titleEn": "You Can See Everything",
    "poster": "/l2AEzJ4AQn1p67RKNfYlskvFSAJ.jpg",
    "releaseDate": "2026-10-16",
-   "popularity": 65,
+   "popularity": 66,
    "during": false,
    "after": false,
    "confirmed": true
@@ -128,7 +128,7 @@
    "titleEn": "Focker In-Law",
    "poster": "/aoJYSUEBOS1MYEf4nqjsH0K3PWB.jpg",
    "releaseDate": "2026-11-21",
-   "popularity": 36,
+   "popularity": 40,
    "during": false,
    "after": false,
    "confirmed": true
@@ -152,7 +152,7 @@
    "titleEn": "Violent Night 2",
    "poster": "/e2olETeXHDasOr30feVU7JCxFJN.jpg",
    "releaseDate": "2026-12-02",
-   "popularity": 27,
+   "popularity": 25,
    "during": false,
    "after": false,
    "confirmed": false
@@ -164,7 +164,7 @@
    "titleEn": "Zero A.D.: The Birth of Christ",
    "poster": "/t7HF9jEVTOIG3DdCtPwWcQp7Vyd.jpg",
    "releaseDate": "2026-12-03",
-   "popularity": 25,
+   "popularity": 24,
    "during": false,
    "after": false,
    "confirmed": false
@@ -200,7 +200,7 @@
    "titleEn": "Behemoth!",
    "poster": "/uJga2NnCFaRldcFluPlVu5SsgxK.jpg",
    "releaseDate": "2026-12-02",
-   "popularity": 13,
+   "popularity": 14,
    "during": false,
    "after": false,
    "confirmed": false
@@ -230,6 +230,18 @@
    "confirmed": false
   },
   {
+   "id": 1554956,
+   "section": "now",
+   "titlePt": "O Intruso",
+   "titleEn": "The Incomer",
+   "poster": "/ymRR1YD9qJ8E6iwAJZlM6o1QP9I.jpg",
+   "releaseDate": "2026-09-04",
+   "popularity": 8,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1299329,
    "section": "now",
    "titlePt": "Josephine: Fragmentos de um Crime",
@@ -242,13 +254,13 @@
    "confirmed": false
   },
   {
-   "id": 1554956,
+   "id": 1061798,
    "section": "now",
-   "titlePt": "O Intruso",
-   "titleEn": "The Incomer",
-   "poster": "/ymRR1YD9qJ8E6iwAJZlM6o1QP9I.jpg",
-   "releaseDate": "2026-09-04",
-   "popularity": 8,
+   "titlePt": "Jim Queen à la recherche de la Chloroqueer",
+   "titleEn": "Jim Queen",
+   "poster": "/bILLk1YLaCWmJrhBXXWfYqZpMr8.jpg",
+   "releaseDate": "2026-06-17",
+   "popularity": 7,
    "during": false,
    "after": false,
    "confirmed": false
@@ -263,18 +275,6 @@
    "popularity": 7,
    "during": false,
    "after": true,
-   "confirmed": false
-  },
-  {
-   "id": 1061798,
-   "section": "now",
-   "titlePt": "Jim Queen à la recherche de la Chloroqueer",
-   "titleEn": "Jim Queen",
-   "poster": "/bILLk1YLaCWmJrhBXXWfYqZpMr8.jpg",
-   "releaseDate": "2026-06-17",
-   "popularity": 7,
-   "during": false,
-   "after": false,
    "confirmed": false
   },
   {
@@ -302,18 +302,6 @@
    "confirmed": false
   },
   {
-   "id": 23446,
-   "section": "now",
-   "titlePt": "One Piece: Aventura na Ilha Espiral",
-   "titleEn": "One Piece: Clockwork Island Adventure",
-   "poster": "/fDbaWhJd1H3WTlScidizriOm2hk.jpg",
-   "releaseDate": "2001-03-03",
-   "popularity": 5,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1074074,
    "section": "now",
    "titlePt": "O Ser Querido",
@@ -326,13 +314,25 @@
    "confirmed": false
   },
   {
+   "id": 23446,
+   "section": "now",
+   "titlePt": "One Piece: Aventura na Ilha Espiral",
+   "titleEn": "One Piece: Clockwork Island Adventure",
+   "poster": "/fDbaWhJd1H3WTlScidizriOm2hk.jpg",
+   "releaseDate": "2001-03-03",
+   "popularity": 5,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 44725,
    "section": "now",
    "titlePt": "One Piece: O Reino de Chopper na Ilha dos Animais Estranhos",
    "titleEn": "One Piece: Chopper's Kingdom in the Strange Animal Island",
    "poster": "/oUMaaYH3Dr7B79XlrMsB8W1nxki.jpg",
    "releaseDate": "2002-03-02",
-   "popularity": 4,
+   "popularity": 5,
    "during": false,
    "after": false,
    "confirmed": false
@@ -584,102 +584,30 @@
    "titleEn": "Talented",
    "poster": "/kQVBAFzvQZm2WfXbFQK6DNgGhU6.jpg",
    "releaseDate": "2026-12-10",
+   "popularity": 2,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1748001,
+   "section": "now",
+   "titlePt": "Andrew Lloyd Webber’s Starlight Express - Live on Stage",
+   "titleEn": "Andrew Lloyd Webber's Starlight Express: Live On-Stage",
+   "poster": "/cQY8B61JZn0Gz8QeFa8c6D4OmCl.jpg",
+   "releaseDate": "2026-11-26",
    "popularity": 1,
    "during": false,
    "after": false,
    "confirmed": false
   },
   {
-   "id": 1839754,
+   "id": 1881058,
    "section": "now",
-   "titlePt": "Madorna",
-   "titleEn": "Madorna",
-   "poster": "/zzGlKaGLEmdXygSCjgyacvgNg8m.jpg",
-   "releaseDate": "2026-11-22",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1616523,
-   "section": "now",
-   "titlePt": "Fiz um Foguete Imaginando Que Você Vinha",
-   "titleEn": "I Built a Rocket Imagining Your Arrival",
-   "poster": "/hjf4K7LRJT10V9YvZUCdXp35ip4.jpg",
-   "releaseDate": "2026-12-03",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 36265,
-   "section": "now",
-   "titlePt": "Simão do Deserto",
-   "titleEn": "Simon of the Desert",
-   "poster": "/dKnBlUJpMFFaZKPuZV0FkCY146C.jpg",
-   "releaseDate": "1965-08-27",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1529639,
-   "section": "now",
-   "titlePt": "Fiesta 2010",
-   "titleEn": "Fiesta 2010",
-   "poster": "/o5WO1dFY9Pkw8IowC8OszOlSURK.jpg",
-   "releaseDate": "2026-12-16",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1841615,
-   "section": "now",
-   "titlePt": "Almeidinha e o Sertão Gelado",
-   "titleEn": "Almeidinha e o Sertão Gelado",
-   "poster": "/7KLfIxWFbt0SPgSf5xcsrPSv1Wm.jpg",
-   "releaseDate": "2026-11-21",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1542796,
-   "section": "now",
-   "titlePt": "Ary",
-   "titleEn": "Ary",
-   "poster": "/mPN35ZXTU1l64zJj9ZKmXUtbptR.jpg",
-   "releaseDate": "2026-12-10",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1664997,
-   "section": "now",
-   "titlePt": "The Way",
-   "titleEn": "The Way",
-   "poster": "/oisA8koQzlqysZjCebgWAs3k6Kz.jpg",
-   "releaseDate": "2026-12-04",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1277882,
-   "section": "now",
-   "titlePt": "As Crianças Estão Bem",
-   "titleEn": "Out of Love",
-   "poster": "/dcrYTOab05vGKfEePZg6peX75K5.jpg",
-   "releaseDate": "2025-12-03",
+   "titlePt": "MARTA",
+   "titleEn": "MARTA",
+   "poster": "/re0EgoLbmKg9pivI6H8YIFopdtd.jpg",
+   "releaseDate": "2026-12-23",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -698,24 +626,96 @@
    "confirmed": false
   },
   {
-   "id": 464305,
+   "id": 1824086,
    "section": "now",
-   "titlePt": "Mire! O Rei do Beisebol Pirata",
-   "titleEn": "One Piece: Take Aim! The Pirate Baseball King",
-   "poster": "/7NJz6sLxEgk5a6u6WCBWs9qVo6i.jpg",
-   "releaseDate": "2004-03-06",
+   "titlePt": "NMIXX 1st World Tour Live Viewing",
+   "titleEn": "NMIXX 1ST WORLD TOUR 〈EPISODE 1: ZERO FRONTIER〉 FINALE IN INCHEON LIVE VIEWING",
+   "poster": "/pjkFMUo2Cm4mQkveSeInd7m1Iwq.jpg",
+   "releaseDate": "2026-11-29",
    "popularity": 1,
    "during": false,
    "after": false,
    "confirmed": false
   },
   {
-   "id": 1541094,
+   "id": 1616523,
    "section": "now",
-   "titlePt": "Dona Onete: Meu Coração Neste Pedacinho Aqui",
-   "titleEn": "Dona Onete – This Tiny Piece of My Heart",
-   "poster": "/eEfgJczx8LaA3xwxB5FgaBWIbhc.jpg",
-   "releaseDate": "2026-11-26",
+   "titlePt": "Fiz um Foguete Imaginando Que Você Vinha",
+   "titleEn": "I Built a Rocket Imagining Your Arrival",
+   "poster": "/hjf4K7LRJT10V9YvZUCdXp35ip4.jpg",
+   "releaseDate": "2026-12-03",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1664997,
+   "section": "now",
+   "titlePt": "The Way",
+   "titleEn": "The Way",
+   "poster": "/oisA8koQzlqysZjCebgWAs3k6Kz.jpg",
+   "releaseDate": "2026-12-04",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 36265,
+   "section": "now",
+   "titlePt": "Simão do Deserto",
+   "titleEn": "Simon of the Desert",
+   "poster": "/dKnBlUJpMFFaZKPuZV0FkCY146C.jpg",
+   "releaseDate": "1965-08-27",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1542796,
+   "section": "now",
+   "titlePt": "Ary",
+   "titleEn": "Ary",
+   "poster": "/mPN35ZXTU1l64zJj9ZKmXUtbptR.jpg",
+   "releaseDate": "2026-12-10",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1839754,
+   "section": "now",
+   "titlePt": "Madorna",
+   "titleEn": "Madorna",
+   "poster": "/zzGlKaGLEmdXygSCjgyacvgNg8m.jpg",
+   "releaseDate": "2026-11-22",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1324893,
+   "section": "now",
+   "titlePt": "Cinco Júlias",
+   "titleEn": "Five Júlias",
+   "poster": "/fJVkyK2BH91LXyr1b4fX0E39g7S.jpg",
+   "releaseDate": "2026-12-24",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1529639,
+   "section": "now",
+   "titlePt": "Fiesta 2010",
+   "titleEn": "Fiesta 2010",
+   "poster": "/o5WO1dFY9Pkw8IowC8OszOlSURK.jpg",
+   "releaseDate": "2026-12-16",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -776,7 +776,7 @@
    "titleEn": "Children of Blood and Bone",
    "poster": "/x2oTek9TnFyLSPXwaU5NBjfwZJl.jpg",
    "releaseDate": "2027-01-13",
-   "popularity": 10,
+   "popularity": 11,
    "during": false,
    "after": false,
    "confirmed": false
@@ -860,6 +860,18 @@
    "titleEn": "Out of the Nest",
    "poster": "/c1W7gyvpfu92ZkB7oPkRabgu9Uh.jpg",
    "releaseDate": "2024-09-05",
+   "popularity": 3,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1591027,
+   "section": "soon",
+   "titlePt": "Tadaima",
+   "titleEn": "Tadaima",
+   "poster": "/cjHQIU1UiM6O1bs8ALjOdjDvZwO.jpg",
+   "releaseDate": "2026-12-31",
    "popularity": 2,
    "during": false,
    "after": false,
@@ -871,18 +883,6 @@
    "titlePt": "3xHelô",
    "titleEn": "3xHelô",
    "poster": "/uD8ScsbQgz6EsXU2GyvdyTbQEMe.jpg",
-   "releaseDate": "2026-12-31",
-   "popularity": 2,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1591027,
-   "section": "soon",
-   "titlePt": "Tadaima",
-   "titleEn": "Tadaima",
-   "poster": "/cjHQIU1UiM6O1bs8ALjOdjDvZwO.jpg",
    "releaseDate": "2026-12-31",
    "popularity": 2,
    "during": false,
@@ -926,18 +926,6 @@
    "confirmed": false
   },
   {
-   "id": 1470173,
-   "section": "soon",
-   "titlePt": "Homens mortos não contam histórias",
-   "titleEn": "Homens mortos não contam histórias",
-   "poster": "/e2IsRDY2w692MkkP65dCprEE26Q.jpg",
-   "releaseDate": "2027-01-01",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1839262,
    "section": "soon",
    "titlePt": "Vinho Seco",
@@ -962,6 +950,18 @@
    "confirmed": false
   },
   {
+   "id": 1470173,
+   "section": "soon",
+   "titlePt": "Homens mortos não contam histórias",
+   "titleEn": "Homens mortos não contam histórias",
+   "poster": "/e2IsRDY2w692MkkP65dCprEE26Q.jpg",
+   "releaseDate": "2027-01-01",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1199179,
    "section": "soon",
    "titlePt": "Uivo de Inverno",
@@ -969,18 +969,6 @@
    "poster": "/dPzfJqIT8VeTHVjepsZ7Bz5LI6u.jpg",
    "releaseDate": "2024-11-14",
    "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1717013,
-   "section": "soon",
-   "titlePt": "O Homem do Fraque Verde",
-   "titleEn": "O Homem do Fraque Verde",
-   "poster": "/7KxkpiMsufENKpj6MX9TAz6JJND.jpg",
-   "releaseDate": "2027-01-07",
-   "popularity": 0,
    "during": false,
    "after": false,
    "confirmed": false
@@ -998,12 +986,12 @@
    "confirmed": false
   },
   {
-   "id": 1469522,
+   "id": 1717013,
    "section": "soon",
-   "titlePt": "Álibi",
-   "titleEn": "Álibi",
-   "poster": null,
-   "releaseDate": "2027-01-14",
+   "titlePt": "O Homem do Fraque Verde",
+   "titleEn": "O Homem do Fraque Verde",
+   "poster": "/7KxkpiMsufENKpj6MX9TAz6JJND.jpg",
+   "releaseDate": "2027-01-07",
    "popularity": 0,
    "during": false,
    "after": false,
@@ -1016,6 +1004,18 @@
    "titleEn": "When the Night Shines",
    "poster": "/hn9ytbmRFkXAgObRplJwSXBuRqx.jpg",
    "releaseDate": "2027-01-01",
+   "popularity": 0,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1469522,
+   "section": "soon",
+   "titlePt": "Álibi",
+   "titleEn": "Álibi",
+   "poster": null,
+   "releaseDate": "2027-01-14",
    "popularity": 0,
    "during": false,
    "after": false,
