@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T21:27:21.868Z",
+ "updatedAt": "2026-12-29T04:37:41.750Z",
  "movies": [
   {
    "id": 1003596,
@@ -8,7 +8,7 @@
    "titleEn": "Avengers: Doomsday",
    "poster": "/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
    "releaseDate": "2026-12-16",
-   "popularity": 1012,
+   "popularity": 943,
    "during": true,
    "after": true,
    "confirmed": false
@@ -20,7 +20,7 @@
    "titleEn": "Dune: Part Three",
    "poster": "/46qTJvJLtJSZ1rk3QTSOrsGrGz7.jpg",
    "releaseDate": "2026-12-15",
-   "popularity": 315,
+   "popularity": 305,
    "during": false,
    "after": false,
    "confirmed": false
@@ -32,19 +32,7 @@
    "titleEn": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
    "poster": "/yVqtzYkxx8EDEZql4JfBUzCcejq.jpg",
    "releaseDate": "2026-11-24",
-   "popularity": 240,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 940009,
-   "section": "now",
-   "titlePt": "Ray Gunn",
-   "titleEn": "Ray Gunn",
-   "poster": "/zSy4FqG1TLGxOewR8up3nuK7E5g.jpg",
-   "releaseDate": "2026-12-02",
-   "popularity": 156,
+   "popularity": 237,
    "during": false,
    "after": false,
    "confirmed": false
@@ -54,12 +42,24 @@
    "section": "now",
    "titlePt": "Jogos Vorazes: Amanhecer na Colheita",
    "titleEn": "The Hunger Games: Sunrise on the Reaping",
-   "poster": "/ibZ6GSHtCeC7fLDJ2uyXNemgYwr.jpg",
+   "poster": "/azTuocvPieJKRjtK2Igr6KVlHSf.jpg",
    "releaseDate": "2026-11-18",
-   "popularity": 129,
+   "popularity": 227,
    "during": false,
    "after": false,
    "confirmed": true
+  },
+  {
+   "id": 940009,
+   "section": "now",
+   "titlePt": "Ray Gunn",
+   "titleEn": "Ray Gunn",
+   "poster": "/zSy4FqG1TLGxOewR8up3nuK7E5g.jpg",
+   "releaseDate": "2026-12-02",
+   "popularity": 154,
+   "during": false,
+   "after": false,
+   "confirmed": false
   },
   {
    "id": 656908,
@@ -104,7 +104,7 @@
    "titleEn": "Hexed",
    "poster": "/lhDdE2Uvis4Khtr1o366cAbnb57.jpg",
    "releaseDate": "2026-11-25",
-   "popularity": 45,
+   "popularity": 46,
    "during": true,
    "after": false,
    "confirmed": true
@@ -128,7 +128,7 @@
    "titleEn": "Paper Tiger",
    "poster": "/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
    "releaseDate": "2026-11-13",
-   "popularity": 40,
+   "popularity": 36,
    "during": false,
    "after": false,
    "confirmed": false
@@ -164,7 +164,7 @@
    "titleEn": "Zero A.D.: The Birth of Christ",
    "poster": "/t7HF9jEVTOIG3DdCtPwWcQp7Vyd.jpg",
    "releaseDate": "2026-12-03",
-   "popularity": 24,
+   "popularity": 22,
    "during": false,
    "after": false,
    "confirmed": false
@@ -188,7 +188,7 @@
    "titleEn": "Coward",
    "poster": "/pePsTAhnEc7w7jUU3lI7l1SNnN9.jpg",
    "releaseDate": "2026-10-21",
-   "popularity": 15,
+   "popularity": 16,
    "during": false,
    "after": false,
    "confirmed": false
@@ -212,7 +212,7 @@
    "titleEn": "Minotaur",
    "poster": "/3MMxmWhcGJTboXgw6HMAgwbvWuA.jpg",
    "releaseDate": "2026-10-14",
-   "popularity": 12,
+   "popularity": 14,
    "during": false,
    "after": false,
    "confirmed": false
@@ -236,7 +236,7 @@
    "titleEn": "Josephine",
    "poster": "/zmq4i0GZhy2KktKPhDB0REVSutM.jpg",
    "releaseDate": "2026-11-19",
-   "popularity": 9,
+   "popularity": 10,
    "during": false,
    "after": false,
    "confirmed": false
@@ -284,7 +284,7 @@
    "titleEn": "The Florist",
    "poster": "/iVYJbqGrAgwPAcihayklVRd7ZMF.jpg",
    "releaseDate": "2026-09-24",
-   "popularity": 7,
+   "popularity": 6,
    "during": false,
    "after": false,
    "confirmed": false
@@ -422,6 +422,18 @@
    "confirmed": false
   },
   {
+   "id": 87308,
+   "section": "now",
+   "titlePt": "Shirin",
+   "titleEn": "Shirin",
+   "poster": "/tAGQbQ9Qt5JQMFXuJIvXY6JLf1z.jpg",
+   "releaseDate": "2009-04-18",
+   "popularity": 3,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1757371,
    "section": "now",
    "titlePt": "Alucinação",
@@ -440,18 +452,6 @@
    "titleEn": "ABC Africa",
    "poster": "/mRtbkFt1bXNrlYMC3OJWYX4IYht.jpg",
    "releaseDate": "2001-10-24",
-   "popularity": 2,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 87308,
-   "section": "now",
-   "titlePt": "Shirin",
-   "titleEn": "Shirin",
-   "poster": "/tAGQbQ9Qt5JQMFXuJIvXY6JLf1z.jpg",
-   "releaseDate": "2009-04-18",
    "popularity": 2,
    "during": false,
    "after": false,
@@ -590,6 +590,30 @@
    "confirmed": false
   },
   {
+   "id": 1748001,
+   "section": "now",
+   "titlePt": "Andrew Lloyd Webber’s Starlight Express - Live on Stage",
+   "titleEn": "Andrew Lloyd Webber's Starlight Express: Live On-Stage",
+   "poster": "/cQY8B61JZn0Gz8QeFa8c6D4OmCl.jpg",
+   "releaseDate": "2026-11-26",
+   "popularity": 2,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1324893,
+   "section": "now",
+   "titlePt": "Cinco Júlias",
+   "titleEn": "Five Júlias",
+   "poster": "/fJVkyK2BH91LXyr1b4fX0E39g7S.jpg",
+   "releaseDate": "2026-12-24",
+   "popularity": 2,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 36265,
    "section": "now",
    "titlePt": "Simão do Deserto",
@@ -608,18 +632,6 @@
    "titleEn": "MARTA",
    "poster": "/re0EgoLbmKg9pivI6H8YIFopdtd.jpg",
    "releaseDate": "2026-12-23",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1748001,
-   "section": "now",
-   "titlePt": "Andrew Lloyd Webber’s Starlight Express - Live on Stage",
-   "titleEn": "Andrew Lloyd Webber's Starlight Express: Live On-Stage",
-   "poster": "/cQY8B61JZn0Gz8QeFa8c6D4OmCl.jpg",
-   "releaseDate": "2026-11-26",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -680,18 +692,6 @@
    "titleEn": "Out of Love",
    "poster": "/dcrYTOab05vGKfEePZg6peX75K5.jpg",
    "releaseDate": "2025-12-03",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1324893,
-   "section": "now",
-   "titlePt": "Cinco Júlias",
-   "titleEn": "Five Júlias",
-   "poster": "/fJVkyK2BH91LXyr1b4fX0E39g7S.jpg",
-   "releaseDate": "2026-12-24",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -764,7 +764,7 @@
    "titleEn": "The Beekeeper 2",
    "poster": "/6qF4Z9sfP2rDsn8SBdLAiGEaRlQ.jpg",
    "releaseDate": "2027-01-13",
-   "popularity": 20,
+   "popularity": 22,
    "during": false,
    "after": false,
    "confirmed": false
@@ -800,7 +800,7 @@
    "titleEn": "River",
    "poster": "/1IhVTulFu17zsU0yV7u5b3wmvKs.jpg",
    "releaseDate": "2027-01-14",
-   "popularity": 9,
+   "popularity": 10,
    "during": true,
    "after": false,
    "confirmed": false
@@ -908,7 +908,7 @@
    "titleEn": "Abductor Machine",
    "poster": "/mFjsFT2p7Xm1viQH5Xvpkl8lUZv.jpg",
    "releaseDate": "2027-01-01",
-   "popularity": 1,
+   "popularity": 2,
    "during": false,
    "after": false,
    "confirmed": false
@@ -980,7 +980,7 @@
    "titleEn": "Death Always Craves",
    "poster": "/oY2YeqBk1eBXOh0peuXxnz51wBL.jpg",
    "releaseDate": "2027-01-01",
-   "popularity": 0,
+   "popularity": 1,
    "during": false,
    "after": false,
    "confirmed": false
