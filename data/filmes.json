@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T18:35:52.449Z",
+ "updatedAt": "2027-01-01T03:42:41.174Z",
  "movies": [
   {
    "id": 1003596,
@@ -8,7 +8,7 @@
    "titleEn": "Avengers: Doomsday",
    "poster": "/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
    "releaseDate": "2026-12-16",
-   "popularity": 919,
+   "popularity": 864,
    "during": true,
    "after": true,
    "confirmed": false
@@ -20,7 +20,7 @@
    "titleEn": "Dune: Part Three",
    "poster": "/46qTJvJLtJSZ1rk3QTSOrsGrGz7.jpg",
    "releaseDate": "2026-12-15",
-   "popularity": 314,
+   "popularity": 387,
    "during": false,
    "after": false,
    "confirmed": false
@@ -32,7 +32,7 @@
    "titleEn": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
    "poster": "/yVqtzYkxx8EDEZql4JfBUzCcejq.jpg",
    "releaseDate": "2026-11-24",
-   "popularity": 219,
+   "popularity": 197,
    "during": false,
    "after": false,
    "confirmed": false
@@ -104,7 +104,7 @@
    "titleEn": "Paper Tiger",
    "poster": "/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
    "releaseDate": "2026-11-13",
-   "popularity": 32,
+   "popularity": 30,
    "during": false,
    "after": false,
    "confirmed": false
@@ -116,7 +116,7 @@
    "titleEn": "Violent Night 2",
    "poster": "/e2olETeXHDasOr30feVU7JCxFJN.jpg",
    "releaseDate": "2026-12-02",
-   "popularity": 22,
+   "popularity": 21,
    "during": false,
    "after": false,
    "confirmed": false
@@ -152,7 +152,7 @@
    "titleEn": "Victorian Psycho",
    "poster": "/PknxspZqEf739GAC4L50jF9aNv.jpg",
    "releaseDate": "2026-11-11",
-   "popularity": 18,
+   "popularity": 17,
    "during": false,
    "after": false,
    "confirmed": false
@@ -308,7 +308,7 @@
    "titleEn": "Magellan",
    "poster": "/iS6da0E4m3RyXRxNmQPzEGvofte.jpg",
    "releaseDate": "2025-09-10",
-   "popularity": 4,
+   "popularity": 3,
    "during": false,
    "after": false,
    "confirmed": false
@@ -320,7 +320,7 @@
    "titleEn": "Summer High",
    "poster": "/xQV8Rjf0DllRgvZ97QeKlsTCQk5.jpg",
    "releaseDate": "2026-12-03",
-   "popularity": 4,
+   "popularity": 3,
    "during": false,
    "after": false,
    "confirmed": false
@@ -566,6 +566,78 @@
    "confirmed": false
   },
   {
+   "id": 1849976,
+   "section": "now",
+   "titlePt": "Memórias Engarrafadas",
+   "titleEn": "Bottled Memories",
+   "poster": "/cTayM4xMbmeiVSrp8EU4v8O68xv.jpg",
+   "releaseDate": "2026-12-01",
+   "popularity": 2,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1850047,
+   "section": "now",
+   "titlePt": "BENJA",
+   "titleEn": "BENJA",
+   "poster": "/9zBTWmPXUDj6c8IYyzDppyWxZ2f.jpg",
+   "releaseDate": "2026-11-25",
+   "popularity": 2,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 464305,
+   "section": "now",
+   "titlePt": "Mire! O Rei do Beisebol Pirata",
+   "titleEn": "One Piece: Take Aim! The Pirate Baseball King",
+   "poster": "/7NJz6sLxEgk5a6u6WCBWs9qVo6i.jpg",
+   "releaseDate": "2004-03-06",
+   "popularity": 2,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1324893,
+   "section": "now",
+   "titlePt": "Cinco Júlias",
+   "titleEn": "Five Júlias",
+   "poster": "/fJVkyK2BH91LXyr1b4fX0E39g7S.jpg",
+   "releaseDate": "2026-12-24",
+   "popularity": 2,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 26606,
+   "section": "now",
+   "titlePt": "Performance",
+   "titleEn": "Performance",
+   "poster": "/yKuqk84TtTpj0nYZS5m680JmprG.jpg",
+   "releaseDate": "1970-08-03",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1887371,
+   "section": "now",
+   "titlePt": "O Fantasma de Helena Albuquerque",
+   "titleEn": "The Ghost of Helena Albuquerque",
+   "poster": "/r47bTl0nGZhUmHHqYafl5ZoKtjR.jpg",
+   "releaseDate": "2026-12-18",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1151573,
    "section": "now",
    "titlePt": "MISS UNIVERSO",
@@ -590,24 +662,12 @@
    "confirmed": false
   },
   {
-   "id": 1850047,
+   "id": 1882092,
    "section": "now",
-   "titlePt": "BENJA",
-   "titleEn": "BENJA",
-   "poster": "/9zBTWmPXUDj6c8IYyzDppyWxZ2f.jpg",
-   "releaseDate": "2026-11-25",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1849976,
-   "section": "now",
-   "titlePt": "Memórias Engarrafadas",
-   "titleEn": "Bottled Memories",
-   "poster": "/cTayM4xMbmeiVSrp8EU4v8O68xv.jpg",
-   "releaseDate": "2026-12-01",
+   "titlePt": "Ponto Riscado",
+   "titleEn": "Broken Ritual",
+   "poster": "/dUYCk7MNYAmWpQdjpZJVliFA9b5.jpg",
+   "releaseDate": "2026-12-11",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -626,48 +686,12 @@
    "confirmed": false
   },
   {
-   "id": 1882092,
+   "id": 1880994,
    "section": "now",
-   "titlePt": "Ponto Riscado",
-   "titleEn": "Broken Ritual",
-   "poster": "/dUYCk7MNYAmWpQdjpZJVliFA9b5.jpg",
-   "releaseDate": "2026-12-11",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1887371,
-   "section": "now",
-   "titlePt": "O Fantasma de Helena Albuquerque",
-   "titleEn": "The Ghost of Helena Albuquerque",
-   "poster": "/r47bTl0nGZhUmHHqYafl5ZoKtjR.jpg",
-   "releaseDate": "2026-12-18",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 26606,
-   "section": "now",
-   "titlePt": "Performance",
-   "titleEn": "Performance",
-   "poster": "/yKuqk84TtTpj0nYZS5m680JmprG.jpg",
-   "releaseDate": "1970-08-03",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1817963,
-   "section": "now",
-   "titlePt": "Malu Tatu",
-   "titleEn": "Malu Tatu",
-   "poster": "/QhO07Xgu5YwCcwHkbFNpwr5qWU.jpg",
-   "releaseDate": "2026-12-17",
+   "titlePt": "Todos os Sons que nos Faltam",
+   "titleEn": "Todos os Sons que nos Faltam",
+   "poster": "/nRcvmGI5uyIJNZnv9WJ9A2eK2rr.jpg",
+   "releaseDate": "2026-12-15",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -686,36 +710,12 @@
    "confirmed": false
   },
   {
-   "id": 1876747,
+   "id": 1817963,
    "section": "now",
-   "titlePt": "Você já sonhou com esta cidade?",
-   "titleEn": "Have you ever dreamed of this city?",
-   "poster": "/dTkQQfjHw6SHpkvFYFgtloodDyn.jpg",
-   "releaseDate": "2026-12-12",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1880994,
-   "section": "now",
-   "titlePt": "Todos os Sons que nos Faltam",
-   "titleEn": "Todos os Sons que nos Faltam",
-   "poster": "/nRcvmGI5uyIJNZnv9WJ9A2eK2rr.jpg",
-   "releaseDate": "2026-12-15",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1397375,
-   "section": "now",
-   "titlePt": "A Última Praia",
-   "titleEn": "Life Is Life",
-   "poster": "/iwXvHcXoZ3LdgaYJTNa4mrFtSbB.jpg",
-   "releaseDate": "2025-10-23",
+   "titlePt": "Malu Tatu",
+   "titleEn": "Malu Tatu",
+   "poster": "/QhO07Xgu5YwCcwHkbFNpwr5qWU.jpg",
+   "releaseDate": "2026-12-17",
    "popularity": 1,
    "during": false,
    "after": false,
@@ -740,7 +740,7 @@
    "titleEn": "Werwulf",
    "poster": "/qAvCgWOCzBGnhHIEkaWBSxhEEEk.jpg",
    "releaseDate": "2026-12-24",
-   "popularity": 134,
+   "popularity": 135,
    "during": false,
    "after": false,
    "confirmed": false
@@ -758,27 +758,27 @@
    "confirmed": false
   },
   {
-   "id": 1492198,
-   "section": "soon",
-   "titlePt": "Artificial",
-   "titleEn": "Artificial",
-   "poster": "/4QmPINfCQiUKnpi2ZJrpQGmMVY4.jpg",
-   "releaseDate": "2026-12-25",
-   "popularity": 24,
-   "during": false,
-   "after": true,
-   "confirmed": false
-  },
-  {
    "id": 1440769,
    "section": "soon",
    "titlePt": "Beekeeper 2: Sem Perdão",
    "titleEn": "The Beekeeper 2",
    "poster": "/6qF4Z9sfP2rDsn8SBdLAiGEaRlQ.jpg",
    "releaseDate": "2027-01-13",
-   "popularity": 24,
+   "popularity": 23,
    "during": false,
    "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1492198,
+   "section": "soon",
+   "titlePt": "Artificial",
+   "titleEn": "Artificial",
+   "poster": "/4QmPINfCQiUKnpi2ZJrpQGmMVY4.jpg",
+   "releaseDate": "2026-12-25",
+   "popularity": 23,
+   "during": false,
+   "after": true,
    "confirmed": false
   },
   {
@@ -842,18 +842,6 @@
    "confirmed": false
   },
   {
-   "id": 1336166,
-   "section": "soon",
-   "titlePt": "Rolling Loud: Um Festival de Problemas",
-   "titleEn": "Rolling Loud: The Movie",
-   "poster": "/sZO7LHrza8exExg6hBqdCV5ePCA.jpg",
-   "releaseDate": "2026-10-02",
-   "popularity": 4,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1364953,
    "section": "soon",
    "titlePt": "Marama: A Herança do Mal",
@@ -872,6 +860,18 @@
    "titleEn": "Queen at Sea",
    "poster": "/1cjodpelW7hTxpyDv3rNk3OW3ZG.jpg",
    "releaseDate": "2026-09-18",
+   "popularity": 4,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1336166,
+   "section": "soon",
+   "titlePt": "Rolling Loud: Um Festival de Problemas",
+   "titleEn": "Rolling Loud: The Movie",
+   "poster": "/sZO7LHrza8exExg6hBqdCV5ePCA.jpg",
+   "releaseDate": "2026-10-02",
    "popularity": 4,
    "during": false,
    "after": false,
@@ -944,7 +944,7 @@
    "titleEn": "A Fading Man",
    "poster": "/6IL3A66mtC0Xy1eVqxENqAcWgPe.jpg",
    "releaseDate": "2026-05-07",
-   "popularity": 2,
+   "popularity": 1,
    "during": false,
    "after": false,
    "confirmed": false
@@ -1010,24 +1010,24 @@
    "confirmed": false
   },
   {
-   "id": 1887807,
-   "section": "soon",
-   "titlePt": "A Baleia Branca",
-   "titleEn": "A Baleia Branca",
-   "poster": "/iZWAEeZ1eqzUbHVXBevD9kBHME.jpg",
-   "releaseDate": "2027-01-26",
-   "popularity": 0,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 515924,
    "section": "soon",
    "titlePt": "O Homem de Ouro",
    "titleEn": "O Homem de Ouro",
    "poster": "/jLdUwLRIqSp2xwwTcS7waPdMs89.jpg",
    "releaseDate": "2027-01-07",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1887807,
+   "section": "soon",
+   "titlePt": "A Baleia Branca",
+   "titleEn": "A Baleia Branca",
+   "poster": "/iZWAEeZ1eqzUbHVXBevD9kBHME.jpg",
+   "releaseDate": "2027-01-26",
    "popularity": 0,
    "during": false,
    "after": false,
