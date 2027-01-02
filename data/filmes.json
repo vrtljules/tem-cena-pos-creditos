@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T18:48:53.266Z",
+ "updatedAt": "2027-01-02T03:17:43.923Z",
  "movies": [
   {
    "id": 1003596,
@@ -44,7 +44,7 @@
    "titleEn": "Ray Gunn",
    "poster": "/zSy4FqG1TLGxOewR8up3nuK7E5g.jpg",
    "releaseDate": "2026-12-02",
-   "popularity": 117,
+   "popularity": 109,
    "during": false,
    "after": false,
    "confirmed": false
@@ -56,7 +56,7 @@
    "titleEn": "Focker In-Law",
    "poster": "/aoJYSUEBOS1MYEf4nqjsH0K3PWB.jpg",
    "releaseDate": "2026-11-21",
-   "popularity": 93,
+   "popularity": 103,
    "during": false,
    "after": false,
    "confirmed": true
@@ -68,7 +68,7 @@
    "titleEn": "You Can See Everything",
    "poster": "/l2AEzJ4AQn1p67RKNfYlskvFSAJ.jpg",
    "releaseDate": "2026-10-16",
-   "popularity": 80,
+   "popularity": 79,
    "during": false,
    "after": false,
    "confirmed": true
@@ -194,6 +194,18 @@
    "confirmed": false
   },
   {
+   "id": 1720486,
+   "section": "now",
+   "titlePt": "Lilo & Scratch",
+   "titleEn": "Lilo & Scratch",
+   "poster": "/4dtJOWyqKofHa6cAyv96lk5MkFs.jpg",
+   "releaseDate": "2026-11-25",
+   "popularity": 10,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1554956,
    "section": "now",
    "titlePt": "O Intruso",
@@ -218,12 +230,12 @@
    "confirmed": false
   },
   {
-   "id": 1720486,
+   "id": 23446,
    "section": "now",
-   "titlePt": "Lilo & Scratch",
-   "titleEn": "Lilo & Scratch",
-   "poster": "/4dtJOWyqKofHa6cAyv96lk5MkFs.jpg",
-   "releaseDate": "2026-11-25",
+   "titlePt": "One Piece: Aventura na Ilha Espiral",
+   "titleEn": "One Piece: Clockwork Island Adventure",
+   "poster": "/fDbaWhJd1H3WTlScidizriOm2hk.jpg",
+   "releaseDate": "2001-03-03",
    "popularity": 6,
    "during": false,
    "after": false,
@@ -242,25 +254,13 @@
    "confirmed": false
   },
   {
-   "id": 23446,
-   "section": "now",
-   "titlePt": "One Piece: Aventura na Ilha Espiral",
-   "titleEn": "One Piece: Clockwork Island Adventure",
-   "poster": "/fDbaWhJd1H3WTlScidizriOm2hk.jpg",
-   "releaseDate": "2001-03-03",
-   "popularity": 6,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 44725,
    "section": "now",
    "titlePt": "One Piece: O Reino de Chopper na Ilha dos Animais Estranhos",
    "titleEn": "One Piece: Chopper's Kingdom in the Strange Animal Island",
    "poster": "/oUMaaYH3Dr7B79XlrMsB8W1nxki.jpg",
    "releaseDate": "2002-03-02",
-   "popularity": 5,
+   "popularity": 6,
    "during": false,
    "after": false,
    "confirmed": false
@@ -296,6 +296,18 @@
    "titleEn": "Pecadora",
    "poster": "/3jLwNepjuZ3ZQWxxTft645SqG84.jpg",
    "releaseDate": "2026-11-26",
+   "popularity": 4,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1587351,
+   "section": "now",
+   "titlePt": "Verão da Lata",
+   "titleEn": "Summer High",
+   "poster": "/xQV8Rjf0DllRgvZ97QeKlsTCQk5.jpg",
+   "releaseDate": "2026-12-03",
    "popularity": 3,
    "during": false,
    "after": false,
@@ -314,36 +326,24 @@
    "confirmed": false
   },
   {
-   "id": 1536433,
-   "section": "now",
-   "titlePt": "Chicas tristes",
-   "titleEn": "Sad Girlz",
-   "poster": "/2s1Ef00EOuVwPSdMovsJxDBGq1v.jpg",
-   "releaseDate": "2026-08-12",
-   "popularity": 3,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1587351,
-   "section": "now",
-   "titlePt": "Verão da Lata",
-   "titleEn": "Summer High",
-   "poster": "/xQV8Rjf0DllRgvZ97QeKlsTCQk5.jpg",
-   "releaseDate": "2026-12-03",
-   "popularity": 3,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 87308,
    "section": "now",
    "titlePt": "Shirin",
    "titleEn": "Shirin",
    "poster": "/tAGQbQ9Qt5JQMFXuJIvXY6JLf1z.jpg",
    "releaseDate": "2009-04-18",
+   "popularity": 3,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1536433,
+   "section": "now",
+   "titlePt": "Chicas tristes",
+   "titleEn": "Sad Girlz",
+   "poster": "/2s1Ef00EOuVwPSdMovsJxDBGq1v.jpg",
+   "releaseDate": "2026-08-12",
    "popularity": 3,
    "during": false,
    "after": false,
@@ -530,54 +530,6 @@
    "confirmed": false
   },
   {
-   "id": 1849976,
-   "section": "now",
-   "titlePt": "Memórias Engarrafadas",
-   "titleEn": "Bottled Memories",
-   "poster": "/cTayM4xMbmeiVSrp8EU4v8O68xv.jpg",
-   "releaseDate": "2026-12-01",
-   "popularity": 2,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1856497,
-   "section": "now",
-   "titlePt": "Réquiem",
-   "titleEn": "Réquiem",
-   "poster": null,
-   "releaseDate": "2026-11-26",
-   "popularity": 2,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 117404,
-   "section": "now",
-   "titlePt": "ABC África",
-   "titleEn": "ABC Africa",
-   "poster": "/mRtbkFt1bXNrlYMC3OJWYX4IYht.jpg",
-   "releaseDate": "2001-10-24",
-   "popularity": 2,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 36265,
-   "section": "now",
-   "titlePt": "Simão do Deserto",
-   "titleEn": "Simon of the Desert",
-   "poster": "/dKnBlUJpMFFaZKPuZV0FkCY146C.jpg",
-   "releaseDate": "1965-08-27",
-   "popularity": 2,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1664997,
    "section": "now",
    "titlePt": "The Way",
@@ -590,13 +542,61 @@
    "confirmed": false
   },
   {
+   "id": 1849976,
+   "section": "now",
+   "titlePt": "Memórias Engarrafadas",
+   "titleEn": "Bottled Memories",
+   "poster": "/cTayM4xMbmeiVSrp8EU4v8O68xv.jpg",
+   "releaseDate": "2026-12-01",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1856497,
+   "section": "now",
+   "titlePt": "Réquiem",
+   "titleEn": "Réquiem",
+   "poster": null,
+   "releaseDate": "2026-11-26",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 117404,
+   "section": "now",
+   "titlePt": "ABC África",
+   "titleEn": "ABC Africa",
+   "poster": "/mRtbkFt1bXNrlYMC3OJWYX4IYht.jpg",
+   "releaseDate": "2001-10-24",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 36265,
+   "section": "now",
+   "titlePt": "Simão do Deserto",
+   "titleEn": "Simon of the Desert",
+   "poster": "/dKnBlUJpMFFaZKPuZV0FkCY146C.jpg",
+   "releaseDate": "1965-08-27",
+   "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
    "id": 1324893,
    "section": "now",
    "titlePt": "Cinco Júlias",
    "titleEn": "Five Júlias",
    "poster": "/fJVkyK2BH91LXyr1b4fX0E39g7S.jpg",
    "releaseDate": "2026-12-24",
-   "popularity": 2,
+   "popularity": 1,
    "during": false,
    "after": false,
    "confirmed": false
@@ -728,7 +728,7 @@
    "titleEn": "Jumanji: Open World",
    "poster": "/AfkMmf0xkazKDgtFjN0mHcW4DYN.jpg",
    "releaseDate": "2026-12-23",
-   "popularity": 234,
+   "popularity": 244,
    "during": false,
    "after": false,
    "confirmed": false
@@ -740,7 +740,7 @@
    "titleEn": "Werwulf",
    "poster": "/qAvCgWOCzBGnhHIEkaWBSxhEEEk.jpg",
    "releaseDate": "2026-12-24",
-   "popularity": 135,
+   "popularity": 149,
    "during": false,
    "after": false,
    "confirmed": false
@@ -752,7 +752,19 @@
    "titleEn": "LA BOLA NEGRA",
    "poster": "/66Pj7O90qWce4pYZYKriVkFNcOS.jpg",
    "releaseDate": "2026-09-25",
-   "popularity": 55,
+   "popularity": 56,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 1440769,
+   "section": "soon",
+   "titlePt": "Beekeeper 2: Sem Perdão",
+   "titleEn": "The Beekeeper 2",
+   "poster": "/6qF4Z9sfP2rDsn8SBdLAiGEaRlQ.jpg",
+   "releaseDate": "2027-01-13",
+   "popularity": 25,
    "during": false,
    "after": false,
    "confirmed": false
@@ -767,18 +779,6 @@
    "popularity": 23,
    "during": false,
    "after": true,
-   "confirmed": false
-  },
-  {
-   "id": 1440769,
-   "section": "soon",
-   "titlePt": "Beekeeper 2: Sem Perdão",
-   "titleEn": "The Beekeeper 2",
-   "poster": "/6qF4Z9sfP2rDsn8SBdLAiGEaRlQ.jpg",
-   "releaseDate": "2027-01-13",
-   "popularity": 23,
-   "during": false,
-   "after": false,
    "confirmed": false
   },
   {
@@ -824,7 +824,7 @@
    "titleEn": "Hershey",
    "poster": "/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
    "releaseDate": "2026-11-25",
-   "popularity": 10,
+   "popularity": 9,
    "during": false,
    "after": false,
    "confirmed": false
@@ -926,12 +926,12 @@
    "confirmed": false
   },
   {
-   "id": 1405205,
+   "id": 1508855,
    "section": "soon",
-   "titlePt": "A Margem do Rio",
-   "titleEn": "The Riverbank",
-   "poster": "/rQrDcFyTUdiYdXtNYWpQeeJG4aa.jpg",
-   "releaseDate": "2027-01-07",
+   "titlePt": "Nosso Lar 3: Vida Eterna",
+   "titleEn": "Nosso Lar 3: Vida Eterna",
+   "poster": "/hTFSwqzsLRM0NQemJKShVZX6oFU.jpg",
+   "releaseDate": "2027-01-21",
    "popularity": 2,
    "during": false,
    "after": false,
@@ -943,18 +943,6 @@
    "titlePt": "Torniquete",
    "titleEn": "Torniquete",
    "poster": "/fE9DQ8Y00oG7V497Z0pOroGOa0N.jpg",
-   "releaseDate": "2027-01-21",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
-   "id": 1508855,
-   "section": "soon",
-   "titlePt": "Nosso Lar 3: Vida Eterna",
-   "titleEn": "Nosso Lar 3: Vida Eterna",
-   "poster": "/hTFSwqzsLRM0NQemJKShVZX6oFU.jpg",
    "releaseDate": "2027-01-21",
    "popularity": 1,
    "during": false,
@@ -998,18 +986,6 @@
    "confirmed": false
   },
   {
-   "id": 515924,
-   "section": "soon",
-   "titlePt": "O Homem de Ouro",
-   "titleEn": "O Homem de Ouro",
-   "poster": "/jLdUwLRIqSp2xwwTcS7waPdMs89.jpg",
-   "releaseDate": "2027-01-07",
-   "popularity": 1,
-   "during": false,
-   "after": false,
-   "confirmed": false
-  },
-  {
    "id": 1469522,
    "section": "soon",
    "titlePt": "Álibi",
@@ -1017,6 +993,18 @@
    "poster": null,
    "releaseDate": "2027-01-14",
    "popularity": 1,
+   "during": false,
+   "after": false,
+   "confirmed": false
+  },
+  {
+   "id": 515924,
+   "section": "soon",
+   "titlePt": "O Homem de Ouro",
+   "titleEn": "O Homem de Ouro",
+   "poster": "/jLdUwLRIqSp2xwwTcS7waPdMs89.jpg",
+   "releaseDate": "2027-01-07",
+   "popularity": 0,
    "during": false,
    "after": false,
    "confirmed": false
